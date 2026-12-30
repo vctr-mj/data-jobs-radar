@@ -239,13 +239,17 @@ senior-data-engineer-snowflake-integratz-remote-1c30,Fivetran,ETL,2855,2863
 senior-data-engineer-snowflake-integratz-remote-1c30,Power BI,BI,2993,3001
 senior-data-engineer-snowflake-integratz-remote-1c30,CI/CD,DevOps,3152,3157
 sap-master-data-maintenance-consultant-crest-it-resources-llc-remote,SAP,Plataforma de datos,61,64
-desarrollador-a-bi-power-bi-agilesoft-spa-remote,Power BI,BI,64,72
-desarrollador-a-bi-power-bi-agilesoft-spa-remote,SQL,Lenguaje,75,78
-desarrollador-a-bi-power-bi-agilesoft-spa-remote,Java,Lenguaje,374,378
-desarrollador-a-bi-power-bi-agilesoft-spa-remote,JavaScript/TypeScript,Lenguaje,381,388
-desarrollador-a-bi-power-bi-agilesoft-spa-remote,Git,DevOps,657,660
-desarrollador-a-bi-power-bi-agilesoft-spa-remote,Jira,Gestión,681,685
-desarrollador-a-bi-power-bi-agilesoft-spa-remote,Azure,Nube,688,693
+desarrollador-a-bi-power-bi-agilesoft-spa-remote,Power BI,BI,142,150
+desarrollador-a-bi-power-bi-agilesoft-spa-remote,Java,Lenguaje,165,169
+desarrollador-a-bi-power-bi-agilesoft-spa-remote,JavaScript/TypeScript,Lenguaje,180,190
+desarrollador-a-bi-power-bi-agilesoft-spa-remote,SQL,Lenguaje,194,197
+desarrollador-a-bi-power-bi-agilesoft-spa-remote,Oracle,Base de datos,223,229
+desarrollador-a-bi-power-bi-agilesoft-spa-remote,Git,DevOps,270,273
+desarrollador-a-bi-power-bi-agilesoft-spa-remote,Jira,Gestión,276,280
+desarrollador-a-bi-power-bi-agilesoft-spa-remote,Azure,Nube,283,288
+desarrollador-a-bi-power-bi-agilesoft-spa-remote,AWS,Nube,440,443
+desarrollador-a-bi-power-bi-agilesoft-spa-remote,Docker,DevOps,467,473
+desarrollador-a-bi-power-bi-agilesoft-spa-remote,Kubernetes,DevOps,476,486
 analista-de-performance-business-analytics-ecommerce-dsac-chile-santiago,Excel,BI,600,605
 analista-de-performance-business-analytics-ecommerce-dsac-chile-santiago,Looker,BI,753,759
 analista-de-performance-business-analytics-ecommerce-dsac-chile-santiago,Power BI,BI,768,776
@@ -1043,3 +1047,74 @@ desarrollador-a-full-stack-python-ia-generativa-qagent-spa-vina-del-mar,PostgreS
 desarrollador-a-full-stack-python-ia-generativa-qagent-spa-vina-del-mar,CI/CD,DevOps,898,912
 desarrollador-a-full-stack-python-ia-generativa-qagent-spa-vina-del-mar,Azure,Nube,1018,1023
 desarrollador-a-full-stack-python-ia-generativa-qagent-spa-vina-del-mar,OpenAI API,LLM,1025,1037
+senior-php-developer-ai-assisted-networktigers-inc-remote,SQL,Lenguaje,52,55
+senior-php-developer-ai-assisted-networktigers-inc-remote,Linux,DevOps,763,768
+senior-php-developer-ai-assisted-networktigers-inc-remote,JavaScript/TypeScript,Lenguaje,956,966
+senior-php-developer-ai-assisted-networktigers-inc-remote,Git,DevOps,1040,1046
+senior-php-developer-ai-assisted-networktigers-inc-remote,Claude / Anthropic,LLM,1549,1555
+technical-account-executive-ai-hunter-omnix-ai-corp-bogota-lima-santiago,Claude / Anthropic,LLM,1912,1918
+technical-account-executive-ai-hunter-omnix-ai-corp-bogota-lima-santiago,Python,Lenguaje,1955,1961
+technical-account-executive-ai-hunter-omnix-ai-corp-bogota-lima-santiago,SQL,Lenguaje,1964,1967
+technical-account-executive-ai-hunter-omnix-ai-corp-bogota-lima-santiago,RAG,LLM,2028,2031
+technical-account-executive-ai-hunter-omnix-ai-corp-bogota-lima-santiago,MCP,LLM,2033,2036
+ai-engineer-semi-senior-factor-it-santiago,Python,Lenguaje,154,160
+ai-engineer-semi-senior-factor-it-santiago,LLM (genérico),LLM,259,262
+ai-engineer-semi-senior-factor-it-santiago,RAG,LLM,396,399
+ai-engineer-semi-senior-factor-it-santiago,Bases vectoriales,Base de datos,461,487
+ai-engineer-semi-senior-factor-it-santiago,APIs REST,DevOps,534,543
+ai-engineer-semi-senior-factor-it-santiago,Git,DevOps,557,560
+semi-senior-data-engineer-python-bigquery-23people-remote,Python,Lenguaje,80,86
+semi-senior-data-engineer-python-bigquery-23people-remote,BigQuery,Nube,138,146
+semi-senior-data-engineer-python-bigquery-23people-remote,Spark,Procesamiento,205,217
+semi-senior-data-engineer-python-bigquery-23people-remote,Git,DevOps,259,265
+semi-senior-data-engineer-python-bigquery-23people-remote,Airflow,Orquestación,1141,1148
+semi-senior-data-engineer-python-bigquery-23people-remote,CI/CD,DevOps,1206,1211
+senior-business-analyst-decision-point-latam-ciudad-de-mexico-santiago-e286,SQL,Lenguaje,124,127
+senior-business-analyst-decision-point-latam-ciudad-de-mexico-santiago-e286,Power BI,BI,221,228
+senior-business-analyst-decision-point-latam-ciudad-de-mexico-santiago-e286,Excel,BI,585,590
+senior-business-analyst-decision-point-latam-ciudad-de-mexico-santiago-e286,Python,Lenguaje,676,682
+fp-a-consultant-senior-fp-a-consultant-vena-acuity-nova-inc-remote,Excel,BI,172,177
+fp-a-consultant-senior-fp-a-consultant-vena-acuity-nova-inc-remote,SQL,Lenguaje,227,230
+fp-a-consultant-senior-fp-a-consultant-vena-acuity-nova-inc-remote,Python,Lenguaje,1257,1263
+fp-a-consultant-senior-fp-a-consultant-vena-acuity-nova-inc-remote,Azure,Nube,1267,1272
+fp-a-consultant-senior-fp-a-consultant-vena-acuity-nova-inc-remote,Microsoft Fabric,Nube,1274,1290
+fp-a-consultant-senior-fp-a-consultant-vena-acuity-nova-inc-remote,Snowflake,Plataforma de datos,1294,1303
+fp-a-consultant-senior-fp-a-consultant-vena-acuity-nova-inc-remote,Power BI,BI,1307,1315
+senior-risk-fraud-data-analyst-bc-tecnologia-santiago,SQL,Lenguaje,403,406
+senior-risk-fraud-data-analyst-bc-tecnologia-santiago,Excel,BI,548,553
+senior-risk-fraud-data-analyst-bc-tecnologia-santiago,Tableau,BI,555,562
+senior-risk-fraud-data-analyst-bc-tecnologia-santiago,Power BI,BI,564,572
+senior-risk-fraud-data-analyst-bc-tecnologia-santiago,Looker,BI,575,586
+senior-risk-fraud-data-analyst-bc-tecnologia-santiago,Python,Lenguaje,662,668
+business-analyst-fulfillment-e-commerce-witi-santiago,SQL,Lenguaje,290,293
+business-analyst-fulfillment-e-commerce-witi-santiago,Jira,Gestión,1013,1017
+senior-data-scientist-23people-remote,Python,Lenguaje,87,93
+senior-data-scientist-23people-remote,BigQuery,Nube,96,104
+senior-data-scientist-23people-remote,GCP,Nube,381,384
+senior-data-scientist-23people-remote,AWS,Nube,389,392
+business-analyst-ecosistema-de-apis-dsac-chile-santiago,APIs REST,DevOps,349,358
+business-analyst-ecosistema-de-apis-dsac-chile-santiago,SQL,Lenguaje,471,474
+business-analyst-ecosistema-de-apis-dsac-chile-santiago,Jira,Gestión,703,707
+business-analyst-ecosistema-de-apis-dsac-chile-santiago,Azure,Nube,741,746
+data-engineer-junior-semi-senior-lisit-santiago-ab34,GCP,Nube,167,179
+data-engineer-junior-semi-senior-lisit-santiago-ab34,Python,Lenguaje,185,191
+data-engineer-junior-semi-senior-lisit-santiago-ab34,SQL,Lenguaje,194,197
+data-engineer-junior-semi-senior-lisit-santiago-ab34,Git,DevOps,324,327
+data-engineer-junior-semi-senior-lisit-santiago-ab34,Docker,DevOps,1717,1723
+data-engineer-junior-semi-senior-lisit-santiago-ab34,Airflow,Orquestación,1728,1736
+data-engineer-junior-semi-senior-lisit-santiago-ab34,Terraform,DevOps,1787,1796
+data-engineer-junior-semi-senior-lisit-santiago-ab34,Dataform,Transformación,1801,1809
+ingeniero-a-de-datos-cloud-lisit-santiago,GCP,Nube,127,130
+ingeniero-a-de-datos-cloud-lisit-santiago,Python,Lenguaje,355,361
+ingeniero-a-de-datos-cloud-lisit-santiago,SQL,Lenguaje,364,367
+ingeniero-a-de-datos-cloud-lisit-santiago,Airflow,Orquestación,467,474
+ingeniero-a-de-datos-cloud-lisit-santiago,Git,DevOps,567,570
+ingeniero-a-de-datos-cloud-lisit-santiago,CI/CD,DevOps,585,590
+ingeniero-a-de-datos-cloud-lisit-santiago,BigQuery,Nube,2032,2040
+ingeniero-a-de-datos-cloud-lisit-santiago,Spark,Procesamiento,2107,2112
+ingeniero-a-de-datos-cloud-lisit-santiago,Databricks,Plataforma de datos,2115,2125
+ingeniero-a-de-datos-cloud-lisit-santiago,dbt,Transformación,2128,2131
+business-analyst-de-procesos-agile-kpis-ia-witi-santiago-db14,Claude / Anthropic,LLM,108,114
+business-analyst-de-procesos-agile-kpis-ia-witi-santiago-db14,Microsoft Copilot,Herramienta IA,116,130
+business-analyst-de-procesos-agile-kpis-ia-witi-santiago-db14,Power Apps / Power Automate,BI,132,146
+business-analyst-de-procesos-agile-kpis-ia-witi-santiago-db14,Jira,Gestión,979,989

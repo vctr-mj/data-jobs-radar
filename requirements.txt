@@ -1,1 +1,2 @@
 requests>=2.31   # solo para el subcomando recolectar
+matplotlib>=3.8  # solo para figuras.py

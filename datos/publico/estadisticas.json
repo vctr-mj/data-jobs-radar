@@ -2,42 +2,42 @@
   "diccionario_version": "0.2",
   "conceptos_diccionario": 89,
   "variantes_diccionario": 228,
-  "ofertas_crudas": 186,
+  "ofertas_crudas": 204,
   "html_residual": 0,
-  "fuera_de_dominio": 38,
+  "fuera_de_dominio": 43,
   "duplicados_por_texto": 1,
-  "avisos_datos_ia": 147,
-  "abiertos_a_peru": 23,
+  "avisos_datos_ia": 160,
+  "abiertos_a_peru": 24,
   "estado": [
     [
       "abierto",
-      135
+      85
     ],
     [
       "cerrado",
-      12
+      75
     ]
   ],
   "paises": [
     [
       "Chile",
-      86
+      95
     ],
     [
       "Remoto",
-      56
+      60
     ],
     [
       "Peru",
-      7
+      8
     ],
     [
       "Mexico",
-      6
+      7
     ],
     [
       "Colombia",
-      6
+      7
     ],
     [
       "Argentina",
@@ -59,25 +59,25 @@
   "categorias": [
     [
       "Data Science / Analytics",
-      105
+      115
     ],
     [
       "Machine Learning / AI",
-      42
+      45
     ]
   ],
   "modalidad": [
     [
       "hybrid",
-      80
+      89
     ],
     [
       "remote_local",
-      44
+      46
     ],
     [
       "fully_remote",
-      12
+      14
     ],
     [
       "no_remote",
@@ -87,26 +87,26 @@
   "idioma_detectado": [
     [
       "es",
-      123
+      133
     ],
     [
       "en",
-      24
+      27
     ]
   ],
-  "idioma_api_no_especificado": 88,
+  "idioma_api_no_especificado": 94,
   "publicado_min": "2025-10-01",
-  "publicado_max": "2026-12-17",
-  "palabras_promedio": 412.1,
+  "publicado_max": "2026-12-30",
+  "palabras_promedio": 407.9,
   "palabras_min": 121,
   "palabras_max": 815,
   "avisos_menos_de_100_palabras": 0,
   "pii_enmascarada_total": 0,
-  "empresas_distintas": 55,
+  "empresas_distintas": 58,
   "top_empresas": [
     [
       "BC Tecnología",
-      38
+      39
     ],
     [
       "Artefact LatAm",
@@ -114,7 +114,7 @@
     ],
     [
       "DSAC Chile",
-      8
+      9
     ],
     [
       "BNP Paribas Cardif",
@@ -130,82 +130,82 @@
     ]
   ],
   "titulos_repetidos_misma_empresa": 3,
-  "extracciones_total": 1044,
-  "tecnologias_promedio_por_aviso": 7.1,
+  "extracciones_total": 1119,
+  "tecnologias_promedio_por_aviso": 6.99,
   "avisos_sin_tecnologias": 6,
   "conceptos_distintos": 82,
   "top_tecnologias": [
     [
       "Python",
-      93
+      102
     ],
     [
       "SQL",
-      86
+      95
     ],
     [
       "AWS",
-      48
+      50
     ],
     [
       "GCP",
-      42
+      45
     ],
     [
       "Azure",
-      39
+      41
     ],
     [
       "CI/CD",
+      41
+    ],
+    [
+      "Power BI",
+      40
+    ],
+    [
+      "Git",
       39
     ],
     [
       "LLM (genérico)",
-      38
-    ],
-    [
-      "Power BI",
-      37
-    ],
-    [
-      "Git",
-      34
+      39
     ],
     [
       "Excel",
-      27
+      30
     ],
     [
       "Terraform",
-      26
-    ],
-    [
-      "RAG",
-      23
+      27
     ],
     [
       "Airflow",
-      22
+      25
     ],
     [
-      "Docker",
-      21
+      "RAG",
+      25
     ],
     [
       "Claude / Anthropic",
-      21
+      24
+    ],
+    [
+      "Docker",
+      23
     ],
     [
       "Spark",
-      19
+      21
     ],
     [
       "BigQuery",
-      18
+      21
     ],
     [
       "Tableau",
-      17
+      18
     ],
     [
       "LangChain/LangGraph",
@@ -213,8 +213,8 @@
     ],
     [
       "JavaScript/TypeScript",
-      16
+      17
     ]
   ],
-  "evidencias_reglas_que_pasan_E4": "1044/1044"
+  "evidencias_reglas_que_pasan_E4": "1119/1119"
 }

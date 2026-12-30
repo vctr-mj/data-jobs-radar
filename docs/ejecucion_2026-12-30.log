@@ -1,0 +1,17 @@
+Ejecución del 2026-12-30 (pipeline v0.2, diccionario v0.2)
+$ python data_jobs_radar.py consolidar --entradas datos/raw/*.json --salida datos/corpus_historico.json
+[{"fecha": "2026-12-10", "en_instantanea": 168, "acumulado": 168, "abiertos": 168}, {"fecha": "2026-12-17", "en_instantanea": 171, "acumulado": 186, "abiertos": 171}, {"fecha": "2026-12-30", "en_instantanea": 110, "acumulado": 204, "abiertos": 110}]
+$ python data_jobs_radar.py procesar --entrada datos/corpus_historico.json --salida datos/procesado
+{"ofertas_crudas": 204, "avisos_datos_ia": 160, "abiertos_a_peru": 24, "extracciones_total": 1119, "conceptos_distintos": 82}
+$ python data_jobs_radar.py particionar --entrada datos/procesado/avisos_limpios.jsonl --salida datos/procesado
+{"avisos": {"desarrollo": 24, "prueba": 136}, "empresas": {"desarrollo": 11, "prueba": 47}}
+$ python exportar_publico.py
+datos/publico/avisos.csv: 160 filas
+datos/publico/extracciones_c1.csv: 1119 filas
+datos/publico/piloto_ids.csv: 20 filas
+Sin fragmentos de avisos en datos/publico
+$ python tests/test_verificacion.py
+----------------------------------------------------------------------
+Ran 5 tests in 0.016s
+
+OK

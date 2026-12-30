@@ -10,8 +10,8 @@ Curso MIA-303, Proyecto de Investigación I, 2026-2.
 
 | Etapa | Qué hace | Estado |
 |---|---|---|
-| E1 | Recolección, consolidación y limpieza | Ejecutada con dos instantáneas |
-| E2 | Extracción por reglas (configuración C1) | Ejecutada; sin validar con anotación |
+| E1 | Recolección, consolidación y limpieza | Ejecutada con tres instantáneas: 160 avisos de datos e IA |
+| E2 | Extracción por reglas (configuración C1) | Ejecutada: 1 119 pares (aviso, tecnología); sin validar con anotación |
 | E3 | Extracción con LLM y cita literal | Prompt diseñado; no ejecutada |
 | E4 | Verificación de la cita | Programada y probada con 8 casos construidos |
 | E5, E6, E7 | Fusión, clasificación del rol, perfiles por empresa | Pendientes |
@@ -26,7 +26,10 @@ Todavía no hay avisos anotados, así que no se reporta precisión, recall ni F1
 - `exportar_publico.py`: genera `datos/publico/` sin el texto de los avisos.
 - `tests/`: pruebas de E4 y del diccionario.
 - `datos/`: ver [datos/README.md](datos/README.md).
-- `docs/ejecucion_2026-12-17.log`: registro de la ejecución original.
+- `figuras.py` y `figuras/`: gráficos del plan de tesis.
+- `docs/`: registros de las ejecuciones del 17/12 y del 30/12/2026.
+
+![Tecnologías presentes en más avisos, según las reglas v0.2](figuras/top_tecnologias.png)
 
 ## Uso
 Requiere Python 3.10 o superior.
@@ -41,12 +44,13 @@ python data_jobs_radar.py procesar    --entrada datos/corpus_historico.json --sa
 python data_jobs_radar.py particionar --entrada datos/procesado/avisos_limpios.jsonl --salida datos/procesado
 python data_jobs_radar.py preparar    --entrada datos/procesado/avisos_limpios.jsonl --salida datos/anotacion --n 20
 python exportar_publico.py
+python figuras.py
 ```
 
-Las cifras del plan de tesis se reproducen con las dos instantáneas de diciembre, que son privadas.
+Las cifras del plan de tesis se reproducen con las tres instantáneas de diciembre, que son privadas.
 Una descarga nueva dará otras cifras, porque la API solo devuelve avisos abiertos.
 
-La partición de 24 y 123 avisos que genera `particionar` es provisional: el diccionario se ajustó mirando
+La partición que genera `particionar` es provisional: el diccionario se ajustó mirando
 todos los avisos, y la prueba final se formará solo con avisos posteriores al congelamiento de versiones.
 
 ## Fuente de los avisos
