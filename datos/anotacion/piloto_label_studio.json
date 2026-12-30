@@ -1,0 +1,2706 @@
+[
+ {
+  "data": {
+   "id": "data-engineer-guinea-mobile-sac-cuy-movil-lima",
+   "titulo": "Data Engineer",
+   "empresa": "Guinea Mobile SAC (Cuy Móvil)",
+   "texto": "- 3+ años de experiencia trabajando en Data Engineering o posiciones similares.\n- SQL avanzado.\n- Experiencia sólida con Python para procesamiento y automatización de datos.\n- Experiencia trabajando con Google BigQuery.\n- Experiencia diseñando pipelines ETL/ELT.\n- Conocimiento de modelamiento de datos y diseño de data warehouses.\n- Experiencia integrando APIs, bases de datos y archivos como fuentes de información.\n- Experiencia trabajando con grandes volúmenes de eventos o información transaccional.\n- Conocimiento de estrategias de deduplicación, idempotencia y procesamiento incremental.\n- Capacidad para implementar validaciones y controles de calidad de datos.\n- Git y experiencia trabajando con pull requests/code review.\n- Capacidad para investigar inconsistencias de datos sin asumir que una fuente es correcta solo porque está en producción.\nTu principal responsabilidad será diseñar, desarrollar y mantener los pipelines de datos de Guinea.\n Trabajarás con fuentes como APIs, PostgreSQL, archivos CSV/JSON, SFTP, Cloud Storage y eventos generados por nuestros sistemas y plataformas telco.\n Entre tus responsabilidades estarán:\n - Construir y mantener pipelines ETL/ELT sobre Google Cloud.\n- Diseñar y mantener modelos de datos en BigQuery.\n- Procesar grandes volúmenes de eventos de consumo de datos, llamadas y SMS.\n- Construir capas de datos raw/bronze, silver y gold para separar ingestión, transformación y datos orientados a negocio.\n- Implementar procesos de deduplicación, enriquecimiento y normalización de información.\n- Integrar información proveniente de diferentes sistemas y proveedores.\n- Construir controles automáticos de calidad de datos.\n- Detectar diferencias entre fuentes y ayudar a determinar cuál representa correctamente la realidad del negocio.\n- Automatizar conciliaciones entre bases operativas, BigQuery y reportes externos.\n- Mantener trazabilidad desde el dato original hasta los reportes y métricas finales.\n- Diseñar datasets que puedan ser consumidos fácilmente por BI, Finanzas, Operaciones y Producto.\n- Optimizar queries, almacenamiento y costos de BigQuery.\n- Monitorear pipelines y generar alertas ante datos incompletos, duplicados o procesos fallidos.\n- Documentar fuentes, transformaciones, dependencias y definiciones de negocio.\n- Trabajar junto al equipo de Tecnología en Git, code review y CI/CD.\n- Google Cloud Platform: Cloud Storage, Pub/Sub, Cloud Run, Cloud Functions o servicios similares.\n- Terraform o Infrastructure as Code.\n- Looker Studio u otras herramientas de BI.\n- PostgreSQL.\n- Arquitecturas bronze/silver/gold o medallion.\n- Data contracts, data lineage o catálogos de datos.\n- dbt u otras herramientas de transformación de datos.\n- Observabilidad y monitoreo de pipelines.\n- Procesamiento de CDRs, EDRs u otros eventos telco.\n- Sistemas BSS/OCS, billing o charging.\n- Datos relacionados con telecomunicaciones: MSISDN, IMSI, IMEI, planes, balances, consumo de data, voz o SMS.\n- Construcción de datasets para modelos predictivos o Machine Learning.\nEn Guinea Mobile construimos la plataforma tecnológica que soporta múltiples operadores y marcas móviles sobre una misma infraestructura.\n Nuestro ecosistema procesa información de activaciones, suscriptores, planes, recargas, facturación y consumo de datos, voz y SMS. Trabajamos con distintas fuentes y plataformas —incluyendo nuestro BSS/OCS, sistemas internos, proveedores telco y servicios externos— y centralizamos gran parte de esta información en Google Cloud y BigQuery.\n Estamos fortaleciendo nuestra plataforma de datos para que la información utilizada por Tecnología, Finanzas, Operaciones y Negocio sea consistente, trazable y confiable.\n Buscamos un Data Engineer que nos ayude a construir esa base y que pueda hacerse responsable técnicamente de los pipelines que convierten datos operativos y telco en información usable para reporting, conciliaciones y analítica."
+  },
+  "predictions": [
+   {
+    "model_version": "reglas_v0.2",
+    "result": [
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 82,
+       "end": 85,
+       "text": "SQL",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 121,
+       "end": 127,
+       "text": "Python",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 210,
+       "end": 218,
+       "text": "BigQuery",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 672,
+       "end": 675,
+       "text": "Git",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 990,
+       "end": 1000,
+       "text": "PostgreSQL",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 1190,
+       "end": 1202,
+       "text": "Google Cloud",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 2350,
+       "end": 2355,
+       "text": "CI/CD",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 2458,
+       "end": 2467,
+       "text": "Terraform",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 2496,
+       "end": 2502,
+       "text": "Looker",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 2655,
+       "end": 2658,
+       "text": "dbt",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "id": "data-engineer-rankmi-ciudad-de-mexico-santiago-lima",
+   "titulo": "Data Engineer",
+   "empresa": "Rankmi",
+   "texto": "- Experiencia en roles de Data Engineer, Analytics Engineer, BI Engineer o similares.\n- Mínimo 2 años de experiencia en roles de datos, analítica o ingeniería BI.\n- Manejo sólido de SQL para extracción, validación, modelado y optimización de consultas.\n- Experiencia operando pipelines de datos en ambientes cloud, idealmente AWS.\n- Conocimiento práctico de Redshift y de estructuras de data warehouse.\n- Experiencia trabajando con data lakes, integración de fuentes y capas de transformación.\n- Experiencia con Airflow y dbt.\n- Experiencia construyendo soluciones de reportería y dashboards.\n- Capacidad para trabajar con herramientas BI como Metabase, Luzmo, Superset, Tableau y procesos heredados en Pentaho.\n- Experiencia colaborando con stakeholders no técnicos y aterrizando requerimientos ambiguos.\n- Operar y monitorear pipelines de datos para ingesta, transformación y publicación de información analítica.\n- Construir y optimizar procesos sobre AWS, DBS, Airflow y Redshift para asegurar disponibilidad, calidad y performance.\n- Desarrollar y mantener reportes y dashboards para equipos internos y clientes.\n- Traducir requerimientos de negocio en modelos de datos, consultas SQL, métricas y visualizaciones accionables.\n- Resolver incidentes, reprocesos y desviaciones de calidad en reportes productivos.\n- Documentar definiciones, dependencias y criterios de construcción para asegurar mantenibilidad.\n- Aterrizar lineamientos técnicos del área de Data en temas de modelado, publicación, integraciones y operación.\n- Colaborar con Producto, Tecnología, CX, Implementación y otras áreas para priorizar mejoras y responder necesidades transversales.\n- Construcción y mantención de datasets para reportería interna y externa.\n- Desarrollo de modelos analíticos sobre data warehouse y fuentes complementarias.\n- Trabajo con arquitecturas de data warehouse y data lakes para consolidación, acceso y explotación de información.\n- Orquestación de jobs y dependencias en Airflow.\n- Modelado y transformación de datos con SQL y dbt.\n- Publicación y soporte de dashboards en Metabase, Luzmo, Superset y Tableau.\n- Soporte y mantención de procesos heredados en Pentaho cuando corresponda.\nSomos la plataforma que unifica en un solo lugar todos los procesos de Gestión de Personas —desde la Nómina, Talento, Beneficios hasta la Comunicación —. Todo rediseñado y potenciado con Inteligencia Artificial. \n Misión del cargo \n - Ser responsable de la operación, mantención y evolución de la capa de datos y reportería de Rankmi, habilitando reportes internos y entregables para clientes con foco en confiabilidad, trazabilidad y velocidad de respuesta.\n- Este rol transforma necesidades de negocio en datasets, pipelines, modelos y dashboards útiles para la toma de decisiones, operando dentro del ecosistema de datos de Rankmi y en línea con el roadmap definido por el Head of Data.\n- El foco del cargo es mixto: combina necesidades internas de Rankmi con requerimientos orientados a clientes y contempla participación activa en modelado, arquitectura y definición de estándares del ecosistema de datos."
+  },
+  "predictions": [
+   {
+    "model_version": "reglas_v0.2",
+    "result": [
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 182,
+       "end": 185,
+       "text": "SQL",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 326,
+       "end": 329,
+       "text": "AWS",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 358,
+       "end": 366,
+       "text": "Redshift",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 512,
+       "end": 519,
+       "text": "Airflow",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 522,
+       "end": 525,
+       "text": "dbt",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 671,
+       "end": 678,
+       "text": "Tableau",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 703,
+       "end": 710,
+       "text": "Pentaho",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "id": "data-consultant-artefact-artefact-latam-lima-bogota-santiago-ciudad-de-mexico",
+   "titulo": "Data Consultant Artefact",
+   "empresa": "Artefact LatAm",
+   "texto": "- Experiencia en consultoría estratégica o de analítica avanzada (no necesariamente ambas, pero sí con exposición real a negocio)\n- Pensamiento estructurado — comunica por pirámide, no por stream of consciousness\n- Capacidad de síntesis ejecutiva: sabe lo que poner en una slide y lo que no\n- Comodidad real con datos e IA como palancas de negocio — no hace falta que programe, sí que entienda qué es posible y qué no\n- Autonomía para operar en entornos ambiguos sin necesitar validación constante\n- Español fluido; inglés profesional\n- Estructura problemas, no tareas. Descompone desafíos de negocio complejos en árboles de hipótesis MECE, define flujos de trabajo priorizados por impacto, y diseña los entregables de su stream con poco o ningún input externo. Sabe distinguir cuándo innovar en el approach y cuándo mantener el estándar dado el tiempo disponible.\n- Lleva al cliente. Conduce sesiones de trabajo, workshops y reuniones de avance de forma autónoma. Construye relaciones sólidas con los equipos del cliente — no necesariamente con el C-Level, pero sí con quienes ejecutan. Anticipa sus necesidades antes de que las verbalicen y detecta conversaciones que pueden convertirse en oportunidades de expansión.\n- Conecta negocio y tecnología. Traduce objetivos de negocio en requerimientos técnicos comprensibles para equipos de datos. Lidera la construcción de casos de negocio con estimación de impacto financiero. Valida que las conclusiones analíticas sean sólidas, accionables y coherentes con el problema original — no solo técnicamente correctas.\n- Gestiona el riesgo antes de que se convierta en problema. Mapea riesgos del proyecto, identifica actividades fuera de alcance, y lleva propuestas de solución a su manager — no solo alertas. Cuando aparece un bloqueante (datos no disponibles, desfase de alcance, cambio de interlocutor), encuentra alternativas y las valida rápido.\n- Desarrolla al equipo. Delega con claridad, explica el \"para qué\" sin microgestionar, revisa la calidad del trabajo de perfiles junior con criterio propio y da feedback accionable y regular. Hace 1:1s con su equipo, no porque toca, sino porque construye capacidad.\n- Contribuye hacia afuera. Apoya activamente en propuestas comerciales. Participa en iniciativas internas y, en algunos casos, las lidera. Genera contenido o formaciones que difunden conocimiento del proyecto dentro de Artefact.\nArtefact no es una consultora de datos con ambición estratégica, ni una consultora de estrategia con capacidad técnica. Es las dos cosas a la vez, y este rol vive exactamente en esa intersección.\nEl Consultor Senior es quien convierte un problema de negocio mal definido en un plan de trabajo ejecutable, quien traduce un hallazgo técnico en una decisión de C-Level, y quien mantiene al equipo enfocado en lo que importa cuando el proyecto se complica. Sin dependencia constante de su manager."
+  },
+  "predictions": [
+   {
+    "model_version": "reglas_v0.2",
+    "result": []
+   }
+  ]
+ },
+ {
+  "data": {
+   "id": "senior-data-scientist-artefact-latam-remote",
+   "titulo": "Senior Data Scientist",
+   "empresa": "Artefact LatAm",
+   "texto": "- Formación en Ingeniería Civil Industrial/Matemática/Computación, Física, Estadística, carreras afines, o experiencia equivalente en análisis avanzado de datos.\n- Experiencia laboral de al menos 4 años en roles de análisis de datos, preferiblemente en industrias relevantes.\n- Experto en Python, SQL y Git, con habilidades demostradas en el desarrollo de modelos analíticos y aplicaciones.\n- Amplio conocimiento de bases de datos relacionales y no relacionales, así como experiencia en procesamiento de datos (ETL).\n- Profundo conocimiento en machine learning, feature engineering, reducción de dimensiones, estadística avanzada y optimización.\n- Inglés avanzado.\n- Análisis de Datos: Aplicar técnicas avanzadas de análisis exploratorio para comprender la estructura y características de grandes volúmenes datos, provenientes de diversas fuentes.\n- Desarrollo de Modelos Predictivos Avanzados: utilizar técnicas avanzadas de aprendizaje automático y estadística para desarrollar modelos predictivos robustos que permitan predecir tendencias, identificar patrones y realizar pronósticos precisos.\n- Optimización de Algoritmos y Modelos: dirigir la optimización de algoritmos y modelos existentes para mejorar la precisión, eficiencia y escalabilidad. \n- Visualización y Comunicación de Datos: crear visualizaciones claras y significativas para comunicar los hallazgos y resultados de manera efectiva al cliente y a otros stakeholders clave.\n- Desarrollo de Herramientas Analíticas: diseñar y desarrollar herramientas analíticas personalizadas y sistemas de soporte para la toma de decisiones basadas en datos, utilizando lenguajes de programación como Python, R o SQL.\n- Gestión de Proyectos: liderar frentes de un proyecto relacionados al análisis de datos complejos, desde la conceptualización hasta la implementación, planificando estratégicamente los hitos y entregables acordados con los clientes.\n- Investigación y Desarrollo Continuo: mantenerse actualizado en las últimas tendencias y avances en análisis de datos, inteligencia artificial y metodologías relacionadas. Compartir conocimientos y experiencias con el equipo para fomentar un ambiente de aprendizaje continuo.\n- Contribución a Propuestas y Desarrollo de Negocios: colaborar en el desarrollo de propuestas internas para potenciales clientes, utilizando su experiencia y conocimientos para identificar oportunidades y diseñar soluciones innovadoras.\n- Apoyar al equipo desde un rol de mentor, traspasando conocimientos y buenas prácticas, proporcionándole capacitación personalizada según las necesidades individuales de los miembros.\nEn Artefact LatAm, somos una consultora líder enfocada en acelerar la adopción de datos e inteligencia artificial para generar impacto positivo. El Senior Data Scientist es un profesional altamente experimentado en el análisis de datos, con profundos conocimientos en técnicas estadísticas, de programación y de aprendizaje automático. Su rol principal es utilizar estas habilidades para extraer conocimientos significativos y tomar decisiones estratégicas basadas en datos dentro de la organización. \n Además de desarrollar modelos analíticos avanzados, el Data Scientist Senior ejerce un rol importante dentro del equipo asignado al cliente, aportando con su conocimiento técnico para poder tomar decisiones concretas que ayuden al desarrollo del proyecto. Su experiencia ayuda en la conceptualización hasta la implementación, y asegura la entrega de soluciones prácticas y detallistas que cumplan con las necesitas del cliente."
+  },
+  "predictions": [
+   {
+    "model_version": "reglas_v0.2",
+    "result": [
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 289,
+       "end": 295,
+       "text": "Python",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 297,
+       "end": 300,
+       "text": "SQL",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 303,
+       "end": 306,
+       "text": "Git",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "id": "forward-deployed-ai-engineer-devsu-remote",
+   "titulo": "Forward Deployed AI Engineer",
+   "empresa": "Devsu",
+   "texto": "- 8+ years of professional software development experience, with a deep understanding of full-stack architectures.\n- Hands-on experience delivering production AI/ML systems, including generative AI or agentic AI applications.\n- Strong proficiency with AI coding tools such as Claude Code, Cursor, Codex, or GitHub Copilot.\n- Deep understanding of agentic architecture patterns, including single- and multi-agent workflows, supervisor/worker patterns, state and memory management, orchestration, and safe action execution.\n- Strong knowledge of modern GenAI patterns, including advanced RAG, embeddings, vector and hybrid search, reranking, tool/function calling, structured outputs, and context engineering.\n- Proficiency in Python and AI engineering frameworks such as LangChain, LangGraph, LlamaIndex, or equivalent.\n- Working knowledge of cloud AI/ML platforms such as Amazon Bedrock, Azure AI Foundry, and Vertex AI.\n- Familiarity with enterprise data platforms such as Snowflake, Databricks, and vector databases.\n- Experience establishing LLMOps/MLOps practices, including versioning, CI/CD, containerization, and cost and performance optimization.\n- Ability to structure codebases and specifications to produce reliable, context-efficient AI outputs.\n- Strong judgment in architecture trade-offs, model selection, retrieval strategies, latency, cost, security, and vendor lock-in.\n- Ability to explain technical decisions clearly to technical and non-technical stakeholders.\n- Comfortable engaging with executives and frontline users.\n- Strong attention to detail, ownership, problem-solving, and a proactive mindset.\n- Experience working with Agile/Scrum teams and large, complex systems.\n- Assess AI feasibility and define technical direction for AI initiatives, including data products, retrieval pipelines, model orchestration, agentic workflows, evaluation, deployment, and monitoring.\n- Design and build LLM workflows, retrieval systems, and agentic applications using enterprise data and infrastructure.\n- Define secure, scalable architectures across cloud and AI platforms.\n- Establish evaluation and observability standards, including automated evaluations, tracing, quality scoring, latency and cost monitoring, and regression testing.\n- Implement human-in-the-loop controls and sound data security practices.\n- Develop prototypes that can evolve into production systems and transfer technical knowledge to teams responsible for ongoing maintenance and scaling.\n- Evaluate emerging models, frameworks, and tools, recommending practical solutions based on business needs.\n- Optimize AI systems for reliability, security, performance, and cost efficiency.\n- Collaborate with technical teams, executives, and end users to align AI solutions with business objectives.\n- Support knowledge transfer and help teams develop the capabilities needed to maintain and scale AI solutions.\n- Experience implementing AI solutions across different enterprise environments and technology stacks.\n- Experience transferring AI solutions to internal teams and supporting their adoption and scaling.\n- Familiarity with advanced AI evaluation frameworks, observability platforms, and automated quality assessment tools.\n- Experience establishing AI engineering practices in environments with limited existing infrastructure or governance.\nWith over 10 years of experience driving innovation across the United States and Latin America, Devsu delivers high-impact software development and digital transformation solutions across multiple industries.\n At Devsu, you'll collaborate with talented professionals across more than 18 countries, contribute to challenging technology projects, and grow professionally.\n We are looking for a Forward Deployed AI Engineer to join our team and design, build, and deploy high-impact AI solutions. You'll work closely with technical and business stakeholders to turn AI opportunities into production-ready systems, accelerate AI adoption, and help teams scale their AI capabilities."
+  },
+  "predictions": [
+   {
+    "model_version": "reglas_v0.2",
+    "result": [
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 184,
+       "end": 197,
+       "text": "generative AI",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 276,
+       "end": 282,
+       "text": "Claude",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 307,
+       "end": 321,
+       "text": "GitHub Copilot",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 586,
+       "end": 589,
+       "text": "RAG",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 725,
+       "end": 731,
+       "text": "Python",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 770,
+       "end": 779,
+       "text": "LangChain",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 872,
+       "end": 886,
+       "text": "Amazon Bedrock",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 888,
+       "end": 893,
+       "text": "Azure",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 910,
+       "end": 919,
+       "text": "Vertex AI",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 974,
+       "end": 983,
+       "text": "Snowflake",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 985,
+       "end": 995,
+       "text": "Databricks",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 1091,
+       "end": 1096,
+       "text": "CI/CD",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "id": "data-scientist-gcp-machine-learning-experimentacion-interfell-remote",
+   "titulo": "Data Scientist (GCP, Machine Learning & Experimentación)",
+   "empresa": "Interfell",
+   "texto": "- Experiencia profesional en Data Science, analítica avanzada y desarrollo de modelos de Machine Learning.\n- Dominio avanzado de SQL para consulta, transformación y análisis de datos.\n- Experiencia diseñando y analizando experimentos A/B, incluyendo significancia estadística, cálculo de muestras y métricas de evaluación.\n- Conocimiento y aplicación de técnicas de inferencia causal y modelos de uplift.\n- Experiencia construyendo y evaluando modelos predictivos de Machine Learning.\n- Experiencia práctica con Google Cloud Platform (GCP), especialmente BigQuery. \n- Experiencia desplegando modelos en producción mediante Vertex AI, Cloud Run u otros servicios de GCP.\n- Conocimientos de MLOps, monitoreo de modelos y detección de drift.\n- Experiencia trabajando con soluciones GenAI/LLM y metodologías para evaluar su rendimiento.\n- Capacidad para traducir problemas de negocio en soluciones basadas en datos.\n- Habilidades de pensamiento analítico, documentación, comunicación efectiva y trabajo colaborativo.\n- Traducir necesidades del negocio en problemas analíticos y soluciones de Machine Learning que permitan optimizar decisiones y procesos.\n- Diseñar, ejecutar y analizar experimentos A/B, incluyendo cálculo de muestras, poder estadístico y métricas de control (guardrails).\n- Aplicar técnicas de inferencia causal y modelos de uplift, como Difference-in-Differences, Propensity Score, variables instrumentales y meta-learners.\n- Desarrollar modelos predictivos utilizando datos almacenados en BigQuery y pipelines reproducibles.\n- Implementar modelos en producción mediante Google Cloud Platform (GCP), utilizando Vertex AI, Cloud Run u otros servicios.\n- Monitorear el rendimiento de modelos, identificar desviaciones (drift) y proponer mejoras.\n- Definir y analizar métricas de producto y negocio relacionadas con NPS, pricing y loyalty.\n- Integrar soluciones de inteligencia artificial generativa (GenAI/LLM) y evaluar su rendimiento.\n- Presentar resultados mediante visualizaciones y storytelling para equipos técnicos, líderes de negocio y dirección.\n- Experiencia en proyectos de analítica de producto, optimización de precios y fidelización de clientes.\n- Familiaridad con metodologías ágiles y equipos multidisciplinarios.\n- Experiencia comunicando resultados analíticos a audiencias ejecutivas y de negocio.\nInmetrics es una empresa del sector tecnológico que ofrece servicios de desarrollo y soluciones digitales para proyectos empresariales. Sus equipos trabajan bajo metodologías ágiles y estructuras colaborativas, enfocadas en desarrollar soluciones confiables y de alto impacto.\n Buscamos un Data Scientist con experiencia en analítica avanzada, experimentación y Machine Learning, capaz de transformar necesidades del negocio en soluciones basadas en datos.\n La persona seleccionada tendrá autonomía para diseñar experimentos A/B, desarrollar modelos predictivos, aplicar técnicas de inferencia causal e implementar soluciones en Google Cloud Platform (GCP).\n Trabajará con equipos técnicos y de negocio para llevar modelos a producción, evaluar su rendimiento y comunicar resultados que contribuyan a mejorar productos, procesos y decisiones estratégicas."
+  },
+  "predictions": [
+   {
+    "model_version": "reglas_v0.2",
+    "result": [
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 129,
+       "end": 132,
+       "text": "SQL",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 512,
+       "end": 524,
+       "text": "Google Cloud",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 555,
+       "end": 563,
+       "text": "BigQuery",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 623,
+       "end": 632,
+       "text": "Vertex AI",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 779,
+       "end": 784,
+       "text": "GenAI",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "id": "senior-ai-engineer-genai-python-llms-sector-bancario-devsu-remote",
+   "titulo": "Senior AI Engineer (GenAI, Python, LLMs) / Sector Bancario",
+   "empresa": "Devsu",
+   "texto": "- Formación profesional en Ingeniería de Sistemas, Ingeniería de Software, Ciencias de la Computación, Ciencia de Datos o carreras afines.\n- Experiencia sénior en desarrollo de software y experiencia práctica desarrollando soluciones de IA/ML o IA Generativa.\n- Experiencia desarrollando soluciones con LLMs, RAG y/o agentes de IA.\n- Dominio de Python.\n- Experiencia desarrollando APIs, backend, microservicios y sistemas distribuidos.\n- Conocimientos de Prompt Engineering y evaluación de soluciones basadas en LLMs.\n- Experiencia con plataformas de IA como OpenAI, Azure AI y/o AWS Bedrock.\n- Conocimiento de frameworks como LangChain, Hugging Face, PyTorch u otros equivalentes.\n- Conocimientos de Cloud, CI/CD, Docker y Kubernetes.\n- Conocimientos de MLOps/LLMOps, observabilidad y monitoreo.\n- Conocimientos de seguridad aplicada a IA, incluyendo IAM, Secure by Design, prompt injection y protección de datos.\n- Capacidad para colaborar con equipos multidisciplinarios y traducir necesidades de negocio en soluciones técnicas.\n- Inglés técnico para leer documentación y utilizar herramientas tecnológicas.\n- Diseñar y desarrollar soluciones de IA Generativa y Agéntica utilizando LLMs, RAG y agentes de IA.\n- Traducir necesidades de negocio en soluciones técnicas de Inteligencia Artificial.\n- Integrar soluciones de IA con APIs, microservicios, fuentes de datos y sistemas empresariales.\n- Desarrollar aplicaciones backend y full stack que incorporen componentes de Inteligencia Artificial.\n- Seleccionar frameworks y patrones adecuados para cada solución.\n- Diseñar y optimizar pipelines de inferencia considerando latencia, costos, escalabilidad y confiabilidad.\n- Participar en despliegues a producción mediante estrategias Canary, A/B, Shadow Mode y rollback.\n- Implementar mecanismos de logging, trazabilidad, observabilidad y monitoreo.\n- Diseñar y ejecutar pruebas para evaluar la calidad y el rendimiento de las soluciones de IA.\n- Implementar guardrails y controles de seguridad para mitigar riesgos asociados a la IA.\n- Aplicar prácticas Secure by Design, IAM, mínimo privilegio y protección frente a prompt injection y fuga de datos.\n- Monitorear métricas de alucinaciones, sesgos, fairness y calidad de las soluciones en producción.\n- Colaborar con equipos de Producto, Datos, Cloud, Arquitectura, Seguridad, SRE y Negocio.\n- Promover mejoras, componentes reutilizables y buenas prácticas de ingeniería.\n- Dar seguimiento a las soluciones de extremo a extremo, desde el diseño hasta su operación en producción.\n- Experiencia llevando soluciones de IA Generativa a producción y escalándolas.\n- Experiencia en el sector bancario, financiero o en entornos regulados.\n- Experiencia en evaluación de LLMs, Shadow Mode y métricas de calidad, alucinaciones, sesgos y fairness.\n- Conocimientos de arquitectura de soluciones de Inteligencia Artificial.\n- Posgrado o certificaciones en Inteligencia Artificial, IA Generativa, Cloud o Arquitectura.\nEn Devsu desarrollamos soluciones de software y transformación digital para empresas de distintas industrias en Estados Unidos y Latinoamérica. Nuestro equipo está presente en más de 18 países, impulsando la innovación mediante tecnología de alto impacto.\n Buscamos un/a Senior AI Engineer (GenAI, Python, LLMs) para integrarse a nuestro equipo y desarrollar soluciones de Inteligencia Artificial Generativa y Agéntica. Participarás de punta a punta en el diseño, desarrollo, integración, evaluación y despliegue de soluciones basadas en LLMs, RAG y agentes de IA, trabajando con equipos multidisciplinarios y bajo estándares de ingeniería, arquitectura y seguridad."
+  },
+  "predictions": [
+   {
+    "model_version": "reglas_v0.2",
+    "result": [
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 245,
+       "end": 258,
+       "text": "IA Generativa",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 309,
+       "end": 312,
+       "text": "RAG",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 345,
+       "end": 351,
+       "text": "Python",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 559,
+       "end": 565,
+       "text": "OpenAI",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 567,
+       "end": 572,
+       "text": "Azure",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 580,
+       "end": 583,
+       "text": "AWS",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 584,
+       "end": 591,
+       "text": "Bedrock",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 627,
+       "end": 636,
+       "text": "LangChain",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 638,
+       "end": 650,
+       "text": "Hugging Face",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 652,
+       "end": 659,
+       "text": "PyTorch",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 708,
+       "end": 713,
+       "text": "CI/CD",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 715,
+       "end": 721,
+       "text": "Docker",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 724,
+       "end": 734,
+       "text": "Kubernetes",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "id": "senior-ai-agentic-engineer-artefact-us-remote",
+   "titulo": "Senior AI & Agentic Engineer",
+   "empresa": "Artefact US",
+   "texto": "Required Experience \n - 3–5 years of experience in software engineering or data engineering, with extensive hands-on use of AI tools and LLM-based development over the past year (professional projects, internal initiatives, or substantial personal builds).\n- Professional English proficiency (C1/C2 minimum) — mandatory. You will work daily with international clients and colleagues.\n- Strong programming skills in Python and TypeScript/JavaScript, and experience building and consuming APIs.\n- Experience with front-end development (React or similar) and at least one backend framework.\n- Hands-on experience with RAG, embeddings, and vector search, and with at least one agentic framework (LangGraph/LangChain, Google ADK, Claude Agent SDK, or OpenAI Agents SDK).\n- Specialization in at least one major AI platform ecosystem — Google (Gemini, Vertex AI, Gemini Enterprise), Anthropic (Claude, Managed Agents, MCP), or OpenAI (Responses API, AgentKit) — and working experience with one cloud platform (GCP, Azure, or AWS).\n- Fluency with agentic coding tools such as Claude Code, Gemini CLI, Codex, or Cursor.\n- Experience building and maintaining data pipelines.\n- Bachelor's or Master's degree in computer science, engineering, or a related field, or equivalent practical experience.\n Certifications\n A certification on at least one major AI platform or cloud is a strong differentiator at application. If you do not hold one yet, obtaining one within your first 2 months in the role is a requirement — Artefact sponsors the exam and gives you time to prepare.\n - Examples: Claude Certified Developer – Foundations (Anthropic), Google Cloud Professional Machine Learning Engineer, Google Cloud Generative AI Leader, Microsoft Azure AI Engineer Associate, or equivalent AWS credentials.\n Preferred Experience \n - Experience with MCP servers, multi-agent patterns, or LLM evaluation tooling (LangSmith, Langfuse, promptfoo).\n- Experience with Terraform or CI/CD pipelines.\n Key Capabilities \n A strong candidate will bring:\n - Breadth across the full stack, with depth in at least one AI platform\n- Owns features end to end, from interface to infrastructure\n- Cares about evaluation and reliability, not just the happy path\n- Communicates clearly in demos, documents, and code review\n- Client-facing mindset: understands client needs and translates business requirements into technical solutions\n- Learns new tools and models fast, and shares what works\nA Senior AI & Agentic Engineer: a full-stack engineer who takes AI features from idea to production.\n You'll design and build the interfaces, services, and agentic systems at the heart of our client work: conversational apps, agents automating workflows, and the pipelines supporting them. You own components end to end: React front end, Python/Node service, RAG pipeline, and evals.\n This role combines breadth and depth: taking a feature from front end to cloud deployment, plus strong expertise in at least one major AI platform — Google (Gemini), Anthropic (Claude), or OpenAI. You'll have direct client exposure and support junior engineers' growth.\n Build Full-Stack AI Applications, End to End \n - Develop interfaces in TypeScript/React and backend services/APIs in Python or Node.\n- Implement agentic behavior: orchestration, tool/function calling, memory, guardrails.\n- Build RAG pipelines: ingestion, chunking, embeddings, vector/hybrid search.\n- Connect AI systems to enterprise data via APIs, semantic layers, and MCP.\n Make AI Systems Production-Grade \n - Write evals and regression tests; monitor cost, latency, quality.\n- Apply solid practice: version control, review, testing, CI/CD, observability.\n- Deploy on GCP/Azure/AWS using containers, serverless, infra-as-code.\n- Build and maintain data pipelines feeding AI systems.\n Work AI-Natively and Client-Facing \n - Use agentic coding tools (Claude Code, Gemini CLI, Codex, Cursor) daily, with good judgment.\n- Communicate progress, trade-offs, and blockers to clients and leads.\n- Support pre-sales: scope solutions, build demos, estimate effort.\n- Mentor engineers; contribute to accelerators and standards.\nArtefact is a next-generation data and AI consulting firm dedicated to accelerating the adoption of data and AI to create measurable business impact across the full enterprise value chain.\n We sit at the intersection of consulting, data science, AI technologies, data engineering, and digital transformation. We do not just advise — we build, implement, and deliver results our clients can measure. Our teams bring together consultants, data scientists, data engineers, AI engineers, analysts, and digital experts to solve complex business challenges with pragmatic, production-ready solutions.\n As Artefact continues to grow globally, we are building a team of entrepreneurial data and AI talent who can help clients move beyond experimentation and into scalable, governed, value-generating AI adoption."
+  },
+  "predictions": [
+   {
+    "model_version": "reglas_v0.2",
+    "result": [
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 137,
+       "end": 140,
+       "text": "LLM",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 415,
+       "end": 421,
+       "text": "Python",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 426,
+       "end": 436,
+       "text": "TypeScript",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 615,
+       "end": 618,
+       "text": "RAG",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 692,
+       "end": 701,
+       "text": "LangGraph",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 725,
+       "end": 731,
+       "text": "Claude",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 746,
+       "end": 752,
+       "text": "OpenAI",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 845,
+       "end": 854,
+       "text": "Vertex AI",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 911,
+       "end": 914,
+       "text": "MCP",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 1003,
+       "end": 1006,
+       "text": "GCP",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 1008,
+       "end": 1013,
+       "text": "Azure",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 1018,
+       "end": 1021,
+       "text": "AWS",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 1944,
+       "end": 1953,
+       "text": "Terraform",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 1957,
+       "end": 1962,
+       "text": "CI/CD",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "id": "senior-ai-engineer-llms-rag-ai-agents-niuro-remote",
+   "titulo": "Senior AI Engineer (LLMs / RAG / AI Agents)",
+   "empresa": "Niuro",
+   "texto": "- 4+ years in AI/ML-focused roles delivering software products to production.\n- Hands-on experience with LLMs (OpenAI, Claude, Mistral or open-source alternatives).\n- Experience with AI agent frameworks and/or agentic architectures.\n- Strong knowledge of prompt engineering, embeddings and vector databases.\n- Experience designing and implementing RAG architectures.\n- Experience testing and evaluating AI systems and LLM-powered applications.\n- Strong Python skills and experience building APIs with FastAPI, Django or similar frameworks.\n- Production experience with at least one major cloud platform (AWS, GCP or Azure).\n- Experience with Docker, Kubernetes and Terraform.\n- Solid software engineering fundamentals: testing, code reviews, Git, modular design and maintainable code.\n- Experience deploying, monitoring and maintaining AI systems in production.\n- Hands-on experience with LangChain and Transformers.\n- Ability to work autonomously and communicate effectively with both technical and non-technical stakeholders.\n- Professional English.\nYou'll join an AI & Data team as a senior engineer, working independently while collaborating closely with engineering and product teams. You'll design and implement LLM-based solutions such as RAG systems, AI agents, copilots and other generative AI applications. You'll fine-tune, evaluate and deploy both proprietary and open-source foundation models, and build scalable APIs and services that integrate AI into applications. You'll own the full lifecycle of AI features, from experimentation and prototyping through deployment and monitoring. You'll work with DevOps on CI/CD and infrastructure as code, and implement observability, error tracking and performance monitoring for AI systems. You'll also contribute to AI architecture discussions, share knowledge and mentor other engineers, and look for new opportunities to bring AI into products. Success means going beyond prototypes: reliable, observable AI features running in production and delivering real business value.\n- MLOps practices and model deployment workflows.\n- AI evaluation and testing tools such as Promptfoo, Giskard or similar.\n- Experience with multi-agent systems.\n- Experience identifying and implementing AI use cases within digital products.\nNiuro is a talent engineering company that connects top tech professionals with leading companies, combining AI agents with human review by experienced talent engineers across 17+ countries.\n For this role, we're recruiting on behalf of an Argentina-based HR and technology services partner that places specialized tech talent with its enterprise clients across Latin America. The end client will be confirmed during the selection process; the position sits within an AI & Data team focused on bringing generative AI into digital products.\n As a Senior AI Engineer, you'll build LLM-powered solutions (AI copilots, intelligent agents and RAG-based search and knowledge systems) that integrate into the client's applications through production-grade APIs and services. You'll work closely with product and engineering teams, owning each AI feature end to end, from prototype to deployment and monitoring."
+  },
+  "predictions": [
+   {
+    "model_version": "reglas_v0.2",
+    "result": [
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 105,
+       "end": 109,
+       "text": "LLMs",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 111,
+       "end": 117,
+       "text": "OpenAI",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 119,
+       "end": 125,
+       "text": "Claude",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 348,
+       "end": 351,
+       "text": "RAG",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 453,
+       "end": 459,
+       "text": "Python",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 501,
+       "end": 508,
+       "text": "FastAPI",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 604,
+       "end": 607,
+       "text": "AWS",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 609,
+       "end": 612,
+       "text": "GCP",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 616,
+       "end": 621,
+       "text": "Azure",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 642,
+       "end": 648,
+       "text": "Docker",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 650,
+       "end": 660,
+       "text": "Kubernetes",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 665,
+       "end": 674,
+       "text": "Terraform",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 742,
+       "end": 745,
+       "text": "Git",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 889,
+       "end": 898,
+       "text": "LangChain",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 1626,
+       "end": 1631,
+       "text": "CI/CD",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "id": "ia-developer-improving-remote",
+   "titulo": "IA Developer",
+   "empresa": "Improving",
+   "texto": "- Experiencia comprobable desarrollando soluciones de IA o aprendizaje automático en producción.\n- Dominio de Python y de al menos un framework de IA generativa (por ejemplo, LangChain, LlamaIndex o Semantic Kernel).\n- Experiencia con servicios de IA en la nube, preferentemente en Microsoft Azure, para desplegar y operar soluciones de IA generativa y de aprendizaje automático.\n- Conocimiento sólido de arquitecturas RAG, embeddings, bases vectoriales y evaluación de modelos.\n- Capacidad para recomendar tecnologías con criterio, explicando ventajas, desventajas y costos.\n- Nivel de inglés intermedio alto o avanzado.\n- Diagnosticar el estado de proyectos de IA estancados, identificando causas técnicas, de datos, de arquitectura o de proceso.\n- Recomendar herramientas, modelos y tecnologías para desbloquear cada proyecto, documentando el razonamiento y los compromisos de cada opción.\n- Diseñar e implementar soluciones de IA generativa, incluyendo RAG, agentes, flujos de procesamiento de lenguaje natural y modelos predictivos.\n- Integrar soluciones de IA con sistemas empresariales existentes en Microsoft 365, Azure, Teams, SharePoint y Exchange Online.\n- Definir y ejecutar pruebas de evaluación de modelos (calidad, sesgo, latencia y costo) antes de cada entrega.\n- Establecer prácticas de MLOps o LLMOps para versionado, monitoreo y despliegue continuo.\n- Documentar arquitecturas, decisiones técnicas y procedimientos de operación.\n- Colaborar con equipos de negocio, seguridad y cumplimiento para asegurar que las soluciones cumplan con nuestra línea base de SOC 2 Type II y con los lineamientos de datos de cada cliente.\nEn Improving South America, brindamos servicios de TI para transformar la percepción del profesional de TI. Nos enfocamos en consultoría de TI, desarrollo de software y formación ágil. \n La empresa promueve una cultura de trabajo excepcional basada en el trabajo en equipo, la excelencia y la diversión, con enfoque en crecimiento personal y recompensas compartidas. Actualmente buscamos un desarrollador(a) de IA para sumarse a proyectos de inteligencia artificial de nuestro equipo de protección de datos. Además de construir, esta persona será un referente técnico que diagnostica bloqueos, recomienda herramientas y tecnologías, y lleva los proyectos de prueba de concepto a producción de forma segura y medible."
+  },
+  "predictions": [
+   {
+    "model_version": "reglas_v0.2",
+    "result": [
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 110,
+       "end": 116,
+       "text": "Python",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 147,
+       "end": 160,
+       "text": "IA generativa",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 175,
+       "end": 184,
+       "text": "LangChain",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 282,
+       "end": 297,
+       "text": "Microsoft Azure",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 419,
+       "end": 422,
+       "text": "RAG",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 1107,
+       "end": 1120,
+       "text": "Microsoft 365",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "id": "forward-deployed-engineer-fde-niuro-remote",
+   "titulo": "Forward Deployed Engineer (Fde)",
+   "empresa": "Niuro",
+   "texto": "- Mid-level seniority with 3-5 years of experience developing and integrating software in production (backend or full-stack)\n- B1 English level or higher\n- Advanced Python plus a second language (TypeScript/JavaScript, Java, or Go)\n- SQL and REST APIs\n- Git, Linux, Docker, and CI/CD\n- Terraform and at least one cloud platform: AWS, Azure, or GCP\n- LLM APIs, RAG, Vector Databases, and AI Agents\n- LLM Evaluation\n- API/Webhook/Queue Integrations and ETL/ELT\n- OAuth2/OIDC, IAM, and OWASP Top 10\n- Solution Architecture\n- Process Automation\n- Observability and monitoring\n- Hands-on experience with Java o Go, Automatización de procesos, Cloud AWS / Azure / GCP, Observabilidad y monitoreo, Java or Go, Infrastructure as Code, Relational Databases, NoSQL, Embeddings, Prompt Engineering, Structured Outputs, Secrets Management, Code Review, Automated Testing, Token Cost Optimization, GitHub Actions, GitLab CI, Azure DevOps, SOAP, Legacy Integration, Dependency Scanning, Event-Driven Architecture.\n Skills\n - Python\n- TypeScript/JavaScript\n- Java o Go\n- SQL\n- LLM APIs\n- RAG\n- Vector Databases\n- AI Agents\n- OAuth2/OIDC\n- ETL/ELT\n- Terraform\n- Docker\n- CI/CD\n- Linux\n- OWASP Top 10\n- IAM\n- Automatización de procesos\n- REST APIs\n- LLM Evaluation\n- API/Webhook/Queue Integrations\n- Solution Architecture\n- Git\n- Cloud AWS / Azure / GCP\n- Observabilidad y monitoreo\n- Java or Go\n- Process Automation\n- Observability and Monitoring\n- Infrastructure as Code\n- Relational Databases\n- NoSQL\n- Embeddings\n- Prompt Engineering\n- Structured Outputs\n- Secrets Management\n- Code Review\n- Automated Testing\n- Token Cost Optimization\n- GitHub Actions\n- GitLab CI\n- Azure DevOps\n- SOAP\n- Legacy Integration\n- Dependency Scanning\n- Event-Driven Architecture\n- Gather requirements with business teams, analyze processes and systems, and define measurable outcomes.\n- Define architecture across integration, data, AI, and security, document key decisions, and take solutions from prototype to production.\n- Build integrations through APIs, webhooks, data pipelines, and connectors, including legacy systems.\n- Develop LLM and RAG solutions covering prompts, ingestion and indexing, tool-using agents, structured outputs, and guardrails.\n- Define and run quality evaluations for AI solutions, including test cases, acceptance criteria, and regression checks.\n- Provision and deploy infrastructure with IaC, containers, and CI/CD, applying authentication, secrets management, and least-privilege access.\n- Operate and monitor production systems for availability, latency, errors, token cost, and AI quality, and lead incident root-cause analysis.\n- Write technical documentation and runbooks, hand off solutions for operation, and contribute reusable components.\n- Communicate progress, risks, and alternatives to technical and non-technical stakeholders.\n- LangGraph\n- LangChain\n- MCP\n- Kubernetes\n- FastAPI\n- Node.js\n- Kafka\n- Airflow\n- n8n\n- RPA\n- Langfuse\n- Fine-tuning\n- SAST/DAST\n- ISO 27001\n- Salesforce/SAP\n- React\n- OpenTelemetry\n- Pinecone\n- pgvector\n- Weaviate\n- Prometheus\n- Grafana\n- Helm\n- Pulumi\n- Ansible\n- dbt\n- Spark\n- RabbitMQ\n- GraphQL\n- UiPath\n- Power Automate\n- Zapier\n- Temporal\n- NIST AI RMF\nAs a Mid-level Forward Deployed Engineer on the Digital Transformation team, you will integrate AI, automation, and cloud technologies into business processes and take solutions to production. You will analyze problems and workflows with business teams, define the architecture, and build solutions across APIs, data pipelines, and cloud or hybrid infrastructure, with security designed in from the start. You will own outcomes in production, from prototyping LLM and RAG solutions and AI agents to monitoring availability, latency, and cost and leading incident root-cause analysis. You will report to the team's Deputy Manager and deliver projects for internal and external clients, measured by solutions adopted in production, time saved, and errors avoided."
+  },
+  "predictions": [
+   {
+    "model_version": "reglas_v0.2",
+    "result": [
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 165,
+       "end": 171,
+       "text": "Python",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 196,
+       "end": 206,
+       "text": "TypeScript",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 219,
+       "end": 223,
+       "text": "Java",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 234,
+       "end": 237,
+       "text": "SQL",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 242,
+       "end": 251,
+       "text": "REST APIs",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 254,
+       "end": 257,
+       "text": "Git",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 259,
+       "end": 264,
+       "text": "Linux",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 266,
+       "end": 272,
+       "text": "Docker",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 278,
+       "end": 283,
+       "text": "CI/CD",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 286,
+       "end": 295,
+       "text": "Terraform",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 329,
+       "end": 332,
+       "text": "AWS",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 334,
+       "end": 339,
+       "text": "Azure",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 344,
+       "end": 347,
+       "text": "GCP",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 350,
+       "end": 353,
+       "text": "LLM",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 360,
+       "end": 363,
+       "text": "RAG",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 749,
+       "end": 754,
+       "text": "NoSQL",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 2841,
+       "end": 2850,
+       "text": "LangGraph",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 2865,
+       "end": 2868,
+       "text": "MCP",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 2871,
+       "end": 2881,
+       "text": "Kubernetes",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 2884,
+       "end": 2891,
+       "text": "FastAPI",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 2904,
+       "end": 2909,
+       "text": "Kafka",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 2912,
+       "end": 2919,
+       "text": "Airflow",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 3024,
+       "end": 3032,
+       "text": "Pinecone",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 3070,
+       "end": 3077,
+       "text": "Grafana",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 3106,
+       "end": 3109,
+       "text": "dbt",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 3112,
+       "end": 3117,
+       "text": "Spark",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 3150,
+       "end": 3164,
+       "text": "Power Automate",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "id": "actuario-senior-bnp-paribas-cardif-santiago-4db0",
+   "titulo": "Actuario Senior",
+   "empresa": "BNP Paribas Cardif",
+   "texto": "¿Cómo saber si hago match con esta vacante? Buscamos a alguien que: \n a. Formación \n Profesional universitario, título en Ingeniería Civil Industrial, Actuariado, Estádística, Matemática o afines. \n b. Experiencia Requerida \n Tipo de experiencia: Experiencia previa en áreas de Actuariado, ya sea en cálculo de reservas, tarificación, modelación estadística del riesgo, monitoreo del riesgo o similares. \n Años de Experiencia: 3- 4 años experiencia en Pricing o Actuariado \n c. Conocimientos y Habilidades \n - Manejo de MS Office, nivel avanzado, especialmente Excel (excluyente)\n- Manejo en bases de datos y programación en SAS. (deseable e importante) \n- Manejo de inglés intermedio/avanzado (intermedio excluyente) \n- Alta capacidad de síntesis y análisis \n- Capacidad de planificación y seguimiento \n- Autonomía y autogestión \n- Proactividad \n- Capacidad de trabajo en equipo \n- Habilidades comunicacionales orales y escritas \n- Capacidad de generar ideas y mejoras continuas \n- Orientación a resultados\n- Efectividad en presentaciones\n¿Cuáles son los principales desafíos del cargo? \n - Garantizar la entrega oportuna de las reservas técnicas según los plazos normativos y del grupo. \n- Garantizar apego a las políticas y normas actuariales. \n- Responsable de generar los análisis y controles que garanticen el correcto cálculo y la suficiencia de las reservas. \n- Proponer e implementar mejoras y controles en pos de garantizar la correcta modelación del riesgo técnico-financiero. \n- Gestionar y analizar los datos de la compañía con el fin de abordar distintas problemáticas actuariales. \n- Explicar desvíos y movimientos de reservas conectando con las causas económicas y de negocio que los originan. \n- Participar activamente en proyectos transversales tanto a la gerencia técnica como a nivel compañía, aportando desde el punto de vista técnico y financiero. \n- Buscar la mejora continua los procesos y procedimientos del área, buscando la agilidad y perfeccionamiento de las metodologías de cálculo.\n¿Cuáles son los beneficios y ventajas de trabajar con nosotros? \n - Trabajamos eficientemente: 40 horas semanales en horarios flexibles y los viernes salimos a las 14:00. \n- ¡Tenemos 5 días libres extras al año! + 1 día libre considerando tu cumpleaños y quehaceres personales. \n- Apoyamos tu formación profesional: Acceso ilimitado a nuestra plataforma Coursera y dos días libres al año por estudios. \n- Cardif te cuida: Contarás con telemedicina gratis, seguro de vida, de salud y dental. \n- Queremos que seas tú mismo: Contamos con política de vestimenta flexible. \n Y muchos otros beneficios que podrás conocer al avanzar en nuestro proceso de selección…\nHoy BNP Paribas Cardif busca un(a) Actuario Sr, responsable por el cierre técnico y el cálculo de las reservas técnicas de la compañía que se reportan a la matriz de la compañía, garantizando la suficiencia de las mismas y el apego a los estándares y políticas actuariales de la compañía. Asimismo, será responsable de realizar los análisis explicativos necesarios para dar respuestas a las distintas áreas a las que reporta el área sobre los valores obtenidos."
+  },
+  "predictions": [
+   {
+    "model_version": "reglas_v0.2",
+    "result": [
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 561,
+       "end": 566,
+       "text": "Excel",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 625,
+       "end": 628,
+       "text": "SAS",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "id": "sap-datasphere-developer-consultant-improving-remote",
+   "titulo": "SAP Datasphere Developer / Consultant",
+   "empresa": "Improving",
+   "texto": "- Strong hands-on experience with SAP Datasphere , including: - Data Modeling\n- Analytical Models\n- Views\n- Spaces\n- Data integration capabilities\n- Solid understanding of SAP BW architecture , including: - InfoProviders\n- ADSOs\n- CompositeProviders\n- Transformations\n- Data extraction concepts\n- Practical experience integrating SAP Datasphere with SAP Analytics Cloud (SAC) for reporting and analytical consumption.\n- Hands-on experience with: - Replication Flows\n- Data Flows\n- CDS Views\n- Remote tables\n- SAP data connectivity scenarios\n- Strong SQL skills, including complex queries, joins, aggregations, data transformations, and performance optimization.\n- Strong understanding of data warehousing principles, data architecture, and SAP data integration patterns.\n- Design, develop, and implement data models and analytical solutions using SAP Datasphere.\n- Support SAP BW modernization and migration initiatives, including transitioning existing BW data models and reporting structures to SAP Datasphere.\n- Develop and maintain data integration pipelines using Replication Flows, Data Flows, Transformation Flows, and other SAP Datasphere capabilities.\n- Establish connectivity with SAP S/4HANA, SAP BW, and other SAP and non-SAP data sources.\n- Work with CDS Views, SAP BW extractors, remote tables, and other data acquisition and integration technologies.\n- Develop analytical models and consumption layers for SAP Analytics Cloud (SAC).\n- Optimize data models, SQL transformations, and overall data processing performance.\n- Collaborate with solution architects, functional consultants, and business stakeholders to translate requirements into scalable technical solutions.\n- Troubleshoot data integration, connectivity, and performance issues across SAP landscapes.\n- Experience with SAP Analytics Cloud Planning , including planning models, Data Actions, and integration with SAP Datasphere.\n- Experience with SAP HANA , including SQLScript, Calculation Views, and database performance optimization.\n- Knowledge of SAP Business Data Cloud (BDC) architecture and administration, including BDC Cockpit, landscape management, and platform capabilities.\n- Experience designing, developing, and publishing Custom Data Products within SAP BDC , including metadata management, data exposure, and consumption.\n- Knowledge of SAP BDC Connect and integration with external data platforms such as Databricks and Google Cloud, including data sharing and interoperability concepts.\n- Experience with SAP BW/4HANA , including its architecture and modernization considerations.\n- Familiarity with advanced SAP data provisioning technologies, including SAP Data Provisioning Agent and Operational Data Provisioning (ODP) .\nWe are looking for an experienced SAP Datasphere professional to design, develop, and implement scalable data models and analytical solutions across SAP environments.\n This role will support SAP BW modernization and migration initiatives, with a strong focus on SAP Datasphere, data integration, data modeling, and analytical consumption through SAP Analytics Cloud (SAC)."
+  },
+  "predictions": [
+   {
+    "model_version": "reglas_v0.2",
+    "result": [
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 34,
+       "end": 37,
+       "text": "SAP",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 550,
+       "end": 553,
+       "text": "SQL",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 2399,
+       "end": 2409,
+       "text": "Databricks",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 2414,
+       "end": 2426,
+       "text": "Google Cloud",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "id": "ingeniero-a-de-datos-gcp-bc-tecnologia-santiago",
+   "titulo": "Ingeniero/a de Datos GCP",
+   "empresa": "BC Tecnología",
+   "texto": "- Experiencia en ingeniería de datos y desarrollo de soluciones sobre Google Cloud Platform (GCP).\n- Dominio de BigQuery, incluyendo diseño, construcción, optimización y consultas sobre arquitecturas MPP (Massively Parallel Processing).\n- Experiencia con Google Cloud Pub/Sub y Dataflow, para procesamiento de eventos y flujos de datos en tiempo real.\n- Experiencia en diseño, construcción y mantenimiento de pipelines ETL/ELT.\n- Conocimientos en diseño y optimización de modelos de datos para Data Warehouse y Data Lake.\n- Dominio avanzado de Python y SQL, incluyendo desarrollo de scripts complejos y optimización de consultas.\n- Conocimientos de procesamiento distribuido de datos mediante herramientas como Apache Spark.\n- Experiencia utilizando Terraform para la implementación y administración de infraestructura como código (IaC) en GCP.\n- Experiencia en orquestación de procesos y workflows mediante Cloud Composer (Apache Airflow).\n- Manejo avanzado de Git y GitHub, aplicando buenas prácticas de control de versiones.\n- Conocimientos y experiencia en metodologías CI/CD para automatización e implementación de soluciones de datos.\n- Conocimientos de gobernanza, calidad, seguridad, trazabilidad y linaje de datos.\n- Experiencia en monitoreo, observabilidad y gestión de alertas de procesos de datos.\n- Diseñar, desarrollar e implementar integraciones de datos para la construcción y administración de un Data Lake en Google Cloud Platform.\n- Gestionar y procesar grandes volúmenes de datos mediante BigQuery, asegurando disponibilidad, rendimiento y eficiencia en las consultas.\n- Desarrollar y administrar flujos de procesamiento de eventos en tiempo real y near real time utilizando Pub/Sub y Dataflow.\n- Diseñar, desarrollar y optimizar procesos de ingesta, transformación y carga de datos mediante técnicas ETL/ELT.\n- Implementar y optimizar modelos de datos en entornos Data Warehouse, facilitando las consultas y el autoservicio de analítica.\n- Colaborar con equipos de Data Governance en la definición de catálogos de datos, linaje de información, trazabilidad y cumplimiento de estándares de seguridad.\n- Automatizar el monitoreo y la generación de alertas de pipelines de datos mediante prácticas de Data Observability.\n- Identificar oportunamente errores y fallos en los procesos de integración, asegurando la continuidad operacional.\n- Implementar soluciones de procesamiento distribuido de datos.\n- Participar en la automatización, orquestación y despliegue de soluciones de ingeniería de datos en Google Cloud.\nEn BC Tecnología buscamos un/a Ingeniero/a de Datos (Data Engineer GCP) para integrarse a un importante proyecto tecnológico, participando en el diseño, construcción y optimización de arquitecturas de datos y procesos de integración sobre Google Cloud Platform (GCP).\n Buscamos profesionales con sólidos conocimientos en ingeniería de datos, procesamiento de grandes volúmenes de información, desarrollo de pipelines ETL/ELT y arquitecturas escalables en la nube.\n Objetivo del cargo\n Diseñar, construir y optimizar arquitecturas de datos y flujos de integración (ETL/ELT) sobre el ecosistema de Google Cloud Platform, implementando soluciones escalables de ingeniería y modelos de datos eficientes que garanticen la disponibilidad, calidad y gobernanza de la información.\n El objetivo es facilitar la toma de decisiones estratégicas y el desarrollo de soluciones de analítica avanzada dentro de la organización."
+  },
+  "predictions": [
+   {
+    "model_version": "reglas_v0.2",
+    "result": [
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 70,
+       "end": 82,
+       "text": "Google Cloud",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 112,
+       "end": 120,
+       "text": "BigQuery",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 278,
+       "end": 286,
+       "text": "Dataflow",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 544,
+       "end": 550,
+       "text": "Python",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 553,
+       "end": 556,
+       "text": "SQL",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 711,
+       "end": 723,
+       "text": "Apache Spark",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 750,
+       "end": 759,
+       "text": "Terraform",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 908,
+       "end": 922,
+       "text": "Cloud Composer",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 962,
+       "end": 965,
+       "text": "Git",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 1074,
+       "end": 1079,
+       "text": "CI/CD",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "id": "ai-engineer-senior-ia-generativa-bc-tecnologia-santiago",
+   "titulo": "AI Engineer IA Generativa",
+   "empresa": "BC Tecnología",
+   "texto": "✅ IA Generativa y Grandes Modelos de Lenguaje (LLMs).\n✅ Arquitecturas RAG (Retrieval-Augmented Generation) y sistemas de agentes.\n✅ Python.\n✅ LangChain, LlamaIndex o Hugging Face.\n✅ Bases de datos vectoriales (Pinecone, ChromaDB, Milvus, PGVector o Azure AI Search).\n✅ Azure OpenAI, AWS Bedrock o Google Vertex AI.\n✅ Desarrollo de APIs y microservicios con FastAPI o Flask.\n✅ Docker.\n✅ LLMOps / MLOps.\n✅ Prompt Engineering y evaluación de modelos.\n Requisitos\n✔️ Título profesional de Ingeniería Civil Informática, Ingeniería Informática, Ciencia de Datos o carrera afín.\n✔️ Al menos 2 a 3 años de experiencia desarrollando aplicaciones integradas con Inteligencia Artificial o Machine Learning.\n✔️ Inglés técnico con capacidad de lectura avanzada.\nAsegurar que las soluciones de Inteligencia Artificial cumplan con las políticas corporativas de seguridad de la información y las regulaciones bancarias sobre privacidad de datos. Validar y refinar historias de usuario relacionadas con componentes de IA, transformando requerimientos de negocio en especificaciones técnicas, incluyendo diseño de prompts y utilización de bases de datos vectoriales. Definir y construir los flujos de preparación y curación de datos (Data Pipelines) necesarios para proporcionar contexto a los modelos.\n Proporcionar requerimientos técnicos claros a los equipos de Integraciones, Datos y Arquitectura respecto de la infraestructura necesaria para soluciones de IA, tanto en ambientes Cloud como On-Premise. Gestionar oportunamente riesgos técnicos, alertas de degradación de modelos (Model Drift) y posibles cuellos de botella en ambientes productivos. Garantizar que las soluciones desarrolladas reduzcan la dependencia de consultorías externas mediante una adecuada documentación técnica y transferencia de conocimiento al equipo interno.\nObjetivo del cargo \n Responsable de diseñar, desarrollar e integrar soluciones basadas en Inteligencia Artificial, principalmente IA Generativa, Grandes Modelos de Lenguaje (LLMs) y Machine Learning tradicional, dentro de las plataformas y flujos de la Gerencia de Tecnología de Pagos.\n Su principal objetivo será habilitar capacidades cognitivas como automatización inteligente, asistentes virtuales, procesamiento de lenguaje natural y análisis predictivo, asegurando que las soluciones sean escalables, eficientes en costos, seguras y alineadas con las políticas de gobernanza de datos y las normativas del sector bancario."
+  },
+  "predictions": [
+   {
+    "model_version": "reglas_v0.2",
+    "result": [
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 2,
+       "end": 15,
+       "text": "IA Generativa",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 70,
+       "end": 73,
+       "text": "RAG",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 132,
+       "end": 138,
+       "text": "Python",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 142,
+       "end": 151,
+       "text": "LangChain",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 166,
+       "end": 178,
+       "text": "Hugging Face",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 182,
+       "end": 208,
+       "text": "Bases de datos vectoriales",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 249,
+       "end": 254,
+       "text": "Azure",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 269,
+       "end": 281,
+       "text": "Azure OpenAI",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 283,
+       "end": 286,
+       "text": "AWS",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 287,
+       "end": 294,
+       "text": "Bedrock",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 304,
+       "end": 313,
+       "text": "Vertex AI",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 357,
+       "end": 364,
+       "text": "FastAPI",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 376,
+       "end": 382,
+       "text": "Docker",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "id": "data-engineer-senior-dsac-chile-remote",
+   "titulo": "Data Engineer Senior",
+   "empresa": "DSAC Chile",
+   "texto": "- Formación en Ingeniería Civil Informática, Ingeniería Industrial, Computación o carrera afín.\n- 4+ años de experiencia como Data Engineer.\n- Al menos 2 años de experiencia trabajando con GCP y BigQuery.\n- Experiencia construyendo pipelines productivos con Airflow / Cloud Composer.\n- Experiencia trabajando con grandes volúmenes de datos.\n- Dominio de Git y flujos CI/CD.\n- Experiencia con Python y SQL avanzado.\n- Capacidad para trabajar de manera autónoma y tomar decisiones técnicas.\n- Rigurosidad y orientación a la calidad y completitud de los datos.\n- Capacidad de documentación y generación de conocimiento.\n- Comunicación clara con equipos técnicos y de negocio.\n- Criterio para optimizar costos y rendimiento en la nube.\nSerás responsable de diseñar y construir soluciones de ingesta y procesamiento de datos confiables, automatizadas y escalables, asegurando la calidad, completitud y disponibilidad de la información.\n Entre tus principales responsabilidades estarán:\n - Diseñar y construir pipelines de datos productivos.\n- Implementar procesos de ingesta y procesamiento utilizando servicios de Google Cloud Platform (GCP).\n- Trabajar con BigQuery y Cloud Storage para almacenamiento y procesamiento de datos.\n- Diseñar tablas eficientes considerando particionamiento, clustering, datos tardíos y zonas horarias.\n- Orquestar y monitorear pipelines mediante Cloud Composer / Airflow.\n- Implementar controles de completitud, volumetría y alertas ante comportamientos anómalos.\n- Trabajar con grandes volúmenes de información y optimizar procesos considerando rendimiento y costos en la nube.\n- Documentar pipelines, procedimientos operativos, runbooks y procesos de reproceso/backfill.\n- Trabajar colaborativamente con equipos de Data, IA y Data Science.\n- Participar en la definición y evolución de soluciones dentro de una plataforma de datos existente.\n 🛠️ Stack tecnológico\n Google Cloud Platform:\n - BigQuery\n- Cloud Storage\n- Pub/Sub\n- Dataflow / Apache Beam\n- Cloud Run / Cloud Functions\n- Cloud Composer / Airflow\n- Workflows\n- IAM\n- Secret Manager\n- Cloud Logging & Monitoring\n- Terraform\n- Cloud Build / CI-CD\n Lenguajes y herramientas:\n - Python\n- SQL avanzado\n- Git\n- APIs REST / Webhooks\n Formatos y tecnologías de datos:\n - Parquet\n- JSON\n- CSV\n- Certificación Google Cloud Professional Data Engineer.\n- Experiencia en industrias como fintech, banca o servicios financieros.\n- Experiencia con herramientas de integración de eventos y APIs.\nObjetivo Principal:\n Diseñar, desarrollar, implementar y mantener soluciones de ingeniería de datos que permitan integrar, procesar, almacenar y disponibilizar información confiable, segura y de calidad para apoyar las necesidades operacionales, analíticas y de negocio de la Empresa y/o sus clientes."
+  },
+  "predictions": [
+   {
+    "model_version": "reglas_v0.2",
+    "result": [
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 189,
+       "end": 192,
+       "text": "GCP",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 195,
+       "end": 203,
+       "text": "BigQuery",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 258,
+       "end": 265,
+       "text": "Airflow",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 354,
+       "end": 357,
+       "text": "Git",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 367,
+       "end": 372,
+       "text": "CI/CD",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 392,
+       "end": 398,
+       "text": "Python",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 401,
+       "end": 404,
+       "text": "SQL",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 1955,
+       "end": 1963,
+       "text": "Dataflow",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 2101,
+       "end": 2110,
+       "text": "Terraform",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 2193,
+       "end": 2202,
+       "text": "APIs REST",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "id": "analista-senior-de-riesgos-tecnicos-bice-vida-santiago",
+   "titulo": "Analista Senior de Riesgos Técnicos",
+   "empresa": "BICE VIDA",
+   "texto": "- Título profesional de Ingeniería Comercial, Ingeniería en Información y Control de Gestión, Ingeniería Civil Industrial o carrera afín.\n- Entre 2 y 4 años de experiencia en áreas de riesgos técnicos, actuariado, control de gestión, planificación financiera o análisis de negocios, idealmente en compañías de seguros, Isapres o instituciones financieras.\n- Experiencia en análisis de carteras, evaluación de rentabilidad y construcción de modelos analíticos.\n- Conocimientos en análisis financiero, evaluación económica, estadística aplicada y análisis cuantitativo.\n- Manejo de herramientas de modelamiento y explotación de datos.\n- Conocimientos de programación en SQL, Python y/o R.\n- Experiencia en visualización de datos mediante Tableau o herramientas similares.\n- Manejo avanzado de Excel y herramientas Microsoft Office.\nEn BICE Vida buscamos a nuestro próximo/a Analista Senior de Riesgos Técnicos , quien será parte de la Subgerencia de Riesgos Técnicos de la Gerencia de Riesgos . La posición tiene un rol clave en el análisis financiero y técnico de los negocios de seguros colectivos de salud y vida , generando información y recomendaciones que permitan optimizar la rentabilidad, anticipar riesgos y apoyar la toma de decisiones estratégicas del negocio.\n Buscamos una persona con fuerte capacidad analítica, orientación al negocio y habilidades para transformar grandes volúmenes de información en insights accionables, convirtiéndose en un referente técnico para las distintas áreas de la compañía.\n ¿Cuáles serán tus principales responsabilidades? \n - Analizar el desempeño técnico y financiero de las carteras de seguros colectivos de salud y vida.\n- Proyectar resultados financieros y técnicos, identificando riesgos y oportunidades para el negocio.\n- Construir escenarios, simulaciones y análisis de sensibilidad que apoyen la toma de decisiones.\n- Evaluar la suficiencia de primas y monitorear los factores que impactan los costos esperados de siniestralidad.\n- Detectar tendencias, desviaciones y riesgos relevantes a partir del análisis de datos.\n- Diseñar y automatizar procesos de análisis, reportabilidad y monitoreo mediante herramientas analíticas y dashboards.\n- Elaborar informes ejecutivos y recomendaciones técnicas para distintas instancias de decisión.\n- Actuar como referente técnico en materias relacionadas con seguros colectivos de salud y vida, colaborando con áreas comerciales, técnicas y de riesgo.\n- Conocimientos en seguros colectivos de salud y vida.\n- Experiencia en automatización de procesos, análisis de datos y analítica avanzada.\n- Experiencia en visualización y presentación de resultados a distintos niveles de la organización.\n- Experiencia trabajando con distintos stakeholders y áreas de negocio, contribuyendo al desarrollo de análisis e iniciativas que aporten valor al negocio.\nEn BICE VIDA somos líderes en el rubro de las aseguradoras en Chile y trabajamos para satisfacer las necesidades de seguridad, prosperidad y protección de nuestros clientes. Estamos viviendo un proceso profundo de transformación digital , explorando nuevas formas de hacer negocio, diseñar experiencias de alto impacto y responder a un entorno cada vez más exigente y cambiante.\n Esta oferta se enmarca en la Ley 21.015 , que incentiva la inclusión laboral de personas en situación de discapacidad. Las personas interesadas contarán con el apoyo de la Compañía para realizar un proceso inclusivo y en igualdad de condiciones. BICE Vida se compromete a resguardar la información proporcionada de manera voluntaria."
+  },
+  "predictions": [
+   {
+    "model_version": "reglas_v0.2",
+    "result": [
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 668,
+       "end": 671,
+       "text": "SQL",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 673,
+       "end": 679,
+       "text": "Python",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 736,
+       "end": 743,
+       "text": "Tableau",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 791,
+       "end": 796,
+       "text": "Excel",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "id": "data-engineer-gcp-tcit-santiago",
+   "titulo": "Data Engineer GCP / Senior",
+   "empresa": "TCIT",
+   "texto": "- Formación en Ingeniería Informática, Ingeniería Civil Informática o carrera afín.\n- Experiencia comprobable en ingeniería de datos y construcción de pipelines en entornos cloud.\n- Dominio avanzado de Python y SQL.\n- Experiencia práctica con Google Cloud Platform, especialmente BigQuery, Cloud Storage, Cloud Run y Cloud Scheduler.\n- Experiencia integrando múltiples fuentes de datos mediante APIs, bases de datos y sistemas corporativos.\n- Experiencia en Banca.\n- Diseñar, desarrollar y mantener pipelines de datos escalables sobre Google Cloud Platform.\n- Integrar fuentes heterogéneas, incluyendo APIs REST, bases de datos relacionales y sistemas corporativos.\n- Implementar procesos de ingesta, transformación y disponibilización de datos utilizando BigQuery y otros servicios de\nGCP.\n- Asegurar la calidad, trazabilidad y confiabilidad de los flujos de datos.\n- Aplicar buenas prácticas de desarrollo y control de versiones.\n- Colaborar con equipos multidisciplinarios para habilitar soluciones de analítica avanzada e inteligencia artificial.\n- Participar en proyectos que requieran estándares de seguridad y gobierno de datos.\n Conocimientos y habilidades técnicas \n - Experiencia en Data Engineering y construcción de pipelines de datos en entornos cloud.\n- Dominio avanzado de Python y SQL.\n- Experiencia práctica en Google Cloud Platform.\n- Manejo de BigQuery, Cloud Storage, Cloud Run y Cloud Scheduler.\n- Experiencia integrando datos mediante APIs REST, bases de datos y sistemas empresariales.\n- Conocimientos de Git y buenas prácticas de desarrollo.\n- Capacidad para diseñar soluciones de datos automatizadas, escalables y confiables.\n- Experiencia en proyectos de banca, servicios financieros o entornos regulados.\n- Experiencia trabajando con datos sensibles y requerimientos de gobierno de datos.\n- Conocimiento de procesos de automatización, observabilidad y monitoreo de pipelines.\n- Experiencia coordinando integraciones con múltiples equipos técnicos y de negocio.\n El dominio de inglés no es un requisito mandatorio para esta posición. Si la persona cuenta con conocimientos de inglés técnico, podrá considerarse como una habilidad complementaria, pero no será un criterio excluyente de selección\nObjetivo del rol \n Buscamos un/a Data Engineer GCP con Experiencia en Banca para participar en iniciativas de transformación basadas en Inteligencia Artificial y Analítica Avanzada. El rol será responsable de diseñar e implementar soluciones de datos robustas, automatizadas y escalables sobre Google Cloud Platform. La persona deberá integrar, transformar y disponibilizar información proveniente de múltiples fuentes, asegurando calidad, trazabilidad y confiabilidad durante todo el ciclo de vida del dato."
+  },
+  "predictions": [
+   {
+    "model_version": "reglas_v0.2",
+    "result": [
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 202,
+       "end": 208,
+       "text": "Python",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 211,
+       "end": 214,
+       "text": "SQL",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 243,
+       "end": 255,
+       "text": "Google Cloud",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 280,
+       "end": 288,
+       "text": "BigQuery",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 602,
+       "end": 611,
+       "text": "APIs REST",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 1528,
+       "end": 1531,
+       "text": "Git",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "id": "data-engineer-yom-yom-santiago",
+   "titulo": "Data Engineer · Yom",
+   "empresa": "YOM",
+   "texto": "Experiencia \n 5+ años en roles de datos, o 3+ años como Data Engineer construyendo y operando pipelines en producción.\n Python y SQL \n Python avanzado para procesamiento de datos (pandas), con tests automatizados (pytest). SQL avanzado en PostgreSQL: modelado, índices, planes de ejecución y cargas incrementales (upserts).\n Integración \n Experiencia integrando fuentes heterogéneas: APIs REST (autenticación, paginación), webhooks, SFTP, archivos planos y bases de datos de terceros. Diseño de procesos ETL/ELT con un orquestador (idealmente Airflow).\n Calidad y contratos de datos \n Validación de datos con esquemas y contratos (pandera, pydantic, Great Expectations o similares). Criterio para pensar la calidad del dato desde el diseño del pipeline.\n Cloud \n AWS: S3, RDS y al menos un servicio de procesamiento (Glue, Lambda, Batch o ECS).\nDiseñar, construir y operar pipelines de integración desde el origen de cada cliente (ERPs, APIs REST, webhooks, SFTP, VPN, archivos en S3) hasta PostgreSQL en AWS RDS.\n Escribir procesos ETL y ELT en Python, orquestados con Apache Airflow. Migrar los pipelines legados (AWS Glue y flujos heredados) al nuevo stack.\n Definir contratos de datos declarativos por cliente y entidad: esquema, tipos, vocabularios, ventanas de entrega y umbrales de cuarentena.\n Implementar reglas de calidad por dimensión (completitud, validez, unicidad, integridad referencial, consistencia, oportunidad) y verificar que cada transformación preserve los invariantes del dato.\n Diseñar el modelo de datos, versionarlo con migraciones y hacer el onboarding de clientes nuevos.\n Construir la observabilidad del pipeline: hallazgos de calidad por corrida, alertas y detección de fallas silenciosas, como el proceso que termina “con éxito” sin haber recibido un solo archivo.\n Cuadrar nuestras cifras con las del cliente, explicar cada diferencia y arreglar la causa en el pipeline.\n Gestionar accesos y credenciales de procesos y cuentas de servicio con mínimo privilegio.\n Documentar flujos, contratos de datos y procedimientos operativos.\n Trabajar con data science, producto e ingeniería en los datos que alimentan el motor de recomendaciones y la plataforma.\nDiseñaste integraciones batch y streaming (eventos, webhooks, CDC o colas de mensajes). Migraste pipelines entre plataformas sin detener la operación. Manejas migraciones de esquema y versionamiento del modelo de datos. Diseñas software desacoplado y mantenible (SOLID, arquitectura hexagonal o similar). Trabajaste con bases NoSQL, en particular MongoDB. Conoces contenedores y CI/CD. Integraste ERPs (SAP u otros) y entiendes su modelo comercial: facturas, pedidos, catálogo y clientes. Usas IA aplicada al desarrollo (Claude Code, MCP u otras): agentes, subagentes, skills y flujos automatizados con LLMs. Te sientes cómodo/a levantando requerimientos directo con los equipos técnicos de los clientes. Documentas tus decisiones y sabes explicar un problema de datos a alguien que no es técnico. Conoces la industria de consumo masivo, distribución o e-commerce B2B. Lees inglés técnico sin problema (documentación, librerías, cursos).\nTu misión será diseñar, integrar y operar los flujos de datos de nuestros clientes, asegurando calidad, trazabilidad y cifras que cuadren con el origen. Reportarás al Líder de Inteligencia.\n Detrás de cada almacén, ferretería o botillería hay una familia que queremos ayudar a vender más y estar mejor abastecida. Y todo comienza con datos confiables y oportunos.\n Somos obsesivos con la precisión: si el ERP registra 100 ventas y nosotros vemos 98, buscamos las 2 faltantes. Un dato incorrecto afecta decisiones comerciales y la experiencia de los usuarios de nuestro Agente Conversacional.\n Hoy estamos transformando nuestra tecnología: unificamos el stack, estandarizamos integraciones desde ERPs, SFTP y APIs, e incorporamos validaciones de calidad en cada etapa.\n Es una prioridad estratégica de la compañía, con recursos asignados, y buscamos a quien lidere este desafío junto al equipo de Data Intelligence."
+  },
+  "predictions": [
+   {
+    "model_version": "reglas_v0.2",
+    "result": [
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 120,
+       "end": 126,
+       "text": "Python",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 129,
+       "end": 132,
+       "text": "SQL",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 180,
+       "end": 186,
+       "text": "pandas",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 239,
+       "end": 249,
+       "text": "PostgreSQL",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 384,
+       "end": 393,
+       "text": "APIs REST",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 543,
+       "end": 550,
+       "text": "Airflow",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 763,
+       "end": 766,
+       "text": "AWS",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 768,
+       "end": 770,
+       "text": "S3",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 817,
+       "end": 821,
+       "text": "Glue",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 823,
+       "end": 829,
+       "text": "Lambda",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 2510,
+       "end": 2515,
+       "text": "NoSQL",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 2531,
+       "end": 2538,
+       "text": "MongoDB",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 2548,
+       "end": 2560,
+       "text": "contenedores",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 2563,
+       "end": 2568,
+       "text": "CI/CD",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 2587,
+       "end": 2590,
+       "text": "SAP",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 2705,
+       "end": 2711,
+       "text": "Claude",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 2718,
+       "end": 2721,
+       "text": "MCP",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 2787,
+       "end": 2791,
+       "text": "LLMs",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "id": "data-engineer-arkho-remote-0384",
+   "titulo": "Data Engineer",
+   "empresa": "ARKHO",
+   "texto": "- Profesional en Ingeniería de Sistemas, Ingeniería Informática, Ingeniería de Software o carreras afines.\n- Mínimo 3 años de experiencia en Ingeniería de Datos o roles similares.\n- Dominio sólido de SQL.\n- Experiencia en procesos ETL/ELT y manejo de pipelines de datos.\n- Experiencia práctica trabajando con Databricks en ambientes Azure.\n- Conocimientos de Apache Spark y PySpark para procesamiento y transformación de datos.\n- Experiencia trabajando con Delta Lake / Delta Tables.\n- Experiencia con Lakeflow Declarative Pipelines (antes Delta Live Tables / DLT).\n- Experiencia en troubleshooting y resolución de incidencias en procesos de datos.\n- Experiencia en validación y reconciliación de datos.\n- Capacidad para elaborar y mantener documentación técnica.\n- Ejecutar y monitorear procesos de ETL/ELT y pipelines de datos.\n- Realizar troubleshooting y resolver incidencias relacionadas con procesos y flujos de datos.\n- Ejecutar validaciones y pruebas de reconciliación de datos para garantizar su calidad y consistencia.\n- Apoyar las actividades operativas de migración y apagado de DataMarts.\n- Documentar procesos, incidencias, soluciones y procedimientos técnicos.\n- Dar seguimiento a las actividades asignadas y reportar avances o hallazgos a la Líder Técnica.\n- Trabajar con tecnologías de procesamiento y transformación de datos en Databricks, participando en la ejecución, monitoreo y resolución de incidencias de pipelines.\n- Conocimiento de arquitectura Medallion (Bronze, Silver y Gold).\n- Experiencia en proyectos de migración de datos, modernización de plataformas o migración/apagado de DataMarts.\n- Conocimientos en buenas prácticas de procesamiento, calidad y monitoreo de datos.\n- Experiencia en ambientes productivos y soporte operativo de pipelines de datos.\n- Conocimiento de herramientas de control de versiones como Git.\n- Experiencia trabajando bajo metodologías ágiles y con equipos multidisciplinarios.\n🎯 Objetivo del Rol\n Apoyar la ejecución operativa de las actividades relacionadas con la migración y apagado de DataMarts, contribuyendo a reducir la carga operativa del equipo técnico y asegurando la correcta ejecución, validación y continuidad de los procesos de datos.\n La persona trabajará bajo los lineamientos de la Líder Técnica, enfocándose en la ejecución y soporte de actividades técnicas, sin responsabilidad de liderar la migración end-to-end."
+  },
+  "predictions": [
+   {
+    "model_version": "reglas_v0.2",
+    "result": [
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 200,
+       "end": 203,
+       "text": "SQL",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 309,
+       "end": 319,
+       "text": "Databricks",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 333,
+       "end": 338,
+       "text": "Azure",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 359,
+       "end": 371,
+       "text": "Apache Spark",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 457,
+       "end": 467,
+       "text": "Delta Lake",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     },
+     {
+      "from_name": "tecnologia",
+      "to_name": "texto",
+      "type": "labels",
+      "value": {
+       "start": 1845,
+       "end": 1848,
+       "text": "Git",
+       "labels": [
+        "TECNOLOGIA"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ }
+]

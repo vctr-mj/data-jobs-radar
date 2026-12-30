@@ -1,0 +1,16 @@
+<View>
+  <Header value="$titulo — $empresa"/>
+  <Labels name="tecnologia" toName="texto">
+    <Label value="TECNOLOGIA" background="#4C9BE8"/>
+  </Labels>
+  <Text name="texto" value="$texto"/>
+  <Choices name="familia" toName="texto" choice="single" showInLine="true">
+    <Choice value="Análisis de datos y BI"/>
+    <Choice value="Ingeniería de datos"/>
+    <Choice value="Ciencia de datos y analítica avanzada"/>
+    <Choice value="Ingeniería de ML e IA"/>
+    <Choice value="Arquitectura, gobierno y gestión de datos"/>
+    <Choice value="Fuera de dominio"/>
+  </Choices>
+  <TextArea name="subrol" toName="texto" placeholder="Subrol (ver taxonomia_roles_v0.json)" maxSubmissions="1"/>
+</View>

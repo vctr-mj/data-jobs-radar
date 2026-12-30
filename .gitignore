@@ -1,8 +1,3 @@
-# Texto de los avisos: no se publica (ver datos/README.md)
-datos/raw/
-datos/procesado/
-datos/anotacion/
-datos/corpus_historico.json
 # Claves y credenciales
 .env
 .env.*

@@ -1,0 +1,21 @@
+﻿id,titulo,empresa,abierto_a_peru,idioma,categoria,n_preanotaciones,particion
+data-engineer-guinea-mobile-sac-cuy-movil-lima,Data Engineer,Guinea Mobile SAC (Cuy Móvil),True,es,Data Science / Analytics,10,prueba
+data-engineer-rankmi-ciudad-de-mexico-santiago-lima,Data Engineer,Rankmi,True,es,Data Science / Analytics,7,desarrollo
+data-consultant-artefact-artefact-latam-lima-bogota-santiago-ciudad-de-mexico,Data Consultant Artefact,Artefact LatAm,True,es,Data Science / Analytics,0,prueba
+senior-data-scientist-artefact-latam-remote,Senior Data Scientist,Artefact LatAm,True,es,Data Science / Analytics,3,prueba
+forward-deployed-ai-engineer-devsu-remote,Forward Deployed AI Engineer,Devsu,True,en,Machine Learning / AI,12,prueba
+data-scientist-gcp-machine-learning-experimentacion-interfell-remote,"Data Scientist (GCP, Machine Learning & Experimentación)",Interfell,True,es,Machine Learning / AI,5,prueba
+senior-ai-engineer-genai-python-llms-sector-bancario-devsu-remote,"Senior AI Engineer (GenAI, Python, LLMs) / Sector Bancario",Devsu,True,es,Machine Learning / AI,13,prueba
+senior-ai-agentic-engineer-artefact-us-remote,Senior AI & Agentic Engineer,Artefact US,True,en,Machine Learning / AI,14,prueba
+senior-ai-engineer-llms-rag-ai-agents-niuro-remote,Senior AI Engineer (LLMs / RAG / AI Agents),Niuro,True,en,Machine Learning / AI,15,desarrollo
+ia-developer-improving-remote,IA Developer,Improving,True,es,Machine Learning / AI,6,prueba
+forward-deployed-engineer-fde-niuro-remote,Forward Deployed Engineer (Fde),Niuro,False,en,Machine Learning / AI,27,desarrollo
+actuario-senior-bnp-paribas-cardif-santiago-4db0,Actuario Senior,BNP Paribas Cardif,False,es,Data Science / Analytics,2,prueba
+sap-datasphere-developer-consultant-improving-remote,SAP Datasphere Developer / Consultant,Improving,False,en,Data Science / Analytics,4,prueba
+ingeniero-a-de-datos-gcp-bc-tecnologia-santiago,Ingeniero/a de Datos GCP,BC Tecnología,False,es,Data Science / Analytics,10,prueba
+ai-engineer-senior-ia-generativa-bc-tecnologia-santiago,AI Engineer IA Generativa,BC Tecnología,False,es,Machine Learning / AI,13,prueba
+data-engineer-senior-dsac-chile-remote,Data Engineer Senior,DSAC Chile,False,es,Data Science / Analytics,10,prueba
+analista-senior-de-riesgos-tecnicos-bice-vida-santiago,Analista Senior de Riesgos Técnicos,BICE VIDA,False,es,Data Science / Analytics,4,desarrollo
+data-engineer-gcp-tcit-santiago,Data Engineer GCP / Senior,TCIT,False,es,Data Science / Analytics,6,prueba
+data-engineer-yom-yom-santiago,Data Engineer · Yom,YOM,False,es,Data Science / Analytics,18,prueba
+data-engineer-arkho-remote-0384,Data Engineer,ARKHO,False,es,Data Science / Analytics,6,prueba
