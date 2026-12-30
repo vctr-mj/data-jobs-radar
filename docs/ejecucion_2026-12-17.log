@@ -1,0 +1,14 @@
+# Ejecución de extremo a extremo — 2026-12-17T20:47:37Z
+++ python3 tests/test_verificacion.py
+++ tail -3
+Ran 5 tests in 0.019s
+
+OK
+++ python3 data_jobs_radar.py consolidar --entradas 'datos/raw/*.json' --salida datos/corpus_historico.json
+[{"fecha": "2026-12-10", "en_instantanea": 168, "acumulado": 168, "abiertos": 168}, {"fecha": "2026-12-17", "en_instantanea": 171, "acumulado": 186, "abiertos": 171}]
+++ python3 data_jobs_radar.py procesar --entrada datos/corpus_historico.json --salida datos/procesado
+{"ofertas_crudas": 186, "avisos_datos_ia": 147, "abiertos_a_peru": 23, "extracciones_total": 1044, "conceptos_distintos": 82}
+++ python3 data_jobs_radar.py particionar --entrada datos/procesado/avisos_limpios.jsonl --salida datos/procesado
+{"avisos": {"desarrollo": 24, "prueba": 123}, "empresas": {"desarrollo": 11, "prueba": 44}}
+++ python3 data_jobs_radar.py preparar --entrada datos/procesado/avisos_limpios.jsonl --salida datos/anotacion --n 20
+20 tareas; Perú=10; en=5; empresas=15

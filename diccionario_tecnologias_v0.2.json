@@ -1,0 +1,692 @@
+{
+ "version": "0.2",
+ "fecha": "2026-12-17",
+ "cambios": [
+  "Se quita la variante ambigua 'fabric' (solo 'microsoft fabric')",
+  "Se quita 'transformers' de Hugging Face (también es el nombre de la arquitectura)",
+  "Git no cuenta 'github' si le sigue 'copilot' o 'actions'",
+  "Nuevos conceptos: herramientas ETL (Talend, Alteryx, Pentaho, DataStage, Informatica, Fivetran), servicios AWS (Athena, Kinesis, EMR, SageMaker), Dataform, Power Platform, Microsoft 365, Delta Lake/Unity Catalog, Redis, Presto/Trino, Flink, GitHub Copilot, Claude/Anthropic y MCP",
+  "Variante con error ortográfico 'terrafor'",
+  "Informatica solo con su nombre de producto (PowerCenter, IDMC, Cloud): 'Informática' es también una carrera"
+ ],
+ "conceptos": {
+  "Python": {
+   "familia": "Lenguaje",
+   "variantes": [
+    "python",
+    "python3"
+   ]
+  },
+  "SQL": {
+   "familia": "Lenguaje",
+   "variantes": [
+    "sql",
+    "t-sql",
+    "tsql",
+    "pl/sql",
+    "plsql",
+    "pl-sql"
+   ]
+  },
+  "R": {
+   "familia": "Lenguaje",
+   "variantes": [
+    "lenguaje r",
+    "r studio",
+    "rstudio",
+    "r/python",
+    "python/r",
+    "python o r",
+    "r o python",
+    "python y r",
+    "r y python"
+   ]
+  },
+  "Scala": {
+   "familia": "Lenguaje",
+   "variantes": [
+    "scala"
+   ]
+  },
+  "Java": {
+   "familia": "Lenguaje",
+   "variantes": [
+    "java"
+   ]
+  },
+  "JavaScript/TypeScript": {
+   "familia": "Lenguaje",
+   "variantes": [
+    "javascript",
+    "typescript",
+    "node.js",
+    "nodejs"
+   ]
+  },
+  "Go": {
+   "familia": "Lenguaje",
+   "variantes": [
+    "golang"
+   ]
+  },
+  "C#/.NET": {
+   "familia": "Lenguaje",
+   "variantes": [
+    "c#",
+    ".net",
+    "dotnet"
+   ]
+  },
+  "SAS": {
+   "familia": "Lenguaje",
+   "variantes": [
+    "sas"
+   ]
+  },
+  "Bash": {
+   "familia": "Lenguaje",
+   "variantes": [
+    "bash",
+    "shell scripting"
+   ]
+  },
+  "Spark": {
+   "familia": "Procesamiento",
+   "variantes": [
+    "spark",
+    "pyspark",
+    "apache spark",
+    "spark sql"
+   ]
+  },
+  "Hadoop": {
+   "familia": "Procesamiento",
+   "variantes": [
+    "hadoop",
+    "hdfs",
+    "hive"
+   ]
+  },
+  "Kafka": {
+   "familia": "Procesamiento",
+   "variantes": [
+    "kafka",
+    "apache kafka"
+   ]
+  },
+  "Airflow": {
+   "familia": "Orquestación",
+   "variantes": [
+    "airflow",
+    "apache airflow",
+    "cloud composer",
+    "composer"
+   ]
+  },
+  "dbt": {
+   "familia": "Transformación",
+   "variantes": [
+    "dbt"
+   ]
+  },
+  "Databricks": {
+   "familia": "Plataforma de datos",
+   "variantes": [
+    "databricks"
+   ]
+  },
+  "Snowflake": {
+   "familia": "Plataforma de datos",
+   "variantes": [
+    "snowflake"
+   ]
+  },
+  "SAP": {
+   "familia": "Plataforma de datos",
+   "variantes": [
+    "sap",
+    "sap bw",
+    "sap hana",
+    "datasphere",
+    "sap datasphere"
+   ]
+  },
+  "Pandas": {
+   "familia": "Librería",
+   "variantes": [
+    "pandas"
+   ]
+  },
+  "NumPy": {
+   "familia": "Librería",
+   "variantes": [
+    "numpy"
+   ]
+  },
+  "scikit-learn": {
+   "familia": "Librería ML",
+   "variantes": [
+    "scikit-learn",
+    "sklearn",
+    "scikit learn"
+   ]
+  },
+  "TensorFlow": {
+   "familia": "Librería ML",
+   "variantes": [
+    "tensorflow",
+    "keras"
+   ]
+  },
+  "PyTorch": {
+   "familia": "Librería ML",
+   "variantes": [
+    "pytorch",
+    "torch"
+   ]
+  },
+  "XGBoost/LightGBM": {
+   "familia": "Librería ML",
+   "variantes": [
+    "xgboost",
+    "lightgbm",
+    "catboost"
+   ]
+  },
+  "Hugging Face": {
+   "familia": "Librería ML",
+   "variantes": [
+    "hugging face",
+    "huggingface"
+   ]
+  },
+  "LangChain/LangGraph": {
+   "familia": "Librería LLM",
+   "variantes": [
+    "langchain",
+    "langgraph",
+    "llamaindex",
+    "llama index"
+   ]
+  },
+  "MLflow": {
+   "familia": "MLOps",
+   "variantes": [
+    "mlflow"
+   ]
+  },
+  "OpenAI API": {
+   "familia": "LLM",
+   "variantes": [
+    "openai",
+    "gpt-4",
+    "gpt-4o",
+    "chatgpt",
+    "azure openai"
+   ]
+  },
+  "LLM (genérico)": {
+   "familia": "LLM",
+   "variantes": [
+    "llm",
+    "llms",
+    "large language models",
+    "ia generativa",
+    "genai",
+    "generative ai"
+   ]
+  },
+  "RAG": {
+   "familia": "LLM",
+   "variantes": [
+    "rag",
+    "retrieval augmented generation",
+    "retrieval-augmented generation"
+   ]
+  },
+  "Amazon Bedrock": {
+   "familia": "LLM",
+   "variantes": [
+    "bedrock",
+    "amazon bedrock"
+   ]
+  },
+  "Vertex AI": {
+   "familia": "LLM",
+   "variantes": [
+    "vertex ai",
+    "vertex"
+   ]
+  },
+  "AWS": {
+   "familia": "Nube",
+   "variantes": [
+    "aws",
+    "amazon web services"
+   ]
+  },
+  "GCP": {
+   "familia": "Nube",
+   "variantes": [
+    "gcp",
+    "google cloud",
+    "google cloud platform"
+   ]
+  },
+  "Azure": {
+   "familia": "Nube",
+   "variantes": [
+    "azure",
+    "microsoft azure"
+   ]
+  },
+  "BigQuery": {
+   "familia": "Nube",
+   "variantes": [
+    "bigquery",
+    "big query"
+   ]
+  },
+  "Redshift": {
+   "familia": "Nube",
+   "variantes": [
+    "redshift"
+   ]
+  },
+  "S3": {
+   "familia": "Nube",
+   "variantes": [
+    "s3",
+    "amazon s3"
+   ]
+  },
+  "AWS Glue": {
+   "familia": "Nube",
+   "variantes": [
+    "glue",
+    "aws glue"
+   ]
+  },
+  "Lambda": {
+   "familia": "Nube",
+   "variantes": [
+    "lambda",
+    "aws lambda"
+   ]
+  },
+  "Azure Data Factory": {
+   "familia": "Nube",
+   "variantes": [
+    "data factory",
+    "adf",
+    "azure data factory"
+   ]
+  },
+  "Microsoft Fabric": {
+   "familia": "Nube",
+   "variantes": [
+    "microsoft fabric",
+    "ms fabric"
+   ]
+  },
+  "Synapse": {
+   "familia": "Nube",
+   "variantes": [
+    "synapse",
+    "azure synapse"
+   ]
+  },
+  "Dataflow/Dataproc": {
+   "familia": "Nube",
+   "variantes": [
+    "dataflow",
+    "dataproc"
+   ]
+  },
+  "PostgreSQL": {
+   "familia": "Base de datos",
+   "variantes": [
+    "postgresql",
+    "postgres",
+    "postgis"
+   ]
+  },
+  "MySQL": {
+   "familia": "Base de datos",
+   "variantes": [
+    "mysql"
+   ]
+  },
+  "SQL Server": {
+   "familia": "Base de datos",
+   "variantes": [
+    "sql server",
+    "sqlserver",
+    "ssis",
+    "ssas",
+    "ssrs"
+   ]
+  },
+  "Oracle": {
+   "familia": "Base de datos",
+   "variantes": [
+    "oracle"
+   ]
+  },
+  "MongoDB": {
+   "familia": "Base de datos",
+   "variantes": [
+    "mongodb",
+    "mongo"
+   ]
+  },
+  "NoSQL (genérico)": {
+   "familia": "Base de datos",
+   "variantes": [
+    "nosql"
+   ]
+  },
+  "Elasticsearch": {
+   "familia": "Base de datos",
+   "variantes": [
+    "elasticsearch",
+    "opensearch"
+   ]
+  },
+  "Bases vectoriales": {
+   "familia": "Base de datos",
+   "variantes": [
+    "pinecone",
+    "weaviate",
+    "faiss",
+    "chromadb",
+    "pgvector",
+    "qdrant",
+    "base de datos vectorial",
+    "bases de datos vectoriales",
+    "vector database"
+   ]
+  },
+  "Power BI": {
+   "familia": "BI",
+   "variantes": [
+    "power bi",
+    "powerbi",
+    "pbi",
+    "dax",
+    "power query"
+   ]
+  },
+  "Tableau": {
+   "familia": "BI",
+   "variantes": [
+    "tableau"
+   ]
+  },
+  "Looker": {
+   "familia": "BI",
+   "variantes": [
+    "looker",
+    "looker studio",
+    "data studio"
+   ]
+  },
+  "Qlik": {
+   "familia": "BI",
+   "variantes": [
+    "qlik",
+    "qlikview",
+    "qlik sense"
+   ]
+  },
+  "Excel": {
+   "familia": "BI",
+   "variantes": [
+    "excel",
+    "vba"
+   ],
+   "nota": "Puede aparecer como fuente de datos y no como requisito; se revisa en la anotación."
+  },
+  "Grafana": {
+   "familia": "BI",
+   "variantes": [
+    "grafana"
+   ]
+  },
+  "Streamlit": {
+   "familia": "BI",
+   "variantes": [
+    "streamlit"
+   ]
+  },
+  "Git": {
+   "familia": "DevOps",
+   "variantes": [
+    "git",
+    "github",
+    "gitlab",
+    "bitbucket"
+   ],
+   "excluir_si_sigue": [
+    "copilot",
+    "actions"
+   ]
+  },
+  "Docker": {
+   "familia": "DevOps",
+   "variantes": [
+    "docker",
+    "contenedores"
+   ]
+  },
+  "Kubernetes": {
+   "familia": "DevOps",
+   "variantes": [
+    "kubernetes",
+    "k8s",
+    "gke",
+    "eks",
+    "aks"
+   ]
+  },
+  "Terraform": {
+   "familia": "DevOps",
+   "variantes": [
+    "terraform",
+    "terrafor"
+   ]
+  },
+  "CI/CD": {
+   "familia": "DevOps",
+   "variantes": [
+    "ci/cd",
+    "cicd",
+    "jenkins",
+    "github actions",
+    "gitlab ci/cd",
+    "gitlab ci"
+   ]
+  },
+  "Linux": {
+   "familia": "DevOps",
+   "variantes": [
+    "linux",
+    "unix"
+   ]
+  },
+  "FastAPI/Flask": {
+   "familia": "DevOps",
+   "variantes": [
+    "fastapi",
+    "flask",
+    "django"
+   ]
+  },
+  "APIs REST": {
+   "familia": "DevOps",
+   "variantes": [
+    "api rest",
+    "apis rest",
+    "rest api",
+    "rest apis",
+    "restful"
+   ]
+  },
+  "Jira": {
+   "familia": "Gestión",
+   "variantes": [
+    "jira",
+    "confluence"
+   ]
+  },
+  "GitHub Copilot": {
+   "familia": "Herramienta IA",
+   "variantes": [
+    "github copilot"
+   ]
+  },
+  "Claude / Anthropic": {
+   "familia": "LLM",
+   "variantes": [
+    "claude",
+    "anthropic",
+    "claude code"
+   ]
+  },
+  "MCP": {
+   "familia": "LLM",
+   "variantes": [
+    "mcp",
+    "model context protocol"
+   ]
+  },
+  "Talend": {
+   "familia": "ETL",
+   "variantes": [
+    "talend"
+   ]
+  },
+  "Alteryx": {
+   "familia": "ETL",
+   "variantes": [
+    "alteryx"
+   ]
+  },
+  "Pentaho": {
+   "familia": "ETL",
+   "variantes": [
+    "pentaho"
+   ]
+  },
+  "DataStage": {
+   "familia": "ETL",
+   "variantes": [
+    "datastage",
+    "ibm datastage"
+   ]
+  },
+  "Informatica": {
+   "familia": "ETL",
+   "variantes": [
+    "informatica powercenter",
+    "powercenter",
+    "informatica idmc",
+    "informatica cloud",
+    "iics"
+   ]
+  },
+  "Fivetran": {
+   "familia": "ETL",
+   "variantes": [
+    "fivetran"
+   ]
+  },
+  "Dataform": {
+   "familia": "Transformación",
+   "variantes": [
+    "dataform"
+   ]
+  },
+  "Athena": {
+   "familia": "Nube",
+   "variantes": [
+    "athena",
+    "aws athena",
+    "amazon athena"
+   ]
+  },
+  "Kinesis": {
+   "familia": "Nube",
+   "variantes": [
+    "kinesis"
+   ]
+  },
+  "EMR": {
+   "familia": "Nube",
+   "variantes": [
+    "emr",
+    "aws emr"
+   ]
+  },
+  "SageMaker": {
+   "familia": "MLOps",
+   "variantes": [
+    "sagemaker",
+    "sagemaker studio"
+   ]
+  },
+  "Power Apps / Power Automate": {
+   "familia": "BI",
+   "variantes": [
+    "power apps",
+    "powerapps",
+    "power automate",
+    "power platform"
+   ]
+  },
+  "Microsoft 365": {
+   "familia": "Gestión",
+   "variantes": [
+    "office 365",
+    "microsoft 365",
+    "m365"
+   ]
+  },
+  "Delta Lake / Unity Catalog": {
+   "familia": "Plataforma de datos",
+   "variantes": [
+    "delta lake",
+    "unity catalog",
+    "delta sharing"
+   ]
+  },
+  "Redis": {
+   "familia": "Base de datos",
+   "variantes": [
+    "redis"
+   ]
+  },
+  "Presto/Trino": {
+   "familia": "Procesamiento",
+   "variantes": [
+    "presto",
+    "trino"
+   ]
+  },
+  "Flink": {
+   "familia": "Procesamiento",
+   "variantes": [
+    "flink",
+    "apache flink"
+   ]
+  },
+  "Microsoft Copilot": {
+   "familia": "Herramienta IA",
+   "variantes": [
+    "copilot studio",
+    "microsoft copilot",
+    "m365 copilot"
+   ]
+  }
+ }
+}

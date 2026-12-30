@@ -1,0 +1,34 @@
+{
+ "version": "0",
+ "estado": "propuesta para validar con el piloto de anotación",
+ "familias": {
+  "Análisis de datos y BI": [
+   "Analista de datos",
+   "Analista o desarrollador BI",
+   "Analista de negocio con datos",
+   "Analytics engineer"
+  ],
+  "Ingeniería de datos": [
+   "Ingeniero de datos",
+   "Ingeniero de datos cloud / big data",
+   "Desarrollador ETL e integración",
+   "Ingeniero de plataforma de datos / DataOps"
+  ],
+  "Ciencia de datos y analítica avanzada": [
+   "Científico de datos",
+   "Científico aplicado / investigador",
+   "Actuario o analista cuantitativo de riesgos"
+  ],
+  "Ingeniería de ML e IA": [
+   "Ingeniero de ML / MLOps",
+   "Ingeniero de IA generativa / LLM",
+   "Ingeniero de soluciones de IA (forward deployed)",
+   "Especialista en adopción de IA"
+  ],
+  "Arquitectura, gobierno y gestión de datos": [
+   "Arquitecto de datos",
+   "Especialista en gobierno y calidad de datos",
+   "Líder o gerente de datos e IA"
+  ]
+ }
+}

@@ -1,0 +1,220 @@
+{
+  "diccionario_version": "0.2",
+  "conceptos_diccionario": 89,
+  "variantes_diccionario": 228,
+  "ofertas_crudas": 186,
+  "html_residual": 0,
+  "fuera_de_dominio": 38,
+  "duplicados_por_texto": 1,
+  "avisos_datos_ia": 147,
+  "abiertos_a_peru": 23,
+  "estado": [
+    [
+      "abierto",
+      135
+    ],
+    [
+      "cerrado",
+      12
+    ]
+  ],
+  "paises": [
+    [
+      "Chile",
+      86
+    ],
+    [
+      "Remoto",
+      56
+    ],
+    [
+      "Peru",
+      7
+    ],
+    [
+      "Mexico",
+      6
+    ],
+    [
+      "Colombia",
+      6
+    ],
+    [
+      "Argentina",
+      1
+    ],
+    [
+      "Brasil",
+      1
+    ],
+    [
+      "Uruguay",
+      1
+    ],
+    [
+      "Ecuador",
+      1
+    ]
+  ],
+  "categorias": [
+    [
+      "Data Science / Analytics",
+      105
+    ],
+    [
+      "Machine Learning / AI",
+      42
+    ]
+  ],
+  "modalidad": [
+    [
+      "hybrid",
+      80
+    ],
+    [
+      "remote_local",
+      44
+    ],
+    [
+      "fully_remote",
+      12
+    ],
+    [
+      "no_remote",
+      11
+    ]
+  ],
+  "idioma_detectado": [
+    [
+      "es",
+      123
+    ],
+    [
+      "en",
+      24
+    ]
+  ],
+  "idioma_api_no_especificado": 88,
+  "publicado_min": "2025-10-01",
+  "publicado_max": "2026-12-17",
+  "palabras_promedio": 412.1,
+  "palabras_min": 121,
+  "palabras_max": 815,
+  "avisos_menos_de_100_palabras": 0,
+  "pii_enmascarada_total": 0,
+  "empresas_distintas": 55,
+  "top_empresas": [
+    [
+      "BC Tecnología",
+      38
+    ],
+    [
+      "Artefact LatAm",
+      11
+    ],
+    [
+      "DSAC Chile",
+      8
+    ],
+    [
+      "BNP Paribas Cardif",
+      8
+    ],
+    [
+      "BICE VIDA",
+      7
+    ],
+    [
+      "Niuro",
+      6
+    ]
+  ],
+  "titulos_repetidos_misma_empresa": 3,
+  "extracciones_total": 1044,
+  "tecnologias_promedio_por_aviso": 7.1,
+  "avisos_sin_tecnologias": 6,
+  "conceptos_distintos": 82,
+  "top_tecnologias": [
+    [
+      "Python",
+      93
+    ],
+    [
+      "SQL",
+      86
+    ],
+    [
+      "AWS",
+      48
+    ],
+    [
+      "GCP",
+      42
+    ],
+    [
+      "Azure",
+      39
+    ],
+    [
+      "CI/CD",
+      39
+    ],
+    [
+      "LLM (genérico)",
+      38
+    ],
+    [
+      "Power BI",
+      37
+    ],
+    [
+      "Git",
+      34
+    ],
+    [
+      "Excel",
+      27
+    ],
+    [
+      "Terraform",
+      26
+    ],
+    [
+      "RAG",
+      23
+    ],
+    [
+      "Airflow",
+      22
+    ],
+    [
+      "Docker",
+      21
+    ],
+    [
+      "Claude / Anthropic",
+      21
+    ],
+    [
+      "Spark",
+      19
+    ],
+    [
+      "BigQuery",
+      18
+    ],
+    [
+      "Tableau",
+      17
+    ],
+    [
+      "LangChain/LangGraph",
+      17
+    ],
+    [
+      "JavaScript/TypeScript",
+      16
+    ]
+  ],
+  "evidencias_reglas_que_pasan_E4": "1044/1044"
+}

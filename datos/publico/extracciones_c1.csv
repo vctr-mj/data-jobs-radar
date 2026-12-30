@@ -1,0 +1,1045 @@
+id,concepto,familia,inicio,fin
+ingeniero-a-de-datos-baudata-lima-santiago,Python,Lenguaje,68,74
+ingeniero-a-de-datos-baudata-lima-santiago,SQL,Lenguaje,77,80
+ingeniero-a-de-datos-baudata-lima-santiago,Docker,DevOps,110,116
+ingeniero-a-de-datos-baudata-lima-santiago,Git,DevOps,119,122
+ingeniero-a-de-datos-baudata-lima-santiago,PostgreSQL,Base de datos,328,338
+ingeniero-a-de-datos-baudata-lima-santiago,MySQL,Base de datos,349,354
+ingeniero-a-de-datos-baudata-lima-santiago,Airflow,Orquestación,394,401
+ingeniero-a-de-datos-baudata-lima-santiago,S3,Nube,653,655
+ingeniero-a-de-datos-baudata-lima-santiago,Grafana,BI,758,765
+data-engineer-rankmi-ciudad-de-mexico-santiago-lima,SQL,Lenguaje,182,185
+data-engineer-rankmi-ciudad-de-mexico-santiago-lima,AWS,Nube,326,329
+data-engineer-rankmi-ciudad-de-mexico-santiago-lima,Redshift,Nube,358,366
+data-engineer-rankmi-ciudad-de-mexico-santiago-lima,Airflow,Orquestación,512,519
+data-engineer-rankmi-ciudad-de-mexico-santiago-lima,dbt,Transformación,522,525
+data-engineer-rankmi-ciudad-de-mexico-santiago-lima,Tableau,BI,671,678
+data-engineer-rankmi-ciudad-de-mexico-santiago-lima,Pentaho,ETL,703,710
+ia-developer-improving-remote,Python,Lenguaje,110,116
+ia-developer-improving-remote,LLM (genérico),LLM,147,160
+ia-developer-improving-remote,LangChain/LangGraph,Librería LLM,175,184
+ia-developer-improving-remote,Azure,Nube,282,297
+ia-developer-improving-remote,RAG,LLM,419,422
+ia-developer-improving-remote,Microsoft 365,Gestión,1107,1120
+data-engineer-artefact-latam-ciudad-de-mexico-lima-bogota-santiago,Python,Lenguaje,232,238
+data-engineer-artefact-latam-ciudad-de-mexico-lima-bogota-santiago,Spark,Procesamiento,243,250
+data-engineer-artefact-latam-ciudad-de-mexico-lima-bogota-santiago,SQL,Lenguaje,298,301
+data-engineer-artefact-latam-ciudad-de-mexico-lima-bogota-santiago,SQL Server,Base de datos,298,308
+data-engineer-artefact-latam-ciudad-de-mexico-lima-bogota-santiago,Oracle,Base de datos,310,316
+data-engineer-artefact-latam-ciudad-de-mexico-lima-bogota-santiago,PostgreSQL,Base de datos,318,326
+data-engineer-artefact-latam-ciudad-de-mexico-lima-bogota-santiago,MySQL,Base de datos,344,349
+data-engineer-artefact-latam-ciudad-de-mexico-lima-bogota-santiago,Power BI,BI,2142,2150
+data-engineer-artefact-latam-ciudad-de-mexico-lima-bogota-santiago,Tableau,BI,2152,2159
+data-engineer-artefact-latam-ciudad-de-mexico-lima-bogota-santiago,Talend,ETL,2306,2312
+data-engineer-artefact-latam-ciudad-de-mexico-lima-bogota-santiago,Alteryx,ETL,2314,2321
+data-engineer-artefact-latam-ciudad-de-mexico-lima-bogota-santiago,Pentaho,ETL,2323,2330
+data-engineer-artefact-latam-ciudad-de-mexico-lima-bogota-santiago,DataStage,ETL,2332,2345
+data-engineer-artefact-latam-ciudad-de-mexico-lima-bogota-santiago,SAP,Plataforma de datos,2350,2353
+data-engineer-guinea-mobile-sac-cuy-movil-lima,SQL,Lenguaje,82,85
+data-engineer-guinea-mobile-sac-cuy-movil-lima,Python,Lenguaje,121,127
+data-engineer-guinea-mobile-sac-cuy-movil-lima,BigQuery,Nube,210,218
+data-engineer-guinea-mobile-sac-cuy-movil-lima,Git,DevOps,672,675
+data-engineer-guinea-mobile-sac-cuy-movil-lima,PostgreSQL,Base de datos,990,1000
+data-engineer-guinea-mobile-sac-cuy-movil-lima,GCP,Nube,1190,1202
+data-engineer-guinea-mobile-sac-cuy-movil-lima,CI/CD,DevOps,2350,2355
+data-engineer-guinea-mobile-sac-cuy-movil-lima,Terraform,DevOps,2458,2467
+data-engineer-guinea-mobile-sac-cuy-movil-lima,Looker,BI,2496,2502
+data-engineer-guinea-mobile-sac-cuy-movil-lima,dbt,Transformación,2655,2658
+senior-data-scientist-artefact-latam-remote,Python,Lenguaje,289,295
+senior-data-scientist-artefact-latam-remote,SQL,Lenguaje,297,300
+senior-data-scientist-artefact-latam-remote,Git,DevOps,303,306
+senior-ai-engineer-niuro-remote-78bc,LLM (genérico),LLM,119,122
+senior-ai-engineer-niuro-remote-78bc,Python,Lenguaje,193,199
+senior-ai-engineer-niuro-remote-78bc,FastAPI/Flask,DevOps,265,272
+senior-ai-engineer-niuro-remote-78bc,APIs REST,DevOps,295,304
+senior-ai-engineer-niuro-remote-78bc,OpenAI API,LLM,395,401
+senior-ai-engineer-niuro-remote-78bc,Claude / Anthropic,LLM,403,412
+senior-ai-engineer-niuro-remote-78bc,Amazon Bedrock,LLM,414,428
+senior-ai-engineer-niuro-remote-78bc,Azure,Nube,430,435
+senior-ai-engineer-niuro-remote-78bc,RAG,LLM,505,508
+senior-ai-engineer-niuro-remote-78bc,AWS,Nube,795,798
+senior-ai-engineer-niuro-remote-78bc,CI/CD,DevOps,805,810
+senior-ai-engineer-niuro-remote-78bc,C#/.NET,Lenguaje,2986,2988
+senior-ai-engineer-niuro-remote-78bc,LangChain/LangGraph,Librería LLM,2998,3007
+senior-ai-engineer-niuro-remote-78bc,MCP,LLM,3035,3038
+senior-ai-engineer-niuro-remote-78bc,Docker,DevOps,3041,3047
+senior-ai-engineer-niuro-remote-78bc,Kubernetes,DevOps,3050,3060
+senior-ai-engineer-niuro-remote-78bc,Grafana,BI,3095,3102
+senior-ai-engineer-niuro-remote-78bc,Kafka,Procesamiento,3229,3234
+senior-ai-engineer-niuro-remote-78bc,Redis,Base de datos,3237,3242
+senior-ai-engineer-niuro-remote-78bc,MLflow,MLOps,3411,3417
+senior-ai-engineer-niuro-remote-78bc,Bases vectoriales,Base de datos,3420,3428
+data-scientist-gcp-machine-learning-experimentacion-interfell-remote,SQL,Lenguaje,129,132
+data-scientist-gcp-machine-learning-experimentacion-interfell-remote,GCP,Nube,512,524
+data-scientist-gcp-machine-learning-experimentacion-interfell-remote,BigQuery,Nube,555,563
+data-scientist-gcp-machine-learning-experimentacion-interfell-remote,Vertex AI,LLM,623,632
+data-scientist-gcp-machine-learning-experimentacion-interfell-remote,LLM (genérico),LLM,779,784
+senior-data-engineer-revel-street-llc-remote,dbt,Transformación,272,275
+senior-data-engineer-revel-street-llc-remote,Claude / Anthropic,LLM,429,435
+senior-data-engineer-revel-street-llc-remote,LLM (genérico),LLM,591,594
+senior-data-engineer-revel-street-llc-remote,OpenAI API,LLM,1611,1617
+senior-data-engineer-revel-street-llc-remote,CI/CD,DevOps,1975,1980
+senior-ai-agentic-engineer-artefact-us-remote,LLM (genérico),LLM,137,140
+senior-ai-agentic-engineer-artefact-us-remote,Python,Lenguaje,415,421
+senior-ai-agentic-engineer-artefact-us-remote,JavaScript/TypeScript,Lenguaje,426,436
+senior-ai-agentic-engineer-artefact-us-remote,RAG,LLM,615,618
+senior-ai-agentic-engineer-artefact-us-remote,LangChain/LangGraph,Librería LLM,692,701
+senior-ai-agentic-engineer-artefact-us-remote,Claude / Anthropic,LLM,725,731
+senior-ai-agentic-engineer-artefact-us-remote,OpenAI API,LLM,746,752
+senior-ai-agentic-engineer-artefact-us-remote,Vertex AI,LLM,845,854
+senior-ai-agentic-engineer-artefact-us-remote,MCP,LLM,911,914
+senior-ai-agentic-engineer-artefact-us-remote,GCP,Nube,1003,1006
+senior-ai-agentic-engineer-artefact-us-remote,Azure,Nube,1008,1013
+senior-ai-agentic-engineer-artefact-us-remote,AWS,Nube,1018,1021
+senior-ai-agentic-engineer-artefact-us-remote,Terraform,DevOps,1944,1953
+senior-ai-agentic-engineer-artefact-us-remote,CI/CD,DevOps,1957,1962
+senior-data-scientist-us-office-artefact-latam-remote,LLM (genérico),LLM,112,117
+senior-data-scientist-us-office-artefact-latam-remote,RAG,LLM,133,136
+senior-data-scientist-us-office-artefact-latam-remote,Python,Lenguaje,335,341
+senior-data-scientist-us-office-artefact-latam-remote,AWS,Nube,376,379
+senior-data-scientist-us-office-artefact-latam-remote,GCP,Nube,381,384
+senior-data-scientist-us-office-artefact-latam-remote,Azure,Nube,389,394
+senior-data-scientist-us-office-artefact-latam-remote,LangChain/LangGraph,Librería LLM,708,717
+senior-data-scientist-us-office-artefact-latam-remote,Bases vectoriales,Base de datos,1584,1592
+senior-data-scientist-us-office-artefact-latam-remote,CI/CD,DevOps,1732,1737
+senior-ai-engineer-genai-python-llms-sector-bancario-devsu-remote,LLM (genérico),LLM,245,258
+senior-ai-engineer-genai-python-llms-sector-bancario-devsu-remote,RAG,LLM,309,312
+senior-ai-engineer-genai-python-llms-sector-bancario-devsu-remote,Python,Lenguaje,345,351
+senior-ai-engineer-genai-python-llms-sector-bancario-devsu-remote,OpenAI API,LLM,559,565
+senior-ai-engineer-genai-python-llms-sector-bancario-devsu-remote,Azure,Nube,567,572
+senior-ai-engineer-genai-python-llms-sector-bancario-devsu-remote,AWS,Nube,580,583
+senior-ai-engineer-genai-python-llms-sector-bancario-devsu-remote,Amazon Bedrock,LLM,584,591
+senior-ai-engineer-genai-python-llms-sector-bancario-devsu-remote,LangChain/LangGraph,Librería LLM,627,636
+senior-ai-engineer-genai-python-llms-sector-bancario-devsu-remote,Hugging Face,Librería ML,638,650
+senior-ai-engineer-genai-python-llms-sector-bancario-devsu-remote,PyTorch,Librería ML,652,659
+senior-ai-engineer-genai-python-llms-sector-bancario-devsu-remote,CI/CD,DevOps,708,713
+senior-ai-engineer-genai-python-llms-sector-bancario-devsu-remote,Docker,DevOps,715,721
+senior-ai-engineer-genai-python-llms-sector-bancario-devsu-remote,Kubernetes,DevOps,724,734
+forward-deployed-ai-engineer-devsu-remote,LLM (genérico),LLM,184,197
+forward-deployed-ai-engineer-devsu-remote,Claude / Anthropic,LLM,276,282
+forward-deployed-ai-engineer-devsu-remote,GitHub Copilot,Herramienta IA,307,321
+forward-deployed-ai-engineer-devsu-remote,RAG,LLM,586,589
+forward-deployed-ai-engineer-devsu-remote,Python,Lenguaje,725,731
+forward-deployed-ai-engineer-devsu-remote,LangChain/LangGraph,Librería LLM,770,779
+forward-deployed-ai-engineer-devsu-remote,Amazon Bedrock,LLM,872,886
+forward-deployed-ai-engineer-devsu-remote,Azure,Nube,888,893
+forward-deployed-ai-engineer-devsu-remote,Vertex AI,LLM,910,919
+forward-deployed-ai-engineer-devsu-remote,Snowflake,Plataforma de datos,974,983
+forward-deployed-ai-engineer-devsu-remote,Databricks,Plataforma de datos,985,995
+forward-deployed-ai-engineer-devsu-remote,CI/CD,DevOps,1091,1096
+senior-ai-engineer-llms-rag-ai-agents-niuro-remote,LLM (genérico),LLM,105,109
+senior-ai-engineer-llms-rag-ai-agents-niuro-remote,OpenAI API,LLM,111,117
+senior-ai-engineer-llms-rag-ai-agents-niuro-remote,Claude / Anthropic,LLM,119,125
+senior-ai-engineer-llms-rag-ai-agents-niuro-remote,RAG,LLM,348,351
+senior-ai-engineer-llms-rag-ai-agents-niuro-remote,Python,Lenguaje,453,459
+senior-ai-engineer-llms-rag-ai-agents-niuro-remote,FastAPI/Flask,DevOps,501,508
+senior-ai-engineer-llms-rag-ai-agents-niuro-remote,AWS,Nube,604,607
+senior-ai-engineer-llms-rag-ai-agents-niuro-remote,GCP,Nube,609,612
+senior-ai-engineer-llms-rag-ai-agents-niuro-remote,Azure,Nube,616,621
+senior-ai-engineer-llms-rag-ai-agents-niuro-remote,Docker,DevOps,642,648
+senior-ai-engineer-llms-rag-ai-agents-niuro-remote,Kubernetes,DevOps,650,660
+senior-ai-engineer-llms-rag-ai-agents-niuro-remote,Terraform,DevOps,665,674
+senior-ai-engineer-llms-rag-ai-agents-niuro-remote,Git,DevOps,742,745
+senior-ai-engineer-llms-rag-ai-agents-niuro-remote,LangChain/LangGraph,Librería LLM,889,898
+senior-ai-engineer-llms-rag-ai-agents-niuro-remote,CI/CD,DevOps,1626,1631
+senior-deployed-ai-engineer-anthropic-artefact-us-remote,LLM (genérico),LLM,137,140
+senior-deployed-ai-engineer-anthropic-artefact-us-remote,Claude / Anthropic,LLM,422,431
+senior-deployed-ai-engineer-anthropic-artefact-us-remote,MCP,LLM,492,495
+senior-deployed-ai-engineer-anthropic-artefact-us-remote,Python,Lenguaje,597,603
+senior-deployed-ai-engineer-anthropic-artefact-us-remote,JavaScript/TypeScript,Lenguaje,608,618
+senior-deployed-ai-engineer-anthropic-artefact-us-remote,RAG,LLM,797,800
+senior-deployed-ai-engineer-anthropic-artefact-us-remote,LangChain/LangGraph,Librería LLM,892,901
+senior-deployed-ai-engineer-anthropic-artefact-us-remote,GCP,Nube,969,972
+senior-deployed-ai-engineer-anthropic-artefact-us-remote,AWS,Nube,974,977
+senior-deployed-ai-engineer-anthropic-artefact-us-remote,Azure,Nube,982,987
+senior-deployed-ai-engineer-anthropic-artefact-us-remote,Vertex AI,LLM,1009,1018
+senior-deployed-ai-engineer-anthropic-artefact-us-remote,Amazon Bedrock,LLM,1022,1036
+senior-deployed-ai-engineer-anthropic-artefact-us-remote,Terraform,DevOps,1986,1995
+senior-deployed-ai-engineer-anthropic-artefact-us-remote,CI/CD,DevOps,1999,2004
+senior-forward-deployed-ai-engineer-gemini-enterprise-artefact-us-remote,LLM (genérico),LLM,136,139
+senior-forward-deployed-ai-engineer-gemini-enterprise-artefact-us-remote,Vertex AI,LLM,453,462
+senior-forward-deployed-ai-engineer-gemini-enterprise-artefact-us-remote,GCP,Nube,573,576
+senior-forward-deployed-ai-engineer-gemini-enterprise-artefact-us-remote,Python,Lenguaje,609,615
+senior-forward-deployed-ai-engineer-gemini-enterprise-artefact-us-remote,JavaScript/TypeScript,Lenguaje,620,630
+senior-forward-deployed-ai-engineer-gemini-enterprise-artefact-us-remote,RAG,LLM,809,812
+senior-forward-deployed-ai-engineer-gemini-enterprise-artefact-us-remote,LangChain/LangGraph,Librería LLM,898,907
+senior-forward-deployed-ai-engineer-gemini-enterprise-artefact-us-remote,Azure,Nube,958,963
+senior-forward-deployed-ai-engineer-gemini-enterprise-artefact-us-remote,AWS,Nube,967,970
+senior-forward-deployed-ai-engineer-gemini-enterprise-artefact-us-remote,Claude / Anthropic,LLM,1026,1032
+senior-forward-deployed-ai-engineer-gemini-enterprise-artefact-us-remote,MCP,LLM,1794,1797
+senior-forward-deployed-ai-engineer-gemini-enterprise-artefact-us-remote,Terraform,DevOps,1907,1916
+senior-forward-deployed-ai-engineer-gemini-enterprise-artefact-us-remote,CI/CD,DevOps,1920,1925
+senior-forward-deployed-ai-engineer-gemini-enterprise-artefact-us-remote,BigQuery,Nube,1960,1968
+forward-deployed-ai-engineer-portugues-omnix-ai-corp-sao-paulo-rio-de-janeiro-bogota-medellin-santiago-cordoba-buenos-aires-lima,Python,Lenguaje,302,308
+forward-deployed-ai-engineer-portugues-omnix-ai-corp-sao-paulo-rio-de-janeiro-bogota-medellin-santiago-cordoba-buenos-aires-lima,SQL,Lenguaje,310,313
+forward-deployed-ai-engineer-portugues-omnix-ai-corp-sao-paulo-rio-de-janeiro-bogota-medellin-santiago-cordoba-buenos-aires-lima,JavaScript/TypeScript,Lenguaje,315,325
+forward-deployed-ai-engineer-portugues-omnix-ai-corp-sao-paulo-rio-de-janeiro-bogota-medellin-santiago-cordoba-buenos-aires-lima,LLM (genérico),LLM,396,409
+forward-deployed-ai-engineer-portugues-omnix-ai-corp-sao-paulo-rio-de-janeiro-bogota-medellin-santiago-cordoba-buenos-aires-lima,MCP,LLM,1798,1801
+forward-deployed-ai-engineer-portugues-omnix-ai-corp-sao-paulo-rio-de-janeiro-bogota-medellin-santiago-cordoba-buenos-aires-lima,RAG,LLM,1803,1806
+forward-deployed-ai-engineer-portugues-omnix-ai-corp-sao-paulo-rio-de-janeiro-bogota-medellin-santiago-cordoba-buenos-aires-lima,Claude / Anthropic,LLM,2045,2051
+forward-deployed-ai-engineer-portugues-omnix-ai-corp-sao-paulo-rio-de-janeiro-bogota-medellin-santiago-cordoba-buenos-aires-lima,SAP,Plataforma de datos,2106,2109
+forward-deployed-ai-engineer-portugues-omnix-ai-corp-sao-paulo-rio-de-janeiro-bogota-medellin-santiago-cordoba-buenos-aires-lima,Oracle,Base de datos,2111,2117
+forward-deployed-ai-engineer-portugues-omnix-ai-corp-sao-paulo-rio-de-janeiro-bogota-medellin-santiago-cordoba-buenos-aires-lima,AWS,Nube,2198,2201
+forward-deployed-ai-engineer-portugues-omnix-ai-corp-sao-paulo-rio-de-janeiro-bogota-medellin-santiago-cordoba-buenos-aires-lima,Azure,Nube,2203,2208
+forward-deployed-ai-engineer-portugues-omnix-ai-corp-sao-paulo-rio-de-janeiro-bogota-medellin-santiago-cordoba-buenos-aires-lima,GCP,Nube,2211,2223
+especialista-en-adopcion-de-ia-lima-bc-tecnologia-lima,LLM (genérico),LLM,156,169
+especialista-en-adopcion-de-ia-lima-bc-tecnologia-lima,Microsoft Copilot,Herramienta IA,323,340
+especialista-en-adopcion-de-ia-lima-bc-tecnologia-lima,OpenAI API,LLM,1570,1577
+especialista-en-adopcion-de-ia-lima-bc-tecnologia-lima,Claude / Anthropic,LLM,1582,1588
+data-engineer-arkho-remote-0384,SQL,Lenguaje,200,203
+data-engineer-arkho-remote-0384,Databricks,Plataforma de datos,309,319
+data-engineer-arkho-remote-0384,Azure,Nube,333,338
+data-engineer-arkho-remote-0384,Spark,Procesamiento,359,371
+data-engineer-arkho-remote-0384,Delta Lake / Unity Catalog,Plataforma de datos,457,467
+data-engineer-arkho-remote-0384,Git,DevOps,1845,1848
+data-engineer-gcp-sap-bc-tecnologia-santiago,SQL,Lenguaje,49,52
+data-engineer-gcp-sap-bc-tecnologia-santiago,Dataform,Transformación,55,63
+data-engineer-gcp-sap-bc-tecnologia-santiago,CI/CD,DevOps,132,137
+data-engineer-gcp-sap-bc-tecnologia-santiago,GCP,Nube,153,165
+data-engineer-gcp-sap-bc-tecnologia-santiago,BigQuery,Nube,224,232
+data-engineer-gcp-sap-bc-tecnologia-santiago,JavaScript/TypeScript,Lenguaje,297,307
+data-engineer-gcp-sap-bc-tecnologia-santiago,Terraform,DevOps,382,391
+data-engineer-gcp-sap-bc-tecnologia-santiago,Git,DevOps,446,452
+data-engineer-gcp-sap-bc-tecnologia-santiago,SAP,Plataforma de datos,766,769
+arquitecto-a-de-integraciones-gcp-factor-it-santiago,GCP,Nube,370,373
+arquitecto-a-de-integraciones-gcp-factor-it-santiago,APIs REST,DevOps,510,519
+arquitecto-a-de-integraciones-gcp-factor-it-santiago,CI/CD,DevOps,2708,2713
+arquitecto-a-de-integraciones-gcp-factor-it-santiago,Terraform,DevOps,2715,2724
+programa-trainee-data-ia-en-customer-success-iconstruye-santiago,Python,Lenguaje,192,198
+programa-trainee-data-ia-en-customer-success-iconstruye-santiago,SQL,Lenguaje,201,204
+programa-trainee-data-ia-en-customer-success-iconstruye-santiago,LLM (genérico),LLM,316,320
+programa-trainee-data-ia-en-customer-success-iconstruye-santiago,RAG,LLM,331,334
+programa-trainee-data-ia-en-customer-success-iconstruye-santiago,Excel,BI,670,675
+programa-trainee-data-ia-en-customer-success-iconstruye-santiago,Power BI,BI,803,811
+data-analyst-microsoft-ia-cenac-santiago,Power BI,BI,279,287
+data-analyst-microsoft-ia-cenac-santiago,SQL,Lenguaje,477,480
+data-analyst-microsoft-ia-cenac-santiago,Azure,Nube,496,501
+data-analyst-microsoft-ia-cenac-santiago,Azure Data Factory,Nube,548,566
+data-analyst-microsoft-ia-cenac-santiago,Microsoft Fabric,Nube,569,585
+data-analyst-microsoft-ia-cenac-santiago,SQL Server,Base de datos,1258,1268
+data-analyst-microsoft-ia-cenac-santiago,Claude / Anthropic,LLM,1421,1427
+data-analyst-microsoft-ia-cenac-santiago,Git,DevOps,1430,1436
+data-analyst-microsoft-ia-cenac-santiago,Excel,BI,1439,1444
+data-analyst-microsoft-ia-cenac-santiago,Synapse,Nube,1541,1548
+data-analyst-microsoft-ia-cenac-santiago,Databricks,Plataforma de datos,1550,1560
+data-analyst-microsoft-ia-cenac-santiago,Python,Lenguaje,1882,1888
+data-analyst-microsoft-ia-cenac-santiago,Pandas,Librería,1893,1899
+data-analyst-microsoft-ia-cenac-santiago,scikit-learn,Librería ML,1902,1914
+senior-data-engineer-snowflake-integratz-remote-1c30,Snowflake,Plataforma de datos,172,181
+senior-data-engineer-snowflake-integratz-remote-1c30,SQL,Lenguaje,257,260
+senior-data-engineer-snowflake-integratz-remote-1c30,Python,Lenguaje,372,378
+senior-data-engineer-snowflake-integratz-remote-1c30,Azure,Nube,828,833
+senior-data-engineer-snowflake-integratz-remote-1c30,AWS,Nube,835,838
+senior-data-engineer-snowflake-integratz-remote-1c30,GCP,Nube,841,853
+senior-data-engineer-snowflake-integratz-remote-1c30,Git,DevOps,956,959
+senior-data-engineer-snowflake-integratz-remote-1c30,dbt,Transformación,2700,2703
+senior-data-engineer-snowflake-integratz-remote-1c30,Airflow,Orquestación,2825,2832
+senior-data-engineer-snowflake-integratz-remote-1c30,Azure Data Factory,Nube,2834,2852
+senior-data-engineer-snowflake-integratz-remote-1c30,Fivetran,ETL,2855,2863
+senior-data-engineer-snowflake-integratz-remote-1c30,Power BI,BI,2993,3001
+senior-data-engineer-snowflake-integratz-remote-1c30,CI/CD,DevOps,3152,3157
+sap-master-data-maintenance-consultant-crest-it-resources-llc-remote,SAP,Plataforma de datos,61,64
+desarrollador-a-bi-power-bi-agilesoft-spa-remote,Power BI,BI,64,72
+desarrollador-a-bi-power-bi-agilesoft-spa-remote,SQL,Lenguaje,75,78
+desarrollador-a-bi-power-bi-agilesoft-spa-remote,Java,Lenguaje,374,378
+desarrollador-a-bi-power-bi-agilesoft-spa-remote,JavaScript/TypeScript,Lenguaje,381,388
+desarrollador-a-bi-power-bi-agilesoft-spa-remote,Git,DevOps,657,660
+desarrollador-a-bi-power-bi-agilesoft-spa-remote,Jira,Gestión,681,685
+desarrollador-a-bi-power-bi-agilesoft-spa-remote,Azure,Nube,688,693
+analista-de-performance-business-analytics-ecommerce-dsac-chile-santiago,Excel,BI,600,605
+analista-de-performance-business-analytics-ecommerce-dsac-chile-santiago,Looker,BI,753,759
+analista-de-performance-business-analytics-ecommerce-dsac-chile-santiago,Power BI,BI,768,776
+analista-de-performance-business-analytics-ecommerce-dsac-chile-santiago,SQL,Lenguaje,2237,2240
+analista-de-performance-business-analytics-ecommerce-dsac-chile-santiago,BigQuery,Nube,2262,2270
+analista-de-performance-business-analytics-ecommerce-dsac-chile-santiago,R,Lenguaje,2500,2510
+analista-de-performance-business-analytics-ecommerce-dsac-chile-santiago,Python,Lenguaje,2504,2510
+analista-de-performance-business-analytics-ecommerce-dsac-chile-santiago-b526,Excel,BI,307,312
+analista-de-performance-business-analytics-ecommerce-dsac-chile-santiago-b526,Looker,BI,1521,1527
+analista-de-performance-business-analytics-ecommerce-dsac-chile-santiago-b526,Power BI,BI,1537,1545
+analista-de-performance-business-analytics-ecommerce-dsac-chile-santiago-b526,SQL,Lenguaje,1827,1830
+data-scientist-neuralworks-santiago-700a,Python,Lenguaje,193,199
+data-scientist-neuralworks-santiago-700a,SQL,Lenguaje,362,365
+data-scientist-neuralworks-santiago-700a,GCP,Nube,3361,3364
+data-scientist-neuralworks-santiago-700a,AWS,Nube,3366,3369
+data-scientist-neuralworks-santiago-700a,Azure,Nube,3372,3377
+data-scientist-neuralworks-santiago-700a,CI/CD,DevOps,3480,3485
+data-scientist-neuralworks-santiago-700a,Docker,DevOps,3488,3494
+data-scientist-neuralworks-santiago-700a,PyTorch,Librería ML,3595,3602
+applied-scientist-neuralworks-santiago-7ba0,Python,Lenguaje,457,463
+applied-scientist-neuralworks-santiago-7ba0,Pandas,Librería,612,618
+applied-scientist-neuralworks-santiago-7ba0,SQL,Lenguaje,728,731
+senior-big-data-engineer-aws-snowflake-softserve-remote,Python,Lenguaje,111,117
+senior-big-data-engineer-aws-snowflake-softserve-remote,SQL,Lenguaje,122,125
+senior-big-data-engineer-aws-snowflake-softserve-remote,Snowflake,Plataforma de datos,208,217
+senior-big-data-engineer-aws-snowflake-softserve-remote,Spark,Procesamiento,311,323
+senior-big-data-engineer-aws-snowflake-softserve-remote,AWS,Nube,406,409
+senior-big-data-engineer-aws-snowflake-softserve-remote,CI/CD,DevOps,610,615
+senior-big-data-engineer-aws-snowflake-softserve-remote,Airflow,Orquestación,749,763
+senior-big-data-engineer-aws-snowflake-softserve-remote,Kafka,Procesamiento,799,811
+senior-big-data-engineer-aws-snowflake-softserve-remote,Terraform,DevOps,895,904
+actuario-sr-bnp-paribas-cardif-santiago,Excel,BI,629,634
+actuario-sr-bnp-paribas-cardif-santiago,SAS,Lenguaje,694,697
+ingeniero-de-estudios-actuariales-bnp-paribas-cardif-santiago-88d4,Excel,BI,623,628
+ingeniero-de-estudios-actuariales-bnp-paribas-cardif-santiago-88d4,SAS,Lenguaje,688,691
+data-engineer-neuralworks-santiago-dd32,Python,Lenguaje,191,197
+data-engineer-neuralworks-santiago-dd32,SQL,Lenguaje,358,361
+data-engineer-neuralworks-santiago-dd32,GCP,Nube,488,491
+data-engineer-neuralworks-santiago-dd32,AWS,Nube,493,496
+data-engineer-neuralworks-santiago-dd32,Azure,Nube,499,504
+bi-analytics-leader-cumplo-santiago,SQL,Lenguaje,190,193
+bi-analytics-leader-cumplo-santiago,AWS,Nube,211,214
+bi-analytics-leader-cumplo-santiago,Power BI,BI,298,306
+bi-analytics-leader-cumplo-santiago,Oracle,Base de datos,309,315
+sap-datasphere-engineer-improving-remote,SAP,Plataforma de datos,54,57
+sap-datasphere-engineer-improving-remote,SQL,Lenguaje,895,898
+sap-datasphere-engineer-improving-remote,Databricks,Plataforma de datos,2576,2586
+sap-datasphere-engineer-improving-remote,GCP,Nube,2589,2601
+data-engineer-senior-grupo-mariposa-remote-a1d5,Azure,Nube,142,147
+data-engineer-senior-grupo-mariposa-remote-a1d5,Databricks,Plataforma de datos,148,158
+business-analyst-digital-analytics-ecommerce-witi-montevideo,SQL,Lenguaje,73,76
+business-analyst-digital-analytics-ecommerce-witi-montevideo,Looker,BI,199,205
+business-analyst-digital-analytics-ecommerce-witi-montevideo,Tableau,BI,214,221
+business-analyst-digital-analytics-ecommerce-witi-montevideo,Power BI,BI,224,232
+business-analyst-digital-analytics-ecommerce-witi-montevideo,BigQuery,Nube,859,867
+actuario-senior-bnp-paribas-cardif-santiago-4db0,Excel,BI,561,566
+actuario-senior-bnp-paribas-cardif-santiago-4db0,SAS,Lenguaje,625,628
+lider-tecnico-de-datos-aws-dsac-chile-santiago,AWS,Nube,252,255
+lider-tecnico-de-datos-aws-dsac-chile-santiago,Python,Lenguaje,284,290
+lider-tecnico-de-datos-aws-dsac-chile-santiago,SQL,Lenguaje,293,296
+lider-tecnico-de-datos-aws-dsac-chile-santiago,Git,DevOps,553,556
+lider-tecnico-de-datos-aws-dsac-chile-santiago,CI/CD,DevOps,559,564
+lider-tecnico-de-datos-aws-dsac-chile-santiago,S3,Nube,754,756
+lider-tecnico-de-datos-aws-dsac-chile-santiago,AWS Glue,Nube,758,762
+lider-tecnico-de-datos-aws-dsac-chile-santiago,Lambda,Nube,764,770
+lider-tecnico-de-datos-aws-dsac-chile-santiago,Redshift,Nube,772,780
+lider-tecnico-de-datos-aws-dsac-chile-santiago,Athena,Nube,782,788
+lider-tecnico-de-datos-aws-dsac-chile-santiago,Spark,Procesamiento,1299,1306
+lider-tecnico-de-datos-aws-dsac-chile-santiago,EMR,Nube,1314,1317
+lider-tecnico-de-datos-aws-dsac-chile-santiago,Kinesis,Nube,1319,1326
+lider-tecnico-de-datos-aws-dsac-chile-santiago,Airflow,Orquestación,1357,1364
+lider-tecnico-de-datos-aws-dsac-chile-santiago,Terraform,DevOps,1385,1394
+data-engineer-gcp-tcit-santiago,Python,Lenguaje,202,208
+data-engineer-gcp-tcit-santiago,SQL,Lenguaje,211,214
+data-engineer-gcp-tcit-santiago,GCP,Nube,243,255
+data-engineer-gcp-tcit-santiago,BigQuery,Nube,280,288
+data-engineer-gcp-tcit-santiago,APIs REST,DevOps,602,611
+data-engineer-gcp-tcit-santiago,Git,DevOps,1528,1531
+sap-datasphere-developer-consultant-improving-remote,SAP,Plataforma de datos,34,37
+sap-datasphere-developer-consultant-improving-remote,SQL,Lenguaje,550,553
+sap-datasphere-developer-consultant-improving-remote,Databricks,Plataforma de datos,2399,2409
+sap-datasphere-developer-consultant-improving-remote,GCP,Nube,2414,2426
+analista-senior-de-riesgos-tecnicos-bice-vida-santiago,SQL,Lenguaje,668,671
+analista-senior-de-riesgos-tecnicos-bice-vida-santiago,Python,Lenguaje,673,679
+analista-senior-de-riesgos-tecnicos-bice-vida-santiago,Tableau,BI,736,743
+analista-senior-de-riesgos-tecnicos-bice-vida-santiago,Excel,BI,791,796
+data-scientist-analitica-avanzada-bc-tecnologia-santiago,Python,Lenguaje,491,497
+data-scientist-analitica-avanzada-bc-tecnologia-santiago,SQL,Lenguaje,576,579
+data-scientist-analitica-avanzada-bc-tecnologia-santiago,BigQuery,Nube,2088,2096
+data-engineer-plataforma-de-datos-bc-tecnologia-santiago,Python,Lenguaje,24,30
+data-engineer-plataforma-de-datos-bc-tecnologia-santiago,SQL,Lenguaje,104,107
+data-engineer-plataforma-de-datos-bc-tecnologia-santiago,Airflow,Orquestación,437,444
+data-engineer-plataforma-de-datos-bc-tecnologia-santiago,Git,DevOps,655,658
+data-engineer-plataforma-de-datos-bc-tecnologia-santiago,Docker,DevOps,680,686
+data-engineer-plataforma-de-datos-bc-tecnologia-santiago,GCP,Nube,1112,1124
+data-engineer-plataforma-de-datos-bc-tecnologia-santiago,BigQuery,Nube,1134,1142
+data-engineer-plataforma-de-datos-bc-tecnologia-santiago,SAP,Plataforma de datos,1761,1764
+data-engineer-plataforma-de-datos-bc-tecnologia-santiago,Oracle,Base de datos,1766,1772
+data-engineer-plataforma-de-datos-bc-tecnologia-santiago,SQL Server,Base de datos,1774,1784
+data-engineer-plataforma-de-datos-bc-tecnologia-santiago,MongoDB,Base de datos,1787,1794
+data-engineer-plataforma-de-datos-bc-tecnologia-santiago,MCP,LLM,1814,1817
+data-engineer-python-airflow-gcp-xintec-santiago,GCP,Nube,140,152
+data-engineer-python-airflow-gcp-xintec-santiago,Python,Lenguaje,516,522
+data-engineer-python-airflow-gcp-xintec-santiago,Airflow,Orquestación,604,618
+data-engineer-python-airflow-gcp-xintec-santiago,SQL,Lenguaje,703,706
+ingeniero-gobierno-de-datos-agrosuper-rancagua,Excel,BI,117,122
+arquitecto-de-datos-devsu-quito-b5df,AWS,Nube,204,207
+arquitecto-de-datos-devsu-quito-b5df,S3,Nube,214,216
+arquitecto-de-datos-devsu-quito-b5df,AWS Glue,Nube,218,222
+arquitecto-de-datos-devsu-quito-b5df,Redshift,Nube,224,232
+arquitecto-de-datos-devsu-quito-b5df,Lambda,Nube,234,240
+arquitecto-de-datos-devsu-quito-b5df,Athena,Nube,242,248
+arquitecto-de-datos-devsu-quito-b5df,Kinesis,Nube,250,257
+arquitecto-de-datos-devsu-quito-b5df,EMR,Nube,259,262
+arquitecto-de-datos-devsu-quito-b5df,Terraform,DevOps,511,520
+arquitecto-de-datos-devsu-quito-b5df,Python,Lenguaje,556,562
+arquitecto-de-datos-devsu-quito-b5df,SQL,Lenguaje,564,567
+arquitecto-de-datos-devsu-quito-b5df,Spark,Procesamiento,615,627
+arquitecto-de-datos-devsu-quito-b5df,Power BI,BI,1894,1902
+arquitecto-de-datos-devsu-quito-b5df,Looker,BI,1904,1910
+arquitecto-de-datos-devsu-quito-b5df,Tableau,BI,1913,1920
+data-analyst-i-signant-health-remote-947a,SQL,Lenguaje,126,129
+data-analyst-i-signant-health-remote-947a,GCP,Nube,1006,1009
+data-engineer-gcp-bigquery-dsac-chile-remote,GCP,Nube,207,210
+data-engineer-gcp-bigquery-dsac-chile-remote,BigQuery,Nube,213,221
+data-engineer-gcp-bigquery-dsac-chile-remote,Airflow,Orquestación,276,283
+data-engineer-gcp-bigquery-dsac-chile-remote,Git,DevOps,372,375
+data-engineer-gcp-bigquery-dsac-chile-remote,CI/CD,DevOps,385,390
+data-engineer-gcp-bigquery-dsac-chile-remote,Python,Lenguaje,410,416
+data-engineer-gcp-bigquery-dsac-chile-remote,SQL,Lenguaje,419,422
+data-governance-gcp-dsac-chile-remote,GCP,Nube,628,631
+data-governance-gcp-dsac-chile-remote,BigQuery,Nube,775,783
+data-governance-gcp-dsac-chile-remote,SQL,Lenguaje,867,870
+data-governance-gcp-dsac-chile-remote,dbt,Transformación,2200,2203
+data-governance-gcp-dsac-chile-remote,Airflow,Orquestación,3338,3352
+data-governance-gcp-dsac-chile-remote,Looker,BI,3354,3360
+data-governance-gcp-dsac-chile-remote,Python,Lenguaje,3379,3385
+desarrollador-net-etl-bc-tecnologia-santiago,C#/.NET,Lenguaje,66,70
+desarrollador-net-etl-bc-tecnologia-santiago,SQL,Lenguaje,173,176
+desarrollador-net-etl-bc-tecnologia-santiago,SQL Server,Base de datos,2059,2069
+desarrollador-net-etl-bc-tecnologia-santiago,Azure,Nube,2133,2138
+desarrollador-net-etl-bc-tecnologia-santiago,Azure Data Factory,Nube,2133,2151
+desarrollador-net-etl-bc-tecnologia-santiago,APIs REST,DevOps,2215,2224
+desarrollador-net-etl-bc-tecnologia-santiago,CI/CD,DevOps,2267,2272
+ingeniero-a-de-datos-gcp-bc-tecnologia-santiago,GCP,Nube,70,82
+ingeniero-a-de-datos-gcp-bc-tecnologia-santiago,BigQuery,Nube,112,120
+ingeniero-a-de-datos-gcp-bc-tecnologia-santiago,Dataflow/Dataproc,Nube,278,286
+ingeniero-a-de-datos-gcp-bc-tecnologia-santiago,Python,Lenguaje,544,550
+ingeniero-a-de-datos-gcp-bc-tecnologia-santiago,SQL,Lenguaje,553,556
+ingeniero-a-de-datos-gcp-bc-tecnologia-santiago,Spark,Procesamiento,711,723
+ingeniero-a-de-datos-gcp-bc-tecnologia-santiago,Terraform,DevOps,750,759
+ingeniero-a-de-datos-gcp-bc-tecnologia-santiago,Airflow,Orquestación,908,922
+ingeniero-a-de-datos-gcp-bc-tecnologia-santiago,Git,DevOps,962,965
+ingeniero-a-de-datos-gcp-bc-tecnologia-santiago,CI/CD,DevOps,1074,1079
+business-analyst-ssr-banca-tcit-santiago,SQL,Lenguaje,589,592
+business-analyst-ssr-banca-tcit-santiago,Power BI,BI,651,659
+business-analyst-ssr-banca-tcit-santiago,Looker,BI,661,667
+business-analyst-ssr-banca-tcit-santiago,Jira,Gestión,684,688
+business-analyst-ssr-banca-tcit-santiago,Azure,Nube,690,695
+business-analyst-ssr-banca-tcit-santiago,GCP,Nube,1483,1495
+data-engineer-semi-senior-factor-it-santiago,GCP,Nube,103,115
+data-engineer-semi-senior-factor-it-santiago,BigQuery,Nube,153,161
+data-engineer-semi-senior-factor-it-santiago,Airflow,Orquestación,180,194
+data-engineer-semi-senior-factor-it-santiago,Dataflow/Dataproc,Nube,207,215
+data-engineer-semi-senior-factor-it-santiago,SQL,Lenguaje,242,245
+data-engineer-semi-senior-factor-it-santiago,Python,Lenguaje,337,343
+data-engineer-semi-senior-factor-it-santiago,Git,DevOps,554,557
+data-engineer-semi-senior-factor-it-santiago,CI/CD,DevOps,570,575
+data-engineer-semi-senior-factor-it-santiago,APIs REST,DevOps,732,741
+data-engineer-semi-senior-factor-it-santiago,Dataform,Transformación,2223,2231
+data-engineer-semi-senior-factor-it-santiago,dbt,Transformación,2234,2237
+data-engineer-semi-senior-factor-it-santiago,Terraform,DevOps,3082,3091
+data-engineer-semi-senior-factor-it-santiago,Spark,Procesamiento,3152,3157
+data-engineer-semi-senior-factor-it-santiago,Looker,BI,3209,3215
+data-engineer-semi-senior-factor-it-santiago,Vertex AI,LLM,3464,3473
+ingeniero-de-datos-middle-bice-vida-santiago-247f,AWS,Nube,217,220
+ingeniero-de-datos-middle-bice-vida-santiago-247f,Lambda,Nube,408,414
+ingeniero-de-datos-middle-bice-vida-santiago-247f,AWS Glue,Nube,425,429
+ingeniero-de-datos-middle-bice-vida-santiago-247f,Spark,Procesamiento,436,441
+ingeniero-de-datos-middle-bice-vida-santiago-247f,Athena,Nube,478,484
+ingeniero-de-datos-middle-bice-vida-santiago-247f,SQL,Lenguaje,599,602
+ingeniero-de-datos-middle-bice-vida-santiago-247f,Python,Lenguaje,626,632
+ingeniero-de-datos-middle-bice-vida-santiago-247f,Terraform,DevOps,2030,2038
+ingeniero-de-datos-middle-bice-vida-santiago-247f,Tableau,BI,2047,2054
+ingeniero-de-datos-middle-bice-vida-santiago-247f,R,Lenguaje,2056,2064
+ingeniero-de-datos-senior-bice-vida-santiago-cde7,AWS,Nube,182,185
+ingeniero-de-datos-senior-bice-vida-santiago-cde7,Lambda,Nube,319,325
+ingeniero-de-datos-senior-bice-vida-santiago-cde7,AWS Glue,Nube,336,340
+ingeniero-de-datos-senior-bice-vida-santiago-cde7,Spark,Procesamiento,347,352
+ingeniero-de-datos-senior-bice-vida-santiago-cde7,Athena,Nube,389,395
+ingeniero-de-datos-senior-bice-vida-santiago-cde7,SQL,Lenguaje,495,498
+ingeniero-de-datos-senior-bice-vida-santiago-cde7,Python,Lenguaje,522,528
+ingeniero-de-datos-senior-bice-vida-santiago-cde7,Git,DevOps,606,612
+ingeniero-de-datos-senior-bice-vida-santiago-cde7,Terraform,DevOps,2192,2201
+ingeniero-de-datos-senior-bice-vida-santiago-cde7,Tableau,BI,2210,2217
+ingeniero-de-datos-senior-bice-vida-santiago-cde7,R,Lenguaje,2219,2227
+data-operational-engineer-timining-santiago-e34d,Python,Lenguaje,267,273
+data-operational-engineer-timining-santiago-e34d,SQL,Lenguaje,276,279
+data-operational-engineer-timining-santiago-e34d,Docker,DevOps,344,356
+data-operational-engineer-timining-santiago-e34d,Airflow,Orquestación,426,440
+data-operational-engineer-timining-santiago-e34d,Git,DevOps,485,488
+data-operational-engineer-timining-santiago-e34d,AWS,Nube,922,925
+data-operational-engineer-timining-santiago-e34d,Azure,Nube,927,932
+data-operational-engineer-timining-santiago-e34d,GCP,Nube,935,938
+data-operational-engineer-timining-santiago-e34d,Terraform,DevOps,971,980
+data-operational-engineer-timining-santiago-e34d,CI/CD,DevOps,1181,1186
+actuario-senior-bnp-paribas-cardif-santiago-d762,Excel,BI,1543,1548
+actuario-senior-bnp-paribas-cardif-santiago-d762,SAS,Lenguaje,1608,1611
+data-engineer-yom-yom-santiago,Python,Lenguaje,120,126
+data-engineer-yom-yom-santiago,SQL,Lenguaje,129,132
+data-engineer-yom-yom-santiago,Pandas,Librería,180,186
+data-engineer-yom-yom-santiago,PostgreSQL,Base de datos,239,249
+data-engineer-yom-yom-santiago,APIs REST,DevOps,384,393
+data-engineer-yom-yom-santiago,Airflow,Orquestación,543,550
+data-engineer-yom-yom-santiago,AWS,Nube,763,766
+data-engineer-yom-yom-santiago,S3,Nube,768,770
+data-engineer-yom-yom-santiago,AWS Glue,Nube,817,821
+data-engineer-yom-yom-santiago,Lambda,Nube,823,829
+data-engineer-yom-yom-santiago,NoSQL (genérico),Base de datos,2510,2515
+data-engineer-yom-yom-santiago,MongoDB,Base de datos,2531,2538
+data-engineer-yom-yom-santiago,Docker,DevOps,2548,2560
+data-engineer-yom-yom-santiago,CI/CD,DevOps,2563,2568
+data-engineer-yom-yom-santiago,SAP,Plataforma de datos,2587,2590
+data-engineer-yom-yom-santiago,Claude / Anthropic,LLM,2705,2711
+data-engineer-yom-yom-santiago,MCP,LLM,2718,2721
+data-engineer-yom-yom-santiago,LLM (genérico),LLM,2787,2791
+business-analyst-po-bc-tecnologia-santiago-bd4d,Jira,Gestión,367,371
+business-analyst-po-bc-tecnologia-santiago-bd4d,Azure,Nube,386,391
+data-engineer-senior-dsac-chile-remote,GCP,Nube,189,192
+data-engineer-senior-dsac-chile-remote,BigQuery,Nube,195,203
+data-engineer-senior-dsac-chile-remote,Airflow,Orquestación,258,265
+data-engineer-senior-dsac-chile-remote,Git,DevOps,354,357
+data-engineer-senior-dsac-chile-remote,CI/CD,DevOps,367,372
+data-engineer-senior-dsac-chile-remote,Python,Lenguaje,392,398
+data-engineer-senior-dsac-chile-remote,SQL,Lenguaje,401,404
+data-engineer-senior-dsac-chile-remote,Dataflow/Dataproc,Nube,1955,1963
+data-engineer-senior-dsac-chile-remote,Terraform,DevOps,2101,2110
+data-engineer-senior-dsac-chile-remote,APIs REST,DevOps,2193,2202
+analista-de-datos-data-analyst-bc-tecnologia-santiago,SQL,Lenguaje,189,192
+analista-de-datos-data-analyst-bc-tecnologia-santiago,Power BI,BI,219,227
+analista-de-datos-data-analyst-bc-tecnologia-santiago,Python,Lenguaje,279,285
+analista-de-datos-data-analyst-bc-tecnologia-santiago,LLM (genérico),LLM,1893,1906
+data-engineer-semi-senior-senior-drimo-santiago,GCP,Nube,23,26
+data-engineer-semi-senior-senior-drimo-santiago,BigQuery,Nube,28,36
+data-engineer-semi-senior-senior-drimo-santiago,SQL,Lenguaje,87,90
+data-engineer-semi-senior-senior-drimo-santiago,Dataflow/Dataproc,Nube,109,117
+data-engineer-semi-senior-senior-drimo-santiago,Vertex AI,LLM,119,128
+data-engineer-semi-senior-senior-drimo-santiago,Terraform,DevOps,197,206
+data-engineer-semi-senior-senior-drimo-santiago,CI/CD,DevOps,247,252
+data-engineer-semi-senior-senior-drimo-santiago,Git,DevOps,257,263
+data-engineer-semi-senior-senior-drimo-santiago,Python,Lenguaje,306,312
+data-engineer-semi-senior-senior-drimo-santiago,Pandas,Librería,314,320
+data-engineer-semi-senior-senior-drimo-santiago,FastAPI/Flask,DevOps,322,329
+data-engineer-semi-senior-senior-drimo-santiago,Dataform,Transformación,373,381
+data-engineer-semi-senior-senior-drimo-santiago,Grafana,BI,571,578
+data-engineer-semi-senior-senior-drimo-santiago,Jira,Gestión,634,644
+data-engineer-semi-senior-senior-drimo-santiago,OpenAI API,LLM,682,688
+data-engineer-semi-senior-senior-drimo-santiago,MCP,LLM,698,701
+data-engineer-semi-senior-senior-drimo-santiago,Looker,BI,742,748
+business-analytics-salesforce-crm-bice-vida-santiago,Jira,Gestión,219,223
+business-analytics-salesforce-crm-bice-vida-santiago,Excel,BI,479,484
+business-analytics-salesforce-crm-bice-vida-santiago,Tableau,BI,486,493
+actuario-senior-pricing-bnp-paribas-cardif-santiago,Excel,BI,1750,1755
+actuario-senior-pricing-bnp-paribas-cardif-santiago,SQL,Lenguaje,1932,1935
+actuario-senior-pricing-bnp-paribas-cardif-santiago,SAS,Lenguaje,1938,1941
+actuario-senior-pricing-bnp-paribas-cardif-santiago,Python,Lenguaje,1956,1962
+analista-de-control-siniestros-masivos-bnp-paribas-cardif-santiago,SQL,Lenguaje,1001,1004
+analista-de-control-siniestros-masivos-bnp-paribas-cardif-santiago,Excel,BI,1218,1223
+analista-de-control-siniestros-masivos-bnp-paribas-cardif-santiago,Power BI,BI,1271,1279
+ingeniero-de-estudios-actuariales-bnp-paribas-cardif-santiago,SAS,Lenguaje,321,324
+ingeniero-de-estudios-actuariales-bnp-paribas-cardif-santiago,Excel,BI,326,331
+ingeniero-de-estudios-actuariales-bnp-paribas-cardif-santiago,Python,Lenguaje,334,340
+ingeniero-de-estudios-actuariales-bnp-paribas-cardif-santiago,Power BI,BI,1443,1451
+ingeniero-de-datos-aws-dsac-chile-santiago,AWS,Nube,182,185
+ingeniero-de-datos-aws-dsac-chile-santiago,S3,Nube,234,236
+ingeniero-de-datos-aws-dsac-chile-santiago,AWS Glue,Nube,238,242
+ingeniero-de-datos-aws-dsac-chile-santiago,Lambda,Nube,244,250
+ingeniero-de-datos-aws-dsac-chile-santiago,Redshift,Nube,252,260
+ingeniero-de-datos-aws-dsac-chile-santiago,Athena,Nube,262,268
+ingeniero-de-datos-aws-dsac-chile-santiago,Python,Lenguaje,304,310
+ingeniero-de-datos-aws-dsac-chile-santiago,SQL,Lenguaje,313,316
+ingeniero-de-datos-aws-dsac-chile-santiago,Git,DevOps,453,456
+ingeniero-de-datos-aws-dsac-chile-santiago,Spark,Procesamiento,1164,1171
+ingeniero-de-datos-aws-dsac-chile-santiago,EMR,Nube,1173,1176
+ingeniero-de-datos-aws-dsac-chile-santiago,Kinesis,Nube,1178,1185
+ingeniero-de-datos-aws-dsac-chile-santiago,Airflow,Orquestación,1200,1207
+ingeniero-de-datos-aws-dsac-chile-santiago,CI/CD,DevOps,1210,1215
+ingeniero-de-datos-aws-dsac-chile-santiago,Terraform,DevOps,1236,1245
+business-analyst-junior-analista-de-procesos-bc-tecnologia-santiago,Microsoft 365,Gestión,149,159
+data-engineer-aws-lakehouse-bc-tecnologia-santiago,AWS,Nube,94,97
+data-engineer-aws-lakehouse-bc-tecnologia-santiago,AWS Glue,Nube,345,349
+data-engineer-aws-lakehouse-bc-tecnologia-santiago,Lambda,Nube,367,373
+data-engineer-aws-lakehouse-bc-tecnologia-santiago,S3,Nube,420,422
+data-engineer-aws-lakehouse-bc-tecnologia-santiago,Redshift,Nube,466,474
+data-engineer-aws-lakehouse-bc-tecnologia-santiago,Athena,Nube,531,537
+data-engineer-aws-lakehouse-bc-tecnologia-santiago,Airflow,Orquestación,624,631
+data-engineer-aws-lakehouse-bc-tecnologia-santiago,Git,DevOps,751,757
+data-engineer-aws-lakehouse-bc-tecnologia-santiago,Jira,Gestión,760,764
+data-engineer-aws-lakehouse-bc-tecnologia-santiago,Terraform,DevOps,856,865
+data-engineer-aws-lakehouse-bc-tecnologia-santiago,dbt,Transformación,868,871
+data-engineer-aws-lakehouse-bc-tecnologia-santiago,CI/CD,DevOps,2403,2408
+ingeniero-de-calidad-de-datos-y-metricas-bice-vida-santiago,AWS,Nube,261,264
+ingeniero-de-calidad-de-datos-y-metricas-bice-vida-santiago,Athena,Nube,261,271
+ingeniero-de-calidad-de-datos-y-metricas-bice-vida-santiago,SQL,Lenguaje,273,276
+ingeniero-de-calidad-de-datos-y-metricas-bice-vida-santiago,Python,Lenguaje,278,284
+ingeniero-de-calidad-de-datos-y-metricas-bice-vida-santiago,Power BI,BI,286,294
+ingeniero-de-calidad-de-datos-y-metricas-bice-vida-santiago,Tableau,BI,297,304
+head-of-data-management-rankmi-santiago,Python,Lenguaje,1739,1745
+head-of-data-management-rankmi-santiago,SQL,Lenguaje,1748,1751
+especialista-en-metadatos-factor-it-bogota,AWS,Nube,672,675
+data-scientist-gcp-factor-it-santiago,Python,Lenguaje,304,310
+data-scientist-gcp-factor-it-santiago,R,Lenguaje,304,314
+data-scientist-gcp-factor-it-santiago,Pandas,Librería,384,390
+data-scientist-gcp-factor-it-santiago,NumPy,Librería,392,397
+data-scientist-gcp-factor-it-santiago,scikit-learn,Librería ML,399,411
+data-scientist-gcp-factor-it-santiago,GCP,Nube,658,661
+data-scientist-gcp-factor-it-santiago,Vertex AI,LLM,2385,2394
+data-scientist-gcp-factor-it-santiago,SQL,Lenguaje,2469,2472
+data-scientist-gcp-factor-it-santiago,LLM (genérico),LLM,2615,2620
+data-engineer-timining-santiago-45d2,Python,Lenguaje,383,389
+data-engineer-timining-santiago-45d2,SQL,Lenguaje,392,395
+cientifico-de-datos-atentus-santiago,SQL,Lenguaje,192,195
+cientifico-de-datos-atentus-santiago,Python,Lenguaje,197,203
+cientifico-de-datos-atentus-santiago,R,Lenguaje,197,207
+cientista-de-datos-coolebra-spa-remote,Python,Lenguaje,26,32
+cientista-de-datos-coolebra-spa-remote,Elasticsearch,Base de datos,478,488
+cientista-de-datos-coolebra-spa-remote,LLM (genérico),LLM,529,533
+cientista-de-datos-coolebra-spa-remote,AWS,Nube,702,705
+cientista-de-datos-coolebra-spa-remote,Redis,Base de datos,721,726
+data-engineer-decision-point-latam-ciudad-de-mexico-santiago-3614,SQL,Lenguaje,334,337
+data-engineer-decision-point-latam-ciudad-de-mexico-santiago-3614,Python,Lenguaje,451,457
+data-engineer-decision-point-latam-ciudad-de-mexico-santiago-3614,Excel,BI,610,615
+data-engineer-decision-point-latam-ciudad-de-mexico-santiago-3614,dbt,Transformación,854,857
+data-engineer-decision-point-latam-ciudad-de-mexico-santiago-3614,Airflow,Orquestación,859,866
+data-engineer-decision-point-latam-ciudad-de-mexico-santiago-3614,Snowflake,Plataforma de datos,868,877
+data-engineer-decision-point-latam-ciudad-de-mexico-santiago-3614,Databricks,Plataforma de datos,879,889
+ingeniero-a-de-datos-big-data-aws-bc-tecnologia-remote,Python,Lenguaje,107,113
+ingeniero-a-de-datos-big-data-aws-bc-tecnologia-remote,AWS,Nube,143,146
+ingeniero-a-de-datos-big-data-aws-bc-tecnologia-remote,Linux,DevOps,167,172
+ingeniero-a-de-datos-big-data-aws-bc-tecnologia-remote,SQL,Lenguaje,218,221
+ingeniero-a-de-datos-big-data-aws-bc-tecnologia-remote,S3,Nube,249,251
+ingeniero-a-de-datos-big-data-aws-bc-tecnologia-remote,AWS Glue,Nube,253,257
+ingeniero-a-de-datos-big-data-aws-bc-tecnologia-remote,Lambda,Nube,259,265
+ingeniero-a-de-datos-big-data-aws-bc-tecnologia-remote,Athena,Nube,267,273
+ingeniero-a-de-datos-big-data-aws-bc-tecnologia-remote,Redshift,Nube,276,284
+ingeniero-a-de-datos-big-data-aws-bc-tecnologia-remote,MySQL,Base de datos,309,314
+ingeniero-a-de-datos-big-data-aws-bc-tecnologia-remote,PostgreSQL,Base de datos,324,334
+ingeniero-a-de-datos-big-data-aws-bc-tecnologia-remote,Presto/Trino,Procesamiento,337,343
+ingeniero-a-de-datos-big-data-aws-bc-tecnologia-remote,Power BI,BI,362,370
+ingeniero-a-de-datos-big-data-cloud-bc-tecnologia-remote,Python,Lenguaje,118,124
+ingeniero-a-de-datos-big-data-cloud-bc-tecnologia-remote,SQL,Lenguaje,127,130
+ingeniero-a-de-datos-big-data-cloud-bc-tecnologia-remote,Spark,Procesamiento,159,171
+ingeniero-a-de-datos-big-data-cloud-bc-tecnologia-remote,AWS,Nube,319,322
+ingeniero-a-de-datos-big-data-cloud-bc-tecnologia-remote,Azure,Nube,327,332
+ingeniero-a-de-datos-big-data-cloud-bc-tecnologia-remote,S3,Nube,355,357
+ingeniero-a-de-datos-big-data-cloud-bc-tecnologia-remote,AWS Glue,Nube,359,363
+ingeniero-a-de-datos-big-data-cloud-bc-tecnologia-remote,Athena,Nube,365,371
+ingeniero-a-de-datos-big-data-cloud-bc-tecnologia-remote,Redshift,Nube,373,381
+ingeniero-a-de-datos-big-data-cloud-bc-tecnologia-remote,Lambda,Nube,383,389
+ingeniero-a-de-datos-big-data-cloud-bc-tecnologia-remote,Kinesis,Nube,407,414
+ingeniero-a-de-datos-big-data-cloud-bc-tecnologia-remote,Azure Data Factory,Nube,452,464
+ingeniero-a-de-datos-big-data-cloud-bc-tecnologia-remote,Synapse,Nube,466,473
+ingeniero-a-de-datos-big-data-cloud-bc-tecnologia-remote,Databricks,Plataforma de datos,485,495
+ingeniero-a-de-datos-big-data-cloud-bc-tecnologia-remote,Kafka,Procesamiento,576,581
+ingeniero-a-de-datos-big-data-cloud-bc-tecnologia-remote,Git,DevOps,644,647
+ingeniero-a-de-datos-big-data-cloud-bc-tecnologia-remote,CI/CD,DevOps,649,654
+ingeniero-a-de-datos-big-data-cloud-bc-tecnologia-remote,Terraform,DevOps,686,695
+ingeniero-a-de-datos-big-data-cloud-bc-tecnologia-remote,Docker,DevOps,697,703
+ingeniero-a-de-datos-big-data-cloud-bc-tecnologia-remote,Kubernetes,DevOps,706,716
+especialista-en-big-data-sonda-santiago,Spark,Procesamiento,280,292
+especialista-en-big-data-sonda-santiago,Python,Lenguaje,747,753
+especialista-en-big-data-sonda-santiago,dbt,Transformación,765,768
+especialista-en-big-data-sonda-santiago,PostgreSQL,Base de datos,1077,1087
+especialista-en-big-data-sonda-santiago,Docker,DevOps,1089,1095
+especialista-en-big-data-sonda-santiago,Kubernetes,DevOps,1097,1107
+analista-bi-data-analyst-bc-tecnologia-santiago,SQL,Lenguaje,93,96
+analista-bi-data-analyst-bc-tecnologia-santiago,Python,Lenguaje,213,219
+analista-bi-data-analyst-bc-tecnologia-santiago,Spark,Procesamiento,243,250
+analista-bi-data-analyst-bc-tecnologia-santiago,Power BI,BI,314,322
+analista-bi-data-analyst-bc-tecnologia-santiago,Databricks,Plataforma de datos,1299,1309
+ingeniero-a-de-estudios-actuariales-bnp-paribas-cardif-santiago-4435,Excel,BI,1528,1533
+ingeniero-a-de-estudios-actuariales-bnp-paribas-cardif-santiago-4435,Power BI,BI,1546,1554
+ingeniero-a-de-estudios-actuariales-bnp-paribas-cardif-santiago-4435,Python,Lenguaje,1573,1579
+desarrollador-bi-microsoft-bc-tecnologia-santiago,SQL,Lenguaje,169,172
+desarrollador-bi-microsoft-bc-tecnologia-santiago,SQL Server,Base de datos,169,179
+desarrollador-bi-microsoft-bc-tecnologia-santiago,Power BI,BI,226,234
+desarrollador-bi-microsoft-bc-tecnologia-santiago,C#/.NET,Lenguaje,422,426
+desarrollador-bi-microsoft-bc-tecnologia-santiago,Oracle,Base de datos,484,490
+desarrollador-bi-microsoft-bc-tecnologia-santiago,Python,Lenguaje,1223,1229
+ingeniero-a-de-datos-aws-big-data-bc-tecnologia-remote,Python,Lenguaje,403,409
+ingeniero-a-de-datos-aws-big-data-bc-tecnologia-remote,NoSQL (genérico),Base de datos,451,456
+ingeniero-a-de-datos-aws-big-data-bc-tecnologia-remote,AWS,Nube,636,639
+ingeniero-a-de-datos-aws-big-data-bc-tecnologia-remote,S3,Nube,656,665
+ingeniero-a-de-datos-aws-big-data-bc-tecnologia-remote,Lambda,Nube,668,678
+ingeniero-a-de-datos-aws-big-data-bc-tecnologia-remote,AWS Glue,Nube,681,689
+ingeniero-a-de-datos-aws-big-data-bc-tecnologia-remote,Git,DevOps,794,797
+ingeniero-a-de-datos-bc-tecnologia-remote-743c,SQL,Lenguaje,351,354
+ingeniero-a-de-datos-bc-tecnologia-remote-743c,SQL Server,Base de datos,351,361
+ingeniero-a-de-datos-bc-tecnologia-remote-743c,C#/.NET,Lenguaje,387,389
+ingeniero-a-de-datos-bc-tecnologia-remote-743c,Java,Lenguaje,392,396
+ingeniero-a-de-datos-bc-tecnologia-remote-743c,Azure,Nube,411,416
+ingeniero-a-de-datos-bc-tecnologia-remote-743c,Databricks,Plataforma de datos,417,427
+ingeniero-a-de-datos-bc-tecnologia-remote-743c,Python,Lenguaje,2461,2467
+ingeniero-a-de-datos-bc-tecnologia-remote-743c,Spark,Procesamiento,2472,2479
+ingeniero-a-de-datos-bc-tecnologia-remote-743c,Azure Data Factory,Nube,2484,2502
+ingeniero-a-de-datos-bc-tecnologia-remote-743c,Power BI,BI,2533,2541
+ingeniero-a-de-datos-bc-tecnologia-remote-743c,Tableau,BI,2546,2553
+business-analyst-ecommerce-bc-tecnologia-santiago,Jira,Gestión,579,583
+analista-de-automatizacion-bc-tecnologia-santiago,Python,Lenguaje,139,145
+analista-de-automatizacion-bc-tecnologia-santiago,Excel,BI,200,205
+analista-de-automatizacion-bc-tecnologia-santiago,Pandas,Librería,237,243
+analista-de-automatizacion-bc-tecnologia-santiago,Power BI,BI,300,311
+analista-de-automatizacion-bc-tecnologia-santiago,SQL,Lenguaje,322,325
+analista-de-automatizacion-bc-tecnologia-santiago,LLM (genérico),LLM,562,575
+analista-de-automatizacion-bc-tecnologia-santiago,OpenAI API,LLM,581,588
+ingeniero-a-de-datos-bi-aws-bc-tecnologia-remote,AWS,Nube,184,187
+ingeniero-a-de-datos-bi-aws-bc-tecnologia-remote,S3,Nube,678,680
+ingeniero-a-de-datos-bi-aws-bc-tecnologia-remote,AWS Glue,Nube,692,700
+ingeniero-a-de-datos-bi-aws-bc-tecnologia-remote,Athena,Nube,702,708
+ingeniero-a-de-datos-bi-aws-bc-tecnologia-remote,Redshift,Nube,710,718
+ingeniero-a-de-datos-bi-aws-bc-tecnologia-remote,Power BI,BI,741,749
+ingeniero-a-de-datos-bi-aws-bc-tecnologia-remote,JavaScript/TypeScript,Lenguaje,789,796
+ingeniero-a-de-datos-bi-aws-bc-tecnologia-remote,Lambda,Nube,798,808
+analista-de-procesos-y-datos-bc-tecnologia-santiago,Excel,BI,334,339
+analista-de-datos-arquitectura-bc-tecnologia-santiago,SQL,Lenguaje,553,556
+analista-de-datos-arquitectura-bc-tecnologia-santiago,Power BI,BI,657,665
+analista-de-datos-arquitectura-bc-tecnologia-santiago,Tableau,BI,668,675
+analista-de-datos-arquitectura-bc-tecnologia-santiago,Python,Lenguaje,807,813
+analista-de-datos-arquitectura-bc-tecnologia-santiago,Excel,BI,816,821
+analista-de-automatizacion-y-datos-bc-tecnologia-santiago-108e,Python,Lenguaje,29,35
+analista-de-automatizacion-y-datos-bc-tecnologia-santiago-108e,SQL,Lenguaje,110,113
+analista-de-automatizacion-y-datos-bc-tecnologia-santiago-108e,SQL Server,Base de datos,110,120
+analista-de-automatizacion-y-datos-bc-tecnologia-santiago-108e,Excel,BI,171,176
+analista-de-automatizacion-y-datos-bc-tecnologia-santiago-108e,Pandas,Librería,205,211
+analista-de-automatizacion-y-datos-bc-tecnologia-santiago-108e,Git,DevOps,1093,1096
+analista-de-automatizacion-y-datos-bc-tecnologia-santiago-108e,Power BI,BI,1213,1221
+business-analyst-digital-analytics-bc-tecnologia-santiago-6212,BigQuery,Nube,235,243
+business-analyst-digital-analytics-bc-tecnologia-santiago-6212,Looker,BI,246,252
+business-analyst-digital-analytics-bc-tecnologia-santiago-6212,SQL,Lenguaje,284,287
+business-analyst-digital-analytics-bc-tecnologia-santiago-6212,JavaScript/TypeScript,Lenguaje,328,338
+business-analyst-digital-analytics-bc-tecnologia-santiago-6212,Python,Lenguaje,349,355
+ingeniero-de-datos-especialista-bc-tecnologia-remote,SQL,Lenguaje,449,452
+ingeniero-de-datos-especialista-bc-tecnologia-remote,AWS,Nube,499,502
+ingeniero-de-datos-especialista-bc-tecnologia-remote,AWS Glue,Nube,520,524
+ingeniero-de-datos-especialista-bc-tecnologia-remote,Lambda,Nube,526,532
+ingeniero-de-datos-especialista-bc-tecnologia-remote,Redshift,Nube,550,558
+ingeniero-de-datos-especialista-bc-tecnologia-remote,Athena,Nube,576,582
+ingeniero-de-datos-especialista-bc-tecnologia-remote,Power BI,BI,764,772
+data-consultant-artefact-latam-bogota-santiago-ciudad-de-mexico,Excel,BI,234,239
+data-consultant-artefact-latam-bogota-santiago-ciudad-de-mexico,Python,Lenguaje,1596,1602
+data-consultant-artefact-latam-bogota-santiago-ciudad-de-mexico,Power BI,BI,1640,1647
+data-consultant-artefact-latam-bogota-santiago-ciudad-de-mexico,Tableau,BI,1649,1656
+business-analyst-bc-tecnologia-santiago-c237,SQL,Lenguaje,167,170
+business-analyst-bc-tecnologia-santiago-c237,Python,Lenguaje,194,200
+business-analyst-bc-tecnologia-santiago-c237,Jira,Gestión,218,222
+business-analyst-bc-tecnologia-santiago-c237,Excel,BI,234,239
+senior-data-engineer-artefact-latam-remote,Python,Lenguaje,186,192
+senior-data-engineer-artefact-latam-remote,Spark,Procesamiento,195,202
+senior-data-engineer-artefact-latam-remote,AWS,Nube,2186,2189
+senior-data-engineer-artefact-latam-remote,GCP,Nube,2192,2195
+senior-data-engineer-artefact-latam-remote,Azure,Nube,2197,2202
+data-governance-consultant-artefact-latam-santiago,Excel,BI,361,366
+data-governance-consultant-artefact-latam-santiago,SQL,Lenguaje,733,736
+data-governance-consultant-artefact-latam-santiago,NoSQL (genérico),Base de datos,738,743
+data-governance-consultant-artefact-latam-santiago,AWS,Nube,764,767
+data-governance-consultant-artefact-latam-santiago,Azure,Nube,769,774
+data-governance-consultant-artefact-latam-santiago,GCP,Nube,777,780
+data-governance-consultant-artefact-latam-santiago,Python,Lenguaje,2271,2277
+data-governance-consultant-artefact-latam-santiago,Power BI,BI,2322,2329
+data-governance-consultant-artefact-latam-santiago,Tableau,BI,2332,2339
+bi-power-bi-bc-tecnologia-santiago,Power BI,BI,51,59
+bi-power-bi-bc-tecnologia-santiago,SQL,Lenguaje,382,385
+bi-power-bi-bc-tecnologia-santiago,PostgreSQL,Base de datos,396,406
+bi-power-bi-bc-tecnologia-santiago,Redshift,Nube,418,426
+bi-power-bi-bc-tecnologia-santiago,Azure,Nube,1466,1471
+data-analyst-proyecto-bc-tecnologia-santiago,SQL,Lenguaje,88,91
+data-analyst-proyecto-bc-tecnologia-santiago,Python,Lenguaje,93,99
+data-analyst-proyecto-bc-tecnologia-santiago,Power BI,BI,102,110
+data-analyst-proyecto-bc-tecnologia-santiago,Azure,Nube,155,160
+data-analyst-proyecto-bc-tecnologia-santiago,AWS,Nube,163,166
+data-analyst-proyecto-bc-tecnologia-santiago,Databricks,Plataforma de datos,173,183
+data-engineer-aws-bc-tecnologia-remote-d2a1,AWS,Nube,95,98
+data-engineer-aws-bc-tecnologia-remote-d2a1,AWS Glue,Nube,124,128
+data-engineer-aws-bc-tecnologia-remote-d2a1,Lambda,Nube,130,136
+data-engineer-aws-bc-tecnologia-remote-d2a1,Redshift,Nube,154,162
+data-engineer-aws-bc-tecnologia-remote-d2a1,SQL,Lenguaje,180,183
+data-engineer-aws-bc-tecnologia-remote-d2a1,Athena,Nube,185,191
+data-engineer-aws-bc-tecnologia-remote-d2a1,Airflow,Orquestación,1366,1373
+ingeniero-risk-ops-bc-tecnologia-santiago,SQL,Lenguaje,200,203
+ingeniero-risk-ops-bc-tecnologia-santiago,Excel,BI,333,338
+ingeniero-risk-ops-bc-tecnologia-santiago,Tableau,BI,340,347
+ingeniero-risk-ops-bc-tecnologia-santiago,Power BI,BI,349,357
+ingeniero-risk-ops-bc-tecnologia-santiago,Looker,BI,360,371
+ingeniero-risk-ops-bc-tecnologia-santiago,Python,Lenguaje,461,467
+ingeniero-risk-ops-bc-tecnologia-santiago,GCP,Nube,542,554
+analista-de-datos-business-intelligence-bc-tecnologia-santiago,Power BI,BI,269,277
+analista-de-datos-business-intelligence-bc-tecnologia-santiago,SQL,Lenguaje,314,317
+analista-de-datos-business-intelligence-bc-tecnologia-santiago,Python,Lenguaje,348,354
+analista-de-datos-business-intelligence-bc-tecnologia-santiago,Power Apps / Power Automate,BI,357,371
+analista-de-datos-business-intelligence-bc-tecnologia-santiago,Excel,BI,375,380
+senior-data-consultant-artefact-latam-remote,Python,Lenguaje,1544,1550
+senior-data-consultant-artefact-latam-remote,Power BI,BI,1595,1602
+senior-data-consultant-artefact-latam-remote,Tableau,BI,1605,1612
+analytics-engineer-artefact-latam-remote,Power BI,BI,174,181
+analytics-engineer-artefact-latam-remote,Tableau,BI,183,190
+analytics-engineer-artefact-latam-remote,Azure,Nube,255,260
+analytics-engineer-artefact-latam-remote,SQL,Lenguaje,301,304
+analytics-engineer-artefact-latam-remote,SQL Server,Base de datos,301,311
+analytics-engineer-artefact-latam-remote,MySQL,Base de datos,313,318
+analytics-engineer-artefact-latam-remote,Qlik,BI,886,894
+analytics-engineer-artefact-latam-remote,Python,Lenguaje,1490,1496
+analytics-engineer-artefact-latam-remote,R,Lenguaje,1490,1500
+data-scientist-artefact-latam-remote,Python,Lenguaje,105,111
+data-scientist-artefact-latam-remote,SQL,Lenguaje,113,116
+data-scientist-artefact-latam-remote,Git,DevOps,119,122
+data-scientist-artefact-latam-remote,Power BI,BI,2012,2020
+data-scientist-artefact-latam-remote,Tableau,BI,2023,2030
+data-scientist-artefact-latam-remote,Azure,Nube,2051,2056
+data-scientist-artefact-latam-remote,AWS,Nube,2058,2061
+data-scientist-artefact-latam-remote,GCP,Nube,2063,2066
+data-scientist-artefact-latam-remote,MongoDB,Base de datos,2122,2127
+administrador-a-de-adobe-commerce-con-enfoque-en-ai-enableme-improving-remote,Git,DevOps,797,800
+administrador-a-de-adobe-commerce-con-enfoque-en-ai-enableme-improving-remote,SQL,Lenguaje,838,841
+administrador-a-de-adobe-commerce-con-enfoque-en-ai-enableme-improving-remote,Jira,Gestión,946,950
+machine-learning-engineer-neuralworks-santiago-4bec,Python,Lenguaje,190,196
+machine-learning-engineer-neuralworks-santiago-4bec,SQL,Lenguaje,359,362
+machine-learning-engineer-neuralworks-santiago-4bec,CI/CD,DevOps,434,439
+machine-learning-engineer-neuralworks-santiago-4bec,Docker,DevOps,442,448
+machine-learning-engineer-neuralworks-santiago-4bec,GCP,Nube,539,542
+machine-learning-engineer-neuralworks-santiago-4bec,AWS,Nube,544,547
+machine-learning-engineer-neuralworks-santiago-4bec,Azure,Nube,550,555
+machine-learning-engineer-neuralworks-santiago-4bec,Spark,Procesamiento,3752,3759
+ingeniero-a-mlops-y-machine-learning-dsac-chile-remote,Python,Lenguaje,711,717
+ingeniero-a-mlops-y-machine-learning-dsac-chile-remote,MLflow,MLOps,737,743
+ingeniero-a-mlops-y-machine-learning-dsac-chile-remote,Airflow,Orquestación,745,759
+ingeniero-a-mlops-y-machine-learning-dsac-chile-remote,SQL,Lenguaje,761,764
+ingeniero-a-mlops-y-machine-learning-dsac-chile-remote,Git,DevOps,767,770
+ingeniero-a-mlops-y-machine-learning-dsac-chile-remote,GCP,Nube,785,797
+ingeniero-a-mlops-y-machine-learning-dsac-chile-remote,Docker,DevOps,814,820
+ingeniero-a-mlops-y-machine-learning-dsac-chile-remote,Kubernetes,DevOps,822,832
+ingeniero-a-mlops-y-machine-learning-dsac-chile-remote,CI/CD,DevOps,834,839
+senior-ai-architect-niuro-remote,LLM (genérico),LLM,112,115
+senior-ai-architect-niuro-remote,Python,Lenguaje,230,236
+senior-ai-architect-niuro-remote,JavaScript/TypeScript,Lenguaje,240,250
+senior-ai-architect-niuro-remote,Claude / Anthropic,LLM,737,743
+senior-ai-architect-niuro-remote,OpenAI API,LLM,747,753
+senior-ai-architect-niuro-remote,RAG,LLM,1031,1061
+senior-ai-architect-niuro-remote,MCP,LLM,1077,1080
+senior-ai-architect-niuro-remote,CI/CD,DevOps,1120,1125
+forward-deployed-engineer-fde-niuro-remote,Python,Lenguaje,165,171
+forward-deployed-engineer-fde-niuro-remote,JavaScript/TypeScript,Lenguaje,196,206
+forward-deployed-engineer-fde-niuro-remote,Java,Lenguaje,219,223
+forward-deployed-engineer-fde-niuro-remote,SQL,Lenguaje,234,237
+forward-deployed-engineer-fde-niuro-remote,APIs REST,DevOps,242,251
+forward-deployed-engineer-fde-niuro-remote,Git,DevOps,254,257
+forward-deployed-engineer-fde-niuro-remote,Linux,DevOps,259,264
+forward-deployed-engineer-fde-niuro-remote,Docker,DevOps,266,272
+forward-deployed-engineer-fde-niuro-remote,CI/CD,DevOps,278,283
+forward-deployed-engineer-fde-niuro-remote,Terraform,DevOps,286,295
+forward-deployed-engineer-fde-niuro-remote,AWS,Nube,329,332
+forward-deployed-engineer-fde-niuro-remote,Azure,Nube,334,339
+forward-deployed-engineer-fde-niuro-remote,GCP,Nube,344,347
+forward-deployed-engineer-fde-niuro-remote,LLM (genérico),LLM,350,353
+forward-deployed-engineer-fde-niuro-remote,RAG,LLM,360,363
+forward-deployed-engineer-fde-niuro-remote,NoSQL (genérico),Base de datos,749,754
+forward-deployed-engineer-fde-niuro-remote,LangChain/LangGraph,Librería LLM,2841,2850
+forward-deployed-engineer-fde-niuro-remote,MCP,LLM,2865,2868
+forward-deployed-engineer-fde-niuro-remote,Kubernetes,DevOps,2871,2881
+forward-deployed-engineer-fde-niuro-remote,FastAPI/Flask,DevOps,2884,2891
+forward-deployed-engineer-fde-niuro-remote,Kafka,Procesamiento,2904,2909
+forward-deployed-engineer-fde-niuro-remote,Airflow,Orquestación,2912,2919
+forward-deployed-engineer-fde-niuro-remote,Bases vectoriales,Base de datos,3024,3032
+forward-deployed-engineer-fde-niuro-remote,Grafana,BI,3070,3077
+forward-deployed-engineer-fde-niuro-remote,dbt,Transformación,3106,3109
+forward-deployed-engineer-fde-niuro-remote,Spark,Procesamiento,3112,3117
+forward-deployed-engineer-fde-niuro-remote,Power Apps / Power Automate,BI,3150,3164
+ai-sales-development-representative-healthatom-bogota,OpenAI API,LLM,251,258
+ai-sales-development-representative-healthatom-bogota,Claude / Anthropic,LLM,260,266
+senior-full-stack-engineer-ai-prect-ai-remote,JavaScript/TypeScript,Lenguaje,96,106
+senior-full-stack-engineer-ai-prect-ai-remote,PostgreSQL,Base de datos,120,128
+senior-full-stack-engineer-ai-prect-ai-remote,Git,DevOps,422,428
+senior-full-stack-engineer-ai-prect-ai-remote,Microsoft 365,Gestión,849,862
+ai-engineer-aws-bc-tecnologia-santiago,LLM (genérico),LLM,75,88
+ai-engineer-aws-bc-tecnologia-santiago,Python,Lenguaje,231,237
+ai-engineer-aws-bc-tecnologia-santiago,RAG,LLM,363,366
+ai-engineer-aws-bc-tecnologia-santiago,AWS,Nube,433,436
+ai-engineer-aws-bc-tecnologia-santiago,Terraform,DevOps,520,529
+ai-engineer-aws-bc-tecnologia-santiago,LangChain/LangGraph,Librería LLM,1589,1598
+ai-engineer-aws-bc-tecnologia-santiago,CI/CD,DevOps,1779,1784
+ai-engineer-aws-bc-tecnologia-santiago,Docker,DevOps,1787,1799
+ai-engineer-aws-amazon-bedrock-bc-tecnologia-santiago,Python,Lenguaje,39,45
+ai-engineer-aws-amazon-bedrock-bc-tecnologia-santiago,LLM (genérico),LLM,138,151
+ai-engineer-aws-amazon-bedrock-bc-tecnologia-santiago,RAG,LLM,202,205
+ai-engineer-aws-amazon-bedrock-bc-tecnologia-santiago,AWS,Nube,307,310
+ai-engineer-aws-amazon-bedrock-bc-tecnologia-santiago,Amazon Bedrock,LLM,400,414
+ai-engineer-aws-amazon-bedrock-bc-tecnologia-santiago,Terraform,DevOps,428,437
+ai-engineer-aws-amazon-bedrock-bc-tecnologia-santiago,LangChain/LangGraph,Librería LLM,1895,1904
+ai-engineer-aws-amazon-bedrock-bc-tecnologia-santiago,CI/CD,DevOps,2066,2071
+ai-engineer-aws-amazon-bedrock-bc-tecnologia-santiago,Docker,DevOps,2073,2079
+ai-engineering-lead-niuro-remote-4916,Claude / Anthropic,LLM,592,598
+ai-engineering-lead-niuro-remote-4916,C#/.NET,Lenguaje,704,708
+ai-engineering-lead-niuro-remote-4916,Azure,Nube,713,718
+staff-data-scientist-machine-learning-engineer-andersen-lab-remote,Python,Lenguaje,60,66
+staff-data-scientist-machine-learning-engineer-andersen-lab-remote,XGBoost/LightGBM,Librería ML,216,223
+staff-data-scientist-machine-learning-engineer-andersen-lab-remote,SQL,Lenguaje,368,371
+staff-data-scientist-machine-learning-engineer-andersen-lab-remote,BigQuery,Nube,376,384
+staff-data-scientist-machine-learning-engineer-andersen-lab-remote,GCP,Nube,552,564
+staff-data-scientist-machine-learning-engineer-andersen-lab-remote,Airflow,Orquestación,602,609
+staff-data-scientist-machine-learning-engineer-andersen-lab-remote,Vertex AI,LLM,620,629
+staff-data-scientist-machine-learning-engineer-andersen-lab-remote,CI/CD,DevOps,3601,3606
+staff-data-scientist-machine-learning-engineer-andersen-lab-remote,Terraform,DevOps,3788,3797
+staff-data-scientist-machine-learning-engineer-andersen-lab-remote,Docker,DevOps,3826,3832
+staff-data-scientist-machine-learning-engineer-andersen-lab-remote,Claude / Anthropic,LLM,4077,4083
+ingeniero-llm-rag-agentes-solox-santiago,LLM (genérico),LLM,64,67
+ingeniero-llm-rag-agentes-solox-santiago,RAG,LLM,69,72
+ingeniero-llm-rag-agentes-solox-santiago,Python,Lenguaje,100,106
+senior-software-engineer-ai-python-improving-remote,RAG,LLM,174,204
+senior-software-engineer-ai-python-improving-remote,C#/.NET,Lenguaje,293,297
+senior-software-engineer-ai-python-improving-remote,Python,Lenguaje,489,495
+senior-software-engineer-ai-python-improving-remote,LLM (genérico),LLM,746,767
+senior-software-engineer-ai-python-improving-remote,APIs REST,DevOps,1183,1192
+senior-ai-full-stack-engineer-common-forge-ventures-remote,JavaScript/TypeScript,Lenguaje,130,140
+senior-ai-full-stack-engineer-common-forge-ventures-remote,Python,Lenguaje,149,155
+senior-ai-full-stack-engineer-common-forge-ventures-remote,Claude / Anthropic,LLM,431,437
+senior-ai-full-stack-engineer-common-forge-ventures-remote,LLM (genérico),LLM,485,488
+senior-ai-full-stack-engineer-common-forge-ventures-remote,CI/CD,DevOps,550,555
+senior-ai-full-stack-engineer-common-forge-ventures-remote,Docker,DevOps,575,581
+senior-ai-full-stack-engineer-common-forge-ventures-remote,GCP,Nube,614,617
+senior-ai-full-stack-engineer-common-forge-ventures-remote,AWS,Nube,619,622
+senior-ai-full-stack-engineer-common-forge-ventures-remote,Azure,Nube,627,632
+senior-ai-full-stack-engineer-common-forge-ventures-remote,PostgreSQL,Base de datos,1066,1074
+senior-ai-full-stack-engineer-common-forge-ventures-remote,Terraform,DevOps,2202,2211
+founding-ai-engineer-sapling-remote,LLM (genérico),LLM,201,205
+analista-de-negocios-junior-retail-e-inteligencia-artifici-bc-tecnologia-santiago,LLM (genérico),LLM,407,410
+ai-trainee-aprendiz-de-inteligencia-artificial-factor-it-remote,Python,Lenguaje,626,632
+ai-trainee-aprendiz-de-inteligencia-artificial-factor-it-remote,Git,DevOps,762,765
+ai-trainee-aprendiz-de-inteligencia-artificial-factor-it-remote,SQL,Lenguaje,828,831
+ai-trainee-aprendiz-de-inteligencia-artificial-factor-it-remote,LLM (genérico),LLM,1049,1062
+ai-trainee-aprendiz-de-inteligencia-artificial-factor-it-remote,Claude / Anthropic,LLM,1849,1855
+ai-trainee-aprendiz-de-inteligencia-artificial-factor-it-remote,LangChain/LangGraph,Librería LLM,1889,1898
+ai-trainee-aprendiz-de-inteligencia-artificial-factor-it-remote,RAG,LLM,1948,1951
+ai-trainee-aprendiz-de-inteligencia-artificial-factor-it-remote,GitHub Copilot,Herramienta IA,1955,1969
+ai-trainee-aprendiz-de-inteligencia-artificial-factor-it-remote,GCP,Nube,2070,2082
+ai-trainee-aprendiz-de-inteligencia-artificial-factor-it-remote,AWS,Nube,2112,2115
+ingeniero-junior-en-inteligencia-artificial-bice-vida-santiago-98ad,Python,Lenguaje,1658,1664
+ingeniero-junior-en-inteligencia-artificial-bice-vida-santiago-98ad,Amazon Bedrock,LLM,1884,1898
+ingeniero-junior-en-inteligencia-artificial-bice-vida-santiago-98ad,OpenAI API,LLM,1900,1906
+ingeniero-junior-en-inteligencia-artificial-bice-vida-santiago-98ad,Claude / Anthropic,LLM,1908,1917
+ingeniero-junior-en-inteligencia-artificial-bice-vida-santiago-98ad,AWS,Nube,2160,2163
+ingeniero-junior-en-inteligencia-artificial-bice-vida-santiago-98ad,CI/CD,DevOps,2202,2207
+ingeniero-a-machine-learning-semi-senior-robotia-santiago,Python,Lenguaje,237,243
+ingeniero-a-machine-learning-semi-senior-robotia-santiago,PyTorch,Librería ML,246,253
+ingeniero-a-machine-learning-semi-senior-robotia-santiago,NumPy,Librería,288,293
+ingeniero-a-machine-learning-semi-senior-robotia-santiago,Pandas,Librería,295,301
+ingeniero-a-machine-learning-semi-senior-robotia-santiago,scikit-learn,Librería ML,323,335
+ingeniero-a-machine-learning-semi-senior-robotia-santiago,Git,DevOps,349,352
+ingeniero-a-machine-learning-semi-senior-robotia-santiago,Linux,DevOps,944,949
+ingeniero-a-machine-learning-semi-senior-robotia-santiago,Docker,DevOps,951,957
+ingeniero-a-machine-learning-semi-senior-robotia-santiago,MongoDB,Base de datos,959,966
+ai-engineer-bci-santiago,LLM (genérico),LLM,341,345
+ai-engineer-bci-santiago,PyTorch,Librería ML,474,481
+ai-engineer-bci-santiago,TensorFlow,Librería ML,484,494
+ai-engineer-bci-santiago,LangChain/LangGraph,Librería LLM,546,555
+ai-engineer-bci-santiago,Databricks,Plataforma de datos,604,614
+ai-engineer-bci-santiago,AWS,Nube,705,708
+ai-engineer-bci-santiago,Azure,Nube,710,715
+ai-engineer-bci-santiago,GCP,Nube,718,721
+ai-engineer-bci-santiago,RAG,LLM,859,862
+ai-engineer-bci-santiago,Bases vectoriales,Base de datos,906,932
+ai-engineer-bci-santiago,Kubernetes,DevOps,2218,2228
+senior-agentic-ai-engineer-bc-tecnologia-remote,JavaScript/TypeScript,Lenguaje,68,75
+senior-agentic-ai-engineer-bc-tecnologia-remote,LLM (genérico),LLM,158,161
+senior-agentic-ai-engineer-bc-tecnologia-remote,LangChain/LangGraph,Librería LLM,456,465
+senior-agentic-ai-engineer-bc-tecnologia-remote,OpenAI API,LLM,600,606
+senior-agentic-ai-engineer-bc-tecnologia-remote,Claude / Anthropic,LLM,608,617
+senior-agentic-ai-engineer-bc-tecnologia-remote,AWS,Nube,622,625
+senior-agentic-ai-engineer-bc-tecnologia-remote,Amazon Bedrock,LLM,626,633
+senior-agentic-ai-engineer-bc-tecnologia-remote,APIs REST,DevOps,815,824
+senior-agentic-ai-engineer-bc-tecnologia-remote,RAG,LLM,897,900
+senior-agentic-ai-engineer-bc-tecnologia-remote,Bases vectoriales,Base de datos,959,967
+senior-agentic-ai-engineer-bc-tecnologia-remote,Elasticsearch,Base de datos,969,979
+full-stack-developer-ai-voice-agents-phoneninjas-ai-remote,SQL,Lenguaje,56,59
+full-stack-developer-ai-voice-agents-phoneninjas-ai-remote,PostgreSQL,Base de datos,64,74
+full-stack-developer-ai-voice-agents-phoneninjas-ai-remote,APIs REST,DevOps,174,183
+full-stack-developer-ai-voice-agents-phoneninjas-ai-remote,JavaScript/TypeScript,Lenguaje,267,277
+full-stack-developer-ai-voice-agents-phoneninjas-ai-remote,Python,Lenguaje,312,318
+full-stack-developer-ai-voice-agents-phoneninjas-ai-remote,Power Apps / Power Automate,BI,1564,1578
+full-stack-developer-ai-voice-agents-phoneninjas-ai-remote,LLM (genérico),LLM,1602,1605
+ai-engineer-senior-ia-generativa-bc-tecnologia-santiago,LLM (genérico),LLM,2,15
+ai-engineer-senior-ia-generativa-bc-tecnologia-santiago,RAG,LLM,70,73
+ai-engineer-senior-ia-generativa-bc-tecnologia-santiago,Python,Lenguaje,132,138
+ai-engineer-senior-ia-generativa-bc-tecnologia-santiago,LangChain/LangGraph,Librería LLM,142,151
+ai-engineer-senior-ia-generativa-bc-tecnologia-santiago,Hugging Face,Librería ML,166,178
+ai-engineer-senior-ia-generativa-bc-tecnologia-santiago,Bases vectoriales,Base de datos,182,208
+ai-engineer-senior-ia-generativa-bc-tecnologia-santiago,Azure,Nube,249,254
+ai-engineer-senior-ia-generativa-bc-tecnologia-santiago,OpenAI API,LLM,269,281
+ai-engineer-senior-ia-generativa-bc-tecnologia-santiago,AWS,Nube,283,286
+ai-engineer-senior-ia-generativa-bc-tecnologia-santiago,Amazon Bedrock,LLM,287,294
+ai-engineer-senior-ia-generativa-bc-tecnologia-santiago,Vertex AI,LLM,304,313
+ai-engineer-senior-ia-generativa-bc-tecnologia-santiago,FastAPI/Flask,DevOps,357,364
+ai-engineer-senior-ia-generativa-bc-tecnologia-santiago,Docker,DevOps,376,382
+subgerente-de-inteligencia-artificial-bc-tecnologia-remote,LLM (genérico),LLM,278,291
+subgerente-de-inteligencia-artificial-bc-tecnologia-remote,AWS,Nube,386,389
+subgerente-de-inteligencia-artificial-bc-tecnologia-remote,Azure,Nube,391,396
+subgerente-de-inteligencia-artificial-bc-tecnologia-remote,GCP,Nube,399,402
+subgerente-de-inteligencia-artificial-bc-tecnologia-remote,Python,Lenguaje,418,424
+subgerente-de-inteligencia-artificial-bc-tecnologia-remote,TensorFlow,Librería ML,445,455
+subgerente-de-inteligencia-artificial-bc-tecnologia-remote,PyTorch,Librería ML,457,464
+subgerente-de-inteligencia-artificial-bc-tecnologia-remote,scikit-learn,Librería ML,466,478
+subgerente-de-inteligencia-artificial-bc-tecnologia-remote,LangChain/LangGraph,Librería LLM,480,489
+senior-data-scientist-genai-rag-latam-bc-tecnologia-remote,Bases vectoriales,Base de datos,324,350
+senior-data-scientist-genai-rag-latam-bc-tecnologia-remote,RAG,LLM,457,460
+senior-data-scientist-genai-rag-latam-bc-tecnologia-remote,LLM (genérico),LLM,603,606
+senior-data-scientist-genai-rag-latam-bc-tecnologia-remote,Claude / Anthropic,LLM,673,682
+senior-data-scientist-genai-rag-latam-bc-tecnologia-remote,OpenAI API,LLM,684,690
+senior-data-scientist-genai-rag-latam-bc-tecnologia-remote,Azure,Nube,692,697
+senior-data-scientist-genai-rag-latam-bc-tecnologia-remote,Python,Lenguaje,803,809
+senior-data-scientist-genai-rag-latam-bc-tecnologia-remote,SQL,Lenguaje,811,814
+senior-data-scientist-genai-rag-latam-bc-tecnologia-remote,Spark,Procesamiento,816,823
+senior-data-scientist-genai-rag-latam-bc-tecnologia-remote,Git,DevOps,1165,1168
+senior-data-scientist-genai-rag-latam-bc-tecnologia-remote,Microsoft Fabric,Nube,2130,2146
+ai-adoption-platform-specialist-bc-tecnologia-santiago,Excel,BI,383,388
+ai-adoption-platform-specialist-bc-tecnologia-santiago,Microsoft Copilot,Herramienta IA,914,931
+ai-adoption-platform-specialist-bc-tecnologia-santiago,Claude / Anthropic,LLM,957,963
+data-scientist-senior-aws-sagemaker-python-coyanservices-remote-ffea,Python,Lenguaje,92,98
+data-scientist-senior-aws-sagemaker-python-coyanservices-remote-ffea,Pandas,Librería,109,115
+data-scientist-senior-aws-sagemaker-python-coyanservices-remote-ffea,NumPy,Librería,117,122
+data-scientist-senior-aws-sagemaker-python-coyanservices-remote-ffea,scikit-learn,Librería ML,124,136
+data-scientist-senior-aws-sagemaker-python-coyanservices-remote-ffea,PyTorch,Librería ML,138,145
+data-scientist-senior-aws-sagemaker-python-coyanservices-remote-ffea,AWS,Nube,198,201
+data-scientist-senior-aws-sagemaker-python-coyanservices-remote-ffea,S3,Nube,203,205
+data-scientist-senior-aws-sagemaker-python-coyanservices-remote-ffea,Athena,Nube,207,213
+data-scientist-senior-aws-sagemaker-python-coyanservices-remote-ffea,Lambda,Nube,226,232
+data-scientist-senior-aws-sagemaker-python-coyanservices-remote-ffea,SageMaker,MLOps,234,243
+data-scientist-senior-aws-sagemaker-python-coyanservices-remote-ffea,SQL,Lenguaje,354,357
+data-scientist-senior-aws-sagemaker-python-coyanservices-remote-ffea,Presto/Trino,Procesamiento,376,382
+data-scientist-senior-aws-sagemaker-python-coyanservices-remote-ffea,Redshift,Nube,384,392
+data-scientist-senior-aws-sagemaker-python-coyanservices-remote-ffea,AWS Glue,Nube,1578,1582
+data-scientist-senior-aws-sagemaker-python-coyanservices-remote-ffea,CI/CD,DevOps,1837,1842
+data-scientist-senior-aws-sagemaker-python-coyanservices-remote-ffea,Spark,Procesamiento,2097,2104
+data-scientist-senior-aws-sagemaker-python-coyanservices-remote-ffea,Power BI,BI,2155,2163
+data-scientist-senior-aws-sagemaker-python-coyanservices-remote-ffea,TensorFlow,Librería ML,2193,2203
+ingeniero-analitica-y-bi-u3-agrosuper-rancagua,Power BI,BI,232,240
+ingeniero-analitica-y-bi-u3-agrosuper-rancagua,Excel,BI,282,287
+ingeniero-analitica-y-bi-u3-agrosuper-rancagua,Synapse,Nube,289,296
+ingeniero-analitica-y-bi-u3-agrosuper-rancagua,SQL,Lenguaje,297,300
+ingeniero-analitica-y-bi-u3-agrosuper-rancagua,SAP,Plataforma de datos,332,335
+ingeniero-analitica-y-bi-u3-agrosuper-rancagua,Databricks,Plataforma de datos,1311,1321
+ingeniero-analitica-y-bi-u3-agrosuper-rancagua,R,Lenguaje,1323,1333
+ingeniero-analitica-y-bi-u3-agrosuper-rancagua,Python,Lenguaje,1327,1333
+lider-de-data-governance-grupo-mariposa-remote,Databricks,Plataforma de datos,212,222
+lider-de-data-governance-grupo-mariposa-remote,SAP,Plataforma de datos,818,821
+lider-de-data-governance-grupo-mariposa-remote,Delta Lake / Unity Catalog,Plataforma de datos,1556,1569
+lider-de-data-governance-grupo-mariposa-remote,LLM (genérico),LLM,3368,3372
+lider-de-data-governance-grupo-mariposa-remote,Azure,Nube,3605,3610
+lider-de-data-governance-grupo-mariposa-remote,GCP,Nube,3613,3616
+senior-full-stack-developer-data-integrations-media-removal-remote,SQL,Lenguaje,79,82
+data-engineer-gcp-vr-group-santiago,SQL,Lenguaje,29,32
+data-engineer-gcp-vr-group-santiago,Dataform,Transformación,45,53
+data-engineer-gcp-vr-group-santiago,JavaScript/TypeScript,Lenguaje,66,76
+data-engineer-gcp-vr-group-santiago,Terraform,DevOps,139,148
+data-engineer-gcp-vr-group-santiago,Git,DevOps,209,215
+data-engineer-gcp-vr-group-santiago,CI/CD,DevOps,209,221
+data-engineer-gcp-vr-group-santiago,GCP,Nube,273,285
+data-engineer-gcp-vr-group-santiago,SAP,Plataforma de datos,492,495
+data-engineer-gcp-vr-group-santiago,BigQuery,Nube,1676,1684
+senior-data-engineer-niuro-remote-d443,AWS,Nube,128,131
+senior-data-engineer-niuro-remote-d443,Lambda,Nube,155,161
+senior-data-engineer-niuro-remote-d443,S3,Nube,163,165
+senior-data-engineer-niuro-remote-d443,AWS Glue,Nube,171,175
+senior-data-engineer-niuro-remote-d443,Power Apps / Power Automate,BI,223,233
+senior-data-engineer-niuro-remote-d443,Power BI,BI,268,276
+senior-data-engineer-niuro-remote-d443,SQL,Lenguaje,320,323
+senior-data-engineer-niuro-remote-d443,MySQL,Base de datos,338,343
+senior-data-engineer-niuro-remote-d443,SQL Server,Base de datos,345,355
+senior-data-engineer-niuro-remote-d443,Python,Lenguaje,421,427
+senior-data-engineer-niuro-remote-d443,Airflow,Orquestación,475,489
+senior-data-engineer-niuro-remote-d443,dbt,Transformación,543,546
+senior-data-engineer-niuro-remote-d443,Snowflake,Plataforma de datos,603,612
+technical-lead-ai-solutions-architect-the-clearpoint-ai-remote,LLM (genérico),LLM,246,250
+technical-lead-ai-solutions-architect-the-clearpoint-ai-remote,Docker,DevOps,402,414
+technical-lead-ai-solutions-architect-the-clearpoint-ai-remote,MCP,LLM,416,419
+technical-lead-ai-solutions-architect-the-clearpoint-ai-remote,RAG,LLM,2234,2237
+desarrollador-a-full-stack-python-ia-generativa-qagent-spa-vina-del-mar,Python,Lenguaje,50,56
+desarrollador-a-full-stack-python-ia-generativa-qagent-spa-vina-del-mar,SQL,Lenguaje,75,78
+desarrollador-a-full-stack-python-ia-generativa-qagent-spa-vina-del-mar,APIs REST,DevOps,142,151
+desarrollador-a-full-stack-python-ia-generativa-qagent-spa-vina-del-mar,Git,DevOps,194,197
+desarrollador-a-full-stack-python-ia-generativa-qagent-spa-vina-del-mar,Docker,DevOps,254,260
+desarrollador-a-full-stack-python-ia-generativa-qagent-spa-vina-del-mar,Linux,DevOps,263,268
+desarrollador-a-full-stack-python-ia-generativa-qagent-spa-vina-del-mar,LLM (genérico),LLM,330,334
+desarrollador-a-full-stack-python-ia-generativa-qagent-spa-vina-del-mar,FastAPI/Flask,DevOps,542,549
+desarrollador-a-full-stack-python-ia-generativa-qagent-spa-vina-del-mar,JavaScript/TypeScript,Lenguaje,666,676
+desarrollador-a-full-stack-python-ia-generativa-qagent-spa-vina-del-mar,SQL Server,Base de datos,764,774
+desarrollador-a-full-stack-python-ia-generativa-qagent-spa-vina-del-mar,PostgreSQL,Base de datos,776,786
+desarrollador-a-full-stack-python-ia-generativa-qagent-spa-vina-del-mar,CI/CD,DevOps,898,912
+desarrollador-a-full-stack-python-ia-generativa-qagent-spa-vina-del-mar,Azure,Nube,1018,1023
+desarrollador-a-full-stack-python-ia-generativa-qagent-spa-vina-del-mar,OpenAI API,LLM,1025,1037
